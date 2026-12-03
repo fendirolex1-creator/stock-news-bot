@@ -23,7 +23,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 # ---------------- SETTINGS (safe to change) ----------------
-MIN_MARKET_CAP_B = 2       # only companies worth at least this many billion USD
+MIN_MARKET_CAP_B = 10       # only companies worth at least this many billion USD
 NEWS_MAX_AGE_MIN = 60      # ignore headlines older than this
 FINNHUB_CATEGORIES = ["general", "merger"]
 # Europe/Asia news via Marketaux (optional, free plan = 100 requests/day)
