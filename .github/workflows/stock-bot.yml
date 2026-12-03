@@ -34,6 +34,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SEC_EMAIL: ${{ secrets.SEC_EMAIL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MARKETAUX_KEY: ${{ secrets.MARKETAUX_KEY }}
           TEST_MODE: ${{ inputs.test || 'false' }}
         run: python stock_bot.py
 
