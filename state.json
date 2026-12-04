@@ -1021,7 +1021,33 @@
   "sec-0001493152-26-055422": 1796422406.7049515,
   "sec-0001213900-26-126900": 1796422406.7049515,
   "sec-0001193125-26-488414": 1796422406.7049515,
-  "sec-0001213900-26-126899": 1796422406.7049515
+  "sec-0001213900-26-126899": 1796422406.7049515,
+  "sec-0001213900-26-126972": 1796425436.992636,
+  "sec-0001692951-26-000236": 1796425436.992636,
+  "sec-0001829126-26-013169": 1796425436.992636,
+  "sec-0001493152-26-055464": 1796425436.992636,
+  "sec-0001140361-26-047065": 1796425436.992636,
+  "sec-0002001557-26-000211": 1796425436.992636,
+  "sec-0000950103-26-018875": 1796425436.992636,
+  "sec-0001581760-26-000200": 1796425436.992636,
+  "sec-0001628280-26-077511": 1796425436.992636,
+  "sec-0001193125-26-488546": 1796425436.992636,
+  "sec-0001829126-26-013163": 1796425436.992636,
+  "sec-0001193125-26-488538": 1796425436.992636,
+  "sec-0001193125-26-488537": 1796425436.992636,
+  "sec-0001193125-26-488536": 1796425436.992636,
+  "sec-0001493152-26-055452": 1796425436.992636,
+  "sec-0001493152-26-055451": 1796425436.992636,
+  "sec-0001104659-26-134869": 1796425436.992636,
+  "sec-0001437749-26-038956": 1796425436.992636,
+  "sec-0001213900-26-126971": 1796425436.992636,
+  "sec-0001292814-26-005458": 1796425436.992636,
+  "sec-0000932782-26-000033": 1796425436.992636,
+  "sec-0001140361-26-047062": 1796425436.992636,
+  "sec-0001213900-26-126953": 1796425436.992636,
+  "mx-63b86d4d-873c-40e1-ba9d-8fe0e0036c42": 1796425457.1712065,
+  "mx-baf962f2-c20c-4dc4-9a84-6fe9279f40b2": 1796425457.171451,
+  "mx-cb817544-ebad-42f0-9de5-945aecedd460": 1796425457.1716232
  },
  "caps": {
   "SXTP": {
@@ -1521,8 +1547,12 @@
    "t": 1796305390.91612
   },
   "INV": {
-   "cap": 0.013747135,
-   "t": 1796305392.0847034
+   "cap": 0.005329240000000001,
+   "name": "Innventure Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1796425439.5628624
   },
   "AXP": {
    "cap": 214.8649846578287,
@@ -3647,39 +3677,105 @@
    "country": "GB",
    "industry": "Pharmaceuticals",
    "t": 1796422476.2301762
+  },
+  "PMHS": {
+   "cap": 0.0028380863636363637,
+   "name": "Polomar Health Services Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1796425438.380327
+  },
+  "CRL": {
+   "cap": 17.22824623309171,
+   "name": "Charles River Laboratories International, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Life Sciences Tools & Services",
+   "t": 1796425440.7515876
+  },
+  "LIF": {
+   "cap": 3.403473900512283,
+   "name": "Life360, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796425443.4998055
+  },
+  "HNRG": {
+   "cap": 0.49361076038446605,
+   "name": "Hallador Energy Company",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Utilities",
+   "t": 1796425444.6794775
+  },
+  "AMWL": {
+   "cap": 0.19149024371709933,
+   "name": "American Well Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1796425445.861609
+  },
+  "ATO": {
+   "cap": 29.482194301359478,
+   "name": "Atmos Energy Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Utilities",
+   "t": 1796425447.0465462
+  },
+  "SKYX": {
+   "cap": 0.09751314786877546,
+   "name": "SKYX Platforms Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1796425449.793305
+  },
+  "BRAG": {
+   "cap": 0.028888966,
+   "name": "Bragg Gaming Group Inc",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1796425451.2116573
+  },
+  "GLDG": {
+   "cap": 0.2154841,
+   "name": "GoldMining Inc",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1796425452.391373
+  },
+  "ZCMD": {
+   "cap": 0.00453,
+   "name": "Zhongchao Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Diversified Consumer Services",
+   "t": 1796425453.573706
+  },
+  "VALE": {
+   "cap": 278.26927,
+   "name": "Vale SA",
+   "exchange": "B3 S.A.",
+   "country": "BR",
+   "industry": "Metals & Mining",
+   "t": 1796425454.7671897
+  },
+  "RBNE": {
+   "cap": 0.00190006608,
+   "name": "Robin Energy Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CY",
+   "industry": "Marine",
+   "t": 1796425456.601759
   }
  },
  "pending": [
-  {
-   "ticker": "ALNY",
-   "cat": "SEC 5.02",
-   "price": 176.94,
-   "t": 1796337359.5826354
-  },
-  {
-   "ticker": "BRO",
-   "cat": "SEC 5.02",
-   "price": 75.61,
-   "t": 1796337364.7299776
-  },
-  {
-   "ticker": "IRS",
-   "cat": "6-K \ud83d\udcb0 Buyback / split",
-   "price": 11.24,
-   "t": 1796337431.4087675
-  },
-  {
-   "ticker": "TKC",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 4.28,
-   "t": 1796337437.7706199
-  },
-  {
-   "ticker": "CVE",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 28.42,
-   "t": 1796337450.106278
-  },
   {
    "ticker": "FFIV",
    "cat": "SEC 1.01",
@@ -3805,6 +3901,18 @@
    "cat": "SEC 1.01",
    "price": 143.27,
    "t": 1796422461.840997
+  },
+  {
+   "ticker": "CRL",
+   "cat": "SEC 1.01",
+   "price": 363.49,
+   "t": 1796425442.3143113
+  },
+  {
+   "ticker": "ATO",
+   "cat": "SEC 5.02",
+   "price": 172.64,
+   "t": 1796425448.6130767
   }
  ],
  "stats": {
@@ -3819,18 +3927,18 @@
    "up": 10
   },
   "SEC 5.02": {
-   "n": 5,
-   "sum": -1.2368551395903316,
+   "n": 7,
+   "sum": -1.8466993385381603,
    "up": 3
   },
   "6-K \ud83d\udcb0 Buyback / split": {
-   "n": 4,
-   "sum": 7.552848560052881,
-   "up": 2
+   "n": 5,
+   "sum": 7.819752474643625,
+   "up": 3
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 6,
-   "sum": -8.30912187174714,
+   "n": 8,
+   "sum": -10.296500774323325,
    "up": 3
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
@@ -4205,9 +4313,21 @@
    "cat": "SEC 1.01",
    "t": 1796422461.8409953,
    "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "CRL",
+   "cat": "SEC 1.01",
+   "t": 1796425442.3143094,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "ATO",
+   "cat": "SEC 5.02",
+   "t": 1796425448.613075,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796422476.2315135,
- "mx_turn": 28
+ "mx_last": 1796425456.602767,
+ "mx_turn": 29
 }
