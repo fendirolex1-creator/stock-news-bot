@@ -770,7 +770,31 @@
   "sec-0001104659-26-134584": 1796391719.0444596,
   "sec-0001132597-26-000286": 1796391719.0444596,
   "mx-a389f90d-f212-4c46-b106-ce5e9862f2c0": 1796391744.5882328,
-  "mx-daa3b892-f445-44de-a6da-f8f994d2dc60": 1796391744.5885339
+  "mx-daa3b892-f445-44de-a6da-f8f994d2dc60": 1796391744.5885339,
+  "news-8850832": 1796395761.9525867,
+  "news-8850831": 1796395761.9525867,
+  "news-8850726": 1796395761.9525867,
+  "news-8850727": 1796395761.9525867,
+  "news-8850619": 1796395761.9525867,
+  "sec-0000943374-26-000498": 1796395764.5338418,
+  "sec-0001104659-26-134628": 1796395764.5338418,
+  "sec-0001437749-26-038876": 1796395764.5338418,
+  "sec-0001493152-26-055344": 1796395764.5338418,
+  "sec-0001104657-26-000056": 1796395764.5338418,
+  "sec-0001628280-26-077338": 1796395764.5338418,
+  "sec-0001829126-26-013121": 1796395764.5338418,
+  "sec-0001213900-26-126694": 1796395764.5338418,
+  "sec-0001213900-26-126690": 1796395764.5338418,
+  "sec-0001493152-26-055350": 1796395764.5338418,
+  "sec-0001493152-26-055347": 1796395764.5338418,
+  "sec-0001213900-26-126678": 1796395764.5338418,
+  "sec-0001178913-26-005512": 1796395764.5338418,
+  "sec-0001104659-26-134615": 1796395764.5338418,
+  "sec-0001213900-26-126676": 1796395764.5338418,
+  "sec-0001114700-26-000091": 1796395764.5338418,
+  "sec-0001171843-26-007903": 1796395764.5338418,
+  "sec-0001193125-26-487775": 1796395764.5338418,
+  "sec-0001104659-26-134610": 1796395764.5338418
  },
  "caps": {
   "SXTP": {
@@ -1038,12 +1062,20 @@
    "t": 1796303894.0310526
   },
   "MOLN": {
-   "cap": 0.089227959,
-   "t": 1796303895.1790795
+   "cap": 0.088420467,
+   "name": "Molecular Partners AG",
+   "exchange": "SWISS EXCHANGE",
+   "country": "CH",
+   "industry": "Biotechnology",
+   "t": 1796395784.167558
   },
   "WSKEF": {
    "cap": 0.02885,
-   "t": 1796303896.3388019
+   "name": "Wisekey International Holding AG",
+   "exchange": "SWISS EXCHANGE",
+   "country": "CH",
+   "industry": "Semiconductors",
+   "t": 1796395771.808644
   },
   "SU": {
    "cap": 109.83830925599999,
@@ -1139,7 +1171,11 @@
   },
   "WRD": {
    "cap": 1.38361,
-   "t": 1796303925.9060593
+   "name": "WeRide Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Auto Components",
+   "t": 1796395777.9471204
   },
   "BZ": {
    "cap": 6.851846272216141,
@@ -2408,15 +2444,105 @@
    "country": "BR",
    "industry": "Banking",
    "t": 1796391743.140499
+  },
+  "ISTR": {
+   "cap": 0.35798801237117256,
+   "name": "Investar Holding Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1796395766.613358
+  },
+  "PECE": {
+   "cap": 0.08509218849950448,
+   "name": "Peace Acquisition Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1796395767.8423064
+  },
+  "MTRN": {
+   "cap": 4.538205726789652,
+   "name": "Materion Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1796395769.0620785
+  },
+  "VIP": {
+   "cap": 0.02359,
+   "name": "Vulcan Infrastructure and Power Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796395770.273001
+  },
+  "CHAI": {
+   "cap": 0.002289215320441989,
+   "name": "Core AI Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CA",
+   "industry": "Communications",
+   "t": 1796395773.023724
+  },
+  "MB": {
+   "cap": 0.06347350460800798,
+   "name": "Masterbeef Group",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1796395774.2648249
+  },
+  "LUD": {
+   "cap": 0.0909869,
+   "name": "Luda Technology Group Ltd",
+   "exchange": "NYSE MKT LLC",
+   "country": "HK",
+   "industry": "Metals & Mining",
+   "t": 1796395775.477098
+  },
+  "CMMB": {
+   "cap": 0.012395390000000001,
+   "name": "Chemomab Therapeutics Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IL",
+   "industry": "Biotechnology",
+   "t": 1796395776.6833222
+  },
+  "RGC": {
+   "cap": 2.6281872037087375,
+   "name": "Regencell Bioscience Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Pharmaceuticals",
+   "t": 1796395779.164595
+  },
+  "GGAL": {
+   "cap": 7083.70076,
+   "name": "Grupo Financiero Galicia SA",
+   "exchange": "BOLSA DE COMERCIO DE BUENOS AIRES",
+   "country": "AR",
+   "industry": "Banking",
+   "t": 1796395780.3797495
+  },
+  "BIDU": {
+   "cap": 22.01322045944568,
+   "name": "Baidu, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Media",
+   "t": 1796395785.3833935
+  },
+  "KC": {
+   "cap": 2.13937875946146,
+   "name": "Kingsoft Cloud Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Technology",
+   "t": 1796395787.477527
   }
  },
  "pending": [
-  {
-   "ticker": "AXP",
-   "cat": "SEC 5.02",
-   "price": 320.43,
-   "t": 1796305394.8211715
-  },
   {
    "ticker": "COO",
    "cat": "SEC 2.02",
@@ -2542,6 +2668,12 @@
    "cat": "SEC 5.02",
    "price": 181.78,
    "t": 1796391731.1333401
+  },
+  {
+   "ticker": "GGAL",
+   "cat": "6-K \u2696\ufe0f Legal / government",
+   "price": 25.92,
+   "t": 1796395782.9582126
   }
  ],
  "stats": {
@@ -2556,8 +2688,8 @@
    "up": 5
   },
   "SEC 5.02": {
-   "n": 1,
-   "sum": -0.9400055294442988,
+   "n": 2,
+   "sum": -3.186986149236448,
    "up": 0
   },
   "6-K \ud83d\udcb0 Buyback / split": {
@@ -2846,9 +2978,15 @@
    "cat": "SEC 5.02",
    "t": 1796391731.1333385,
    "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "GGAL",
+   "cat": "6-K \u2696\ufe0f Legal / government",
+   "t": 1796395782.9582107,
+   "headline": "6-K: \u2696\ufe0f Legal / government"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796391744.3390265,
- "mx_turn": 19
+ "mx_last": 1796395787.4786124,
+ "mx_turn": 20
 }
