@@ -709,7 +709,37 @@
   "sec-0001104659-26-134459": 1796382940.8267417,
   "sec-0001628280-26-077285": 1796382940.8267417,
   "sec-0001171843-26-007896": 1796382940.8267417,
-  "mx-55c002c1-cd5c-4c29-8c05-3ec26088c8fb": 1796382972.469192
+  "mx-55c002c1-cd5c-4c29-8c05-3ec26088c8fb": 1796382972.469192,
+  "news-8850303": 1796386719.8566191,
+  "news-8850304": 1796386719.8566191,
+  "news-8850198": 1796386719.8566191,
+  "news-8850095": 1796386719.8566191,
+  "news-8850200": 1796386719.8566191,
+  "news-8850201": 1796386719.8566191,
+  "news-8850199": 1796386719.8566191,
+  "sec-0001104659-26-134577": 1796386722.5971487,
+  "sec-0001104659-26-134573": 1796386722.5971487,
+  "sec-0001104659-26-134572": 1796386722.5971487,
+  "sec-0001213900-26-126649": 1796386722.5971487,
+  "sec-0001104659-26-134564": 1796386722.5971487,
+  "sec-0000929869-26-000084": 1796386722.5971487,
+  "sec-0001185185-26-005775": 1796386722.5971487,
+  "sec-0001185185-26-005774": 1796386722.5971487,
+  "sec-0001062993-26-006390": 1796386722.5971487,
+  "sec-0001171843-26-007899": 1796386722.5971487,
+  "sec-0001654954-26-010356": 1796386722.5971487,
+  "sec-0001193125-26-487685": 1796386722.5971487,
+  "sec-0001279569-26-001118": 1796386722.5971487,
+  "sec-0001437749-26-038872": 1796386722.5971487,
+  "sec-0001213900-26-126643": 1796386722.5971487,
+  "sec-0001104659-26-134558": 1796386722.5971487,
+  "sec-0001104659-26-134559": 1796386722.5971487,
+  "sec-0001193125-26-487677": 1796386722.5971487,
+  "sec-0001477932-26-007400": 1796386722.5971487,
+  "sec-0000950103-26-018842": 1796386722.5971487,
+  "sec-0001193125-26-487668": 1796386722.5971487,
+  "sec-0001193125-26-487665": 1796386722.5971487,
+  "sec-0001193125-26-487662": 1796386722.5971487
  },
  "caps": {
   "SXTP": {
@@ -870,7 +900,11 @@
   },
   "VIST": {
    "cap": 148.31028,
-   "t": 1796303845.0163987
+   "name": "Vista Energy SAB de CV",
+   "exchange": "BOLSA MEXICANA DE VALORES (MEXICAN STOCK EXCHANGE)",
+   "country": "MX",
+   "industry": "Energy",
+   "t": 1796386734.2874153
   },
   "STM": {
    "cap": 35.416509323,
@@ -1009,8 +1043,12 @@
    "t": 1796303904.2826557
   },
   "BLSH": {
-   "cap": 2.991013855493172,
-   "t": 1796303905.4488664
+   "cap": 2.6122521914582912,
+   "name": "Bullish",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "KY",
+   "industry": "Financial Services",
+   "t": 1796386737.1332142
   },
   "LBGJ": {
    "cap": 0.0012787665882352942,
@@ -2107,6 +2145,118 @@
    "country": "CA",
    "industry": "Utilities",
    "t": 1796382971.4621341
+  },
+  "SHC": {
+   "cap": 4.741471694504182,
+   "name": "Sotera Health Company",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Life Sciences Tools & Services",
+   "t": 1796386723.9063797
+  },
+  "FSP": {
+   "cap": 0.03941003782132786,
+   "name": "Franklin Street Properties Corp",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Real Estate",
+   "t": 1796386725.1028974
+  },
+  "RELX": {
+   "cap": 54.359386479,
+   "name": "Relx PLC",
+   "exchange": "LONDON STOCK EXCHANGE",
+   "country": "GB",
+   "industry": "Professional Services",
+   "t": 1796386729.7720578
+  },
+  "NFGC": {
+   "cap": 0.787298727,
+   "name": "New Found Gold Corp",
+   "exchange": "TSX VENTURE EXCHANGE - NEX",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1796386731.8896334
+  },
+  "ALVO": {
+   "cap": 1.2605630055736845,
+   "name": "Alvotech SA",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "LU",
+   "industry": "Biotechnology",
+   "t": 1796386733.0929377
+  },
+  "DFSC": {
+   "cap": 0.002832964,
+   "name": "DEFSEC Technologies Inc",
+   "exchange": "TSX VENTURE EXCHANGE - NEX",
+   "country": "CA",
+   "industry": "Aerospace & Defense",
+   "t": 1796386735.925693
+  },
+  "GRAN": {
+   "cap": 0.03372987028846154,
+   "name": "Grande Group Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Financial Services",
+   "t": 1796386738.3284147
+  },
+  "HSAI": {
+   "cap": 2.11755667851273,
+   "name": "Hesai Group",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Auto Components",
+   "t": 1796386739.5241249
+  },
+  "CMCM": {
+   "cap": 0.063836622,
+   "name": "Cheetah Mobile Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CN",
+   "industry": "Technology",
+   "t": 1796386740.724517
+  },
+  "EHLD": {
+   "cap": 0.03267273541149626,
+   "name": "Euroholdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GR",
+   "industry": "Marine",
+   "t": 1796386741.9244983
+  },
+  "FOIL": {
+   "cap": 0.997301674,
+   "name": "Londian Wason New Energy Tech Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CN",
+   "industry": "Electrical Equipment",
+   "t": 1796386743.120261
+  },
+  "LX": {
+   "cap": 0.089280615,
+   "name": "LexinFintech Holdings Ltd.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Financial Services",
+   "t": 1796386744.329239
+  },
+  "UMC": {
+   "cap": 1164.8702160080002,
+   "name": "United Microelectronics Corp",
+   "exchange": "TAIWAN STOCK EXCHANGE",
+   "country": "TW",
+   "industry": "Semiconductors",
+   "t": 1796386745.5314827
+  },
+  "LU": {
+   "cap": 0.65870494115493,
+   "name": "Lufax Holding Ltd",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CN",
+   "industry": "Financial Services",
+   "t": 1796386749.2402163
   }
  },
  "pending": [
@@ -2361,6 +2511,12 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 11.64,
    "t": 1796382965.6246843
+  },
+  {
+   "ticker": "UMC",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 14.47,
+   "t": 1796386748.040879
   }
  ],
  "stats": {},
@@ -2616,9 +2772,15 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1796382965.624682,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "UMC",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1796386748.0408776,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796382972.2515087,
- "mx_turn": 17
+ "mx_last": 1796386749.2412786,
+ "mx_turn": 18
 }
