@@ -844,7 +844,14 @@
   "sec-0001104659-26-134715": 1796409131.0840075,
   "sec-0001628280-26-077383": 1796409131.0840075,
   "sec-0001279569-26-001121": 1796409131.0840075,
-  "sec-0001434265-26-000177": 1796409131.0840075
+  "sec-0001434265-26-000177": 1796409131.0840075,
+  "news-8851661": 1796413306.2181802,
+  "news-8851663": 1796413306.2181802,
+  "news-8851664": 1796413306.2181802,
+  "sec-0001683168-26-009303": 1796413309.0370667,
+  "sec-0001753926-26-002337": 1796413309.0370667,
+  "sec-0001104659-26-134744": 1796413309.0370667,
+  "sec-0001654954-26-010371": 1796413309.0370667
  },
  "caps": {
   "SXTP": {
@@ -1264,8 +1271,12 @@
    "t": 1796303937.8958292
   },
   "PHOS": {
-   "cap": 0.270395913,
-   "t": 1796303941.5867243
+   "cap": 0.32180924,
+   "name": "First Phosphate Corp",
+   "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1796413312.3847833
   },
   "FCHL": {
    "cap": 8.572168674698795e-06,
@@ -1288,8 +1299,12 @@
    "t": 1796303946.2319276
   },
   "HSBC": {
-   "cap": 218.96708042799997,
-   "t": 1796303949.9363935
+   "cap": 221.275312625,
+   "name": "HSBC Holdings PLC",
+   "exchange": "LONDON STOCK EXCHANGE",
+   "country": "GB",
+   "industry": "Banking",
+   "t": 1796413317.1017423
   },
   "PSO": {
    "cap": 7.627658155,
@@ -2654,6 +2669,22 @@
    "country": "",
    "industry": "",
    "t": 1796409132.5998325
+  },
+  "XESP": {
+   "cap": 0.0033599999999999997,
+   "name": "Electronic Servitor Publication Network Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1796413310.631519
+  },
+  "BBVA": {
+   "cap": 123.286781433,
+   "name": "Banco Bilbao Vizcaya Argentaria SA",
+   "exchange": "BOLSA DE MADRID",
+   "country": "ES",
+   "industry": "Banking",
+   "t": 1796413313.559077
   }
  },
  "pending": [
@@ -2794,6 +2825,12 @@
    "cat": "6-K \ud83d\udcb0 Buyback / split",
    "price": 112.7,
    "t": 1796409135.5560787
+  },
+  {
+   "ticker": "BBVA",
+   "cat": "6-K \ud83d\udea8 Trouble",
+   "price": 23.53,
+   "t": 1796413315.8974066
   }
  ],
  "stats": {
@@ -3110,9 +3147,15 @@
    "cat": "6-K \ud83d\udcb0 Buyback / split",
    "t": 1796409135.556076,
    "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "BBVA",
+   "cat": "6-K \ud83d\udea8 Trouble",
+   "t": 1796413315.8974047,
+   "headline": "6-K: \ud83d\udea8 Trouble"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796409137.64016,
- "mx_turn": 24
+ "mx_last": 1796413317.7887075,
+ "mx_turn": 25
 }
