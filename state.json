@@ -1,7 +1,5 @@
 {
  "sent": {
-  "news-8849681": 1796379399.2408516,
-  "news-8849682": 1796379399.2408516,
   "news-8849887": 1796382938.2111268,
   "news-8849889": 1796382938.2111268,
   "news-8849994": 1796382938.2111268,
@@ -525,7 +523,48 @@
   "news-8863824": 1796637581.811499,
   "news-8863829": 1796637581.811499,
   "news-8863830": 1796637581.811499,
-  "news-8863925": 1796637581.811499
+  "news-8863925": 1796637581.811499,
+  "news-8864127": 1796641580.5540848,
+  "news-8864131": 1796641580.5540848,
+  "news-8864135": 1796641580.5540848,
+  "news-8864134": 1796641580.5540848,
+  "news-8864130": 1796641580.5540848,
+  "news-8864027": 1796641580.5540848,
+  "news-8864133": 1796641580.5540848,
+  "news-8864029": 1796641580.5540848,
+  "news-8864030": 1796641580.5540848,
+  "news-8864132": 1796641580.5540848,
+  "news-8864028": 1796641580.5540848,
+  "sec-0001104659-26-134948": 1796641583.1655698,
+  "sec-0001493152-26-055485": 1796641583.1655698,
+  "sec-0001628280-26-077530": 1796641583.1655698,
+  "sec-0001493152-26-055484": 1796641583.1655698,
+  "sec-0001388658-26-000103": 1796641583.1655698,
+  "sec-0001104659-26-134927": 1796641583.1655698,
+  "sec-0001871638-26-000097": 1796641583.1655698,
+  "sec-0001493152-26-055477": 1796641583.1655698,
+  "sec-0000950142-26-003212": 1796641583.1655698,
+  "sec-0001213900-26-126993": 1796641583.1655698,
+  "sec-0001171843-26-007917": 1796641583.1655698,
+  "sec-0000354707-26-000090": 1796641583.1655698,
+  "sec-0000810136-26-000009": 1796641583.1655698,
+  "sec-0001104659-26-134886": 1796641583.1655698,
+  "sec-0001654954-26-010377": 1796641583.1655698,
+  "sec-0001437749-26-038960": 1796641583.1655698,
+  "sec-0001104659-26-134870": 1796641583.1655698,
+  "sec-0001213900-26-127017": 1796641583.1655698,
+  "sec-0001104659-26-134943": 1796641583.1655698,
+  "sec-0001178913-26-005540": 1796641583.1655698,
+  "sec-0001104659-26-134938": 1796641583.1655698,
+  "sec-0001171843-26-007919": 1796641583.1655698,
+  "sec-0001185185-26-005802": 1796641583.1655698,
+  "sec-0001437749-26-038965": 1796641583.1655698,
+  "sec-0001711375-26-000071": 1796641583.1655698,
+  "sec-0001292814-26-005460": 1796641583.1655698,
+  "sec-0001171843-26-007914": 1796641583.1655698,
+  "mx-b0291883-9b4d-455a-8638-c278a14dcea5": 1796641609.458015,
+  "mx-1ee25b8e-48f4-4d5b-979f-c5bcbadb7b0b": 1796641609.4583194,
+  "mx-d869deec-d6fe-42d2-92bb-7feaaa5af60a": 1796641609.458534
  },
  "caps": {
   "SXTP": {
@@ -3251,9 +3290,128 @@
    "country": "CY",
    "industry": "Marine",
    "t": 1796425456.601759
+  },
+  "AROC": {
+   "cap": 5.008111672482733,
+   "name": "Archrock, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1796641587.7132592
+  },
+  "CAPN": {
+   "cap": 0.04400476233128835,
+   "name": "Cayson Acquisition Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1796641588.92807
+  },
+  "BZAI": {
+   "cap": 0.020272877000000005,
+   "name": "Blaize Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Semiconductors",
+   "t": 1796641590.1514702
+  },
+  "PLAB": {
+   "cap": 1.5533955067027996,
+   "name": "Photronics, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Semiconductors",
+   "t": 1796641591.3641725
+  },
+  "XPL": {
+   "cap": 0.04498,
+   "name": "Solitario Resources Corp",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1796641592.5937252
+  },
+  "HAO": {
+   "cap": 0.0011428069999999998,
+   "name": "Haoxi Health Technology Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Media",
+   "t": 1796641593.9290316
+  },
+  "LI": {
+   "cap": 92.088911291,
+   "name": "Li Auto Inc",
+   "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
+   "country": "CN",
+   "industry": "Automobiles",
+   "t": 1796641595.1454337
+  },
+  "KEN": {
+   "cap": 3.369329234,
+   "name": "Kenon Holdings Ltd",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "SG",
+   "industry": "Utilities",
+   "t": 1796641597.1727052
+  },
+  "BEKE": {
+   "cap": 160.949123041,
+   "name": "KE Holdings Inc",
+   "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
+   "country": "CN",
+   "industry": "Real Estate",
+   "t": 1796641598.654839
+  },
+  "TII": {
+   "cap": 0.200035941,
+   "name": "Titan Mining Corp",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1796641600.6842878
+  },
+  "QNTM": {
+   "cap": 0.027370000000000002,
+   "name": "Quantum Biopharma Ltd",
+   "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Pharmaceuticals",
+   "t": 1796641601.9130487
+  },
+  "LOMA": {
+   "cap": 1764.8108,
+   "name": "Loma Negra Compania Industrial Argentina SA",
+   "exchange": "BOLSA DE COMERCIO DE BUENOS AIRES",
+   "country": "AR",
+   "industry": "Construction",
+   "t": 1796641603.1384227
+  },
+  "BBD": {
+   "cap": 155.777402537,
+   "name": "Banco Bradesco SA",
+   "exchange": "B3 S.A.",
+   "country": "BR",
+   "industry": "Banking",
+   "t": 1796641606.9360964
+  },
+  "PAC": {
+   "cap": 224.43994,
+   "name": "Grupo Aeroportuario del Pacifico SAB de CV",
+   "exchange": "BOLSA MEXICANA DE VALORES (MEXICAN STOCK EXCHANGE)",
+   "country": "MX",
+   "industry": "Transportation Infrastructure",
+   "t": 1796641608.6265008
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "ticker": "LOMA",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 9.53,
+   "t": 1796641605.7102084
+  }
+ ],
  "stats": {
   "SEC 1.01": {
    "n": 13,
@@ -3674,9 +3832,15 @@
    "cat": "SEC 5.02",
    "t": 1796425448.613075,
    "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "LOMA",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1796641605.7102065,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796637584.8406498,
- "mx_turn": 94
+ "mx_last": 1796641609.0619674,
+ "mx_turn": 95
 }
