@@ -1,41 +1,5 @@
 {
  "sent": {
-  "news-8849887": 1796382938.2111268,
-  "news-8849889": 1796382938.2111268,
-  "news-8849994": 1796382938.2111268,
-  "news-8849891": 1796382938.2111268,
-  "news-8849995": 1796382938.2111268,
-  "news-8849991": 1796382938.2111268,
-  "sec-0001104659-26-134526": 1796382940.8267417,
-  "sec-0001193125-26-487641": 1796382940.8267417,
-  "sec-0001193125-26-487639": 1796382940.8267417,
-  "sec-0001104659-26-134513": 1796382940.8267417,
-  "sec-0001628280-26-077324": 1796382940.8267417,
-  "sec-0001048695-26-000080": 1796382940.8267417,
-  "sec-0001628280-26-077307": 1796382940.8267417,
-  "sec-0001564708-26-000275": 1796382940.8267417,
-  "sec-0001193125-26-487364": 1796382940.8267417,
-  "sec-0001493152-26-055302": 1796382940.8267417,
-  "sec-0001437749-26-038859": 1796382940.8267417,
-  "sec-0001506307-26-000149": 1796382940.8267417,
-  "sec-0001079973-26-001586": 1796382940.8267417,
-  "sec-0001193125-26-487276": 1796382940.8267417,
-  "sec-0001104659-26-134537": 1796382940.8267417,
-  "sec-0001193125-26-487656": 1796382940.8267417,
-  "sec-0001213900-26-126630": 1796382940.8267417,
-  "sec-0001628280-26-077328": 1796382940.8267417,
-  "sec-0001213900-26-126627": 1796382940.8267417,
-  "sec-0001104659-26-134524": 1796382940.8267417,
-  "sec-0001193125-26-487644": 1796382940.8267417,
-  "sec-0001104659-26-134523": 1796382940.8267417,
-  "sec-0000950103-26-018840": 1796382940.8267417,
-  "sec-0001062993-26-006388": 1796382940.8267417,
-  "sec-0001683168-26-009292": 1796382940.8267417,
-  "sec-0001193125-26-487475": 1796382940.8267417,
-  "sec-0001104659-26-134459": 1796382940.8267417,
-  "sec-0001628280-26-077285": 1796382940.8267417,
-  "sec-0001171843-26-007896": 1796382940.8267417,
-  "mx-55c002c1-cd5c-4c29-8c05-3ec26088c8fb": 1796382972.469192,
   "news-8850303": 1796386719.8566191,
   "news-8850304": 1796386719.8566191,
   "news-8850198": 1796386719.8566191,
@@ -564,7 +528,40 @@
   "sec-0001171843-26-007914": 1796641583.1655698,
   "mx-b0291883-9b4d-455a-8638-c278a14dcea5": 1796641609.458015,
   "mx-1ee25b8e-48f4-4d5b-979f-c5bcbadb7b0b": 1796641609.4583194,
-  "mx-d869deec-d6fe-42d2-92bb-7feaaa5af60a": 1796641609.458534
+  "mx-d869deec-d6fe-42d2-92bb-7feaaa5af60a": 1796641609.458534,
+  "news-8864437": 1796644903.2718298,
+  "news-8864333": 1796644903.2718298,
+  "news-8864337": 1796644903.2718298,
+  "news-8864338": 1796644903.2718298,
+  "sec-0001690585-26-000044": 1796644905.8426719,
+  "sec-0001437749-26-038976": 1796644905.8426719,
+  "sec-0001921963-26-000091": 1796644905.8426719,
+  "sec-0001564708-26-000276": 1796644905.8426719,
+  "sec-0000950157-26-001319": 1796644905.8426719,
+  "sec-0001628280-26-077532": 1796644905.8426719,
+  "sec-0001171843-26-007927": 1796644905.8426719,
+  "sec-0001140361-26-047087": 1796644905.8426719,
+  "sec-0000950142-26-003215": 1796644905.8426719,
+  "sec-0001467373-26-000051": 1796644905.8426719,
+  "sec-0001171843-26-007928": 1796644905.8426719,
+  "sec-0001193125-26-488888": 1796644905.8426719,
+  "sec-0001292814-26-005462": 1796644905.8426719,
+  "sec-0001193125-26-488884": 1796644905.8426719,
+  "sec-0001654954-26-010385": 1796644905.8426719,
+  "sec-0001171843-26-007926": 1796644905.8426719,
+  "sec-0001654954-26-010383": 1796644905.8426719,
+  "sec-0001193125-26-488860": 1796644905.8426719,
+  "sec-0001213900-26-127027": 1796644905.8426719,
+  "sec-0001171843-26-007925": 1796644905.8426719,
+  "sec-0001104659-26-134993": 1796644905.8426719,
+  "sec-0001575872-26-000827": 1796644905.8426719,
+  "sec-0001654954-26-010381": 1796644905.8426719,
+  "sec-0001493152-26-055491": 1796644905.8426719,
+  "sec-0001104659-26-134973": 1796644905.8426719,
+  "sec-0001104659-26-134970": 1796644905.8426719,
+  "sec-0001193125-26-488834": 1796644905.8426719,
+  "sec-0001104659-26-134960": 1796644905.8426719,
+  "sec-0002004711-26-000030": 1796644905.8426719
  },
  "caps": {
   "SXTP": {
@@ -768,8 +765,12 @@
    "t": 1796303860.9433134
   },
   "CUVL": {
-   "cap": 0.375624216,
-   "t": 1796303862.977746
+   "cap": 0.389255739,
+   "name": "Clinuvel Pharmaceuticals Ltd",
+   "exchange": "ASX - ALL MARKETS",
+   "country": "AU",
+   "industry": "Biotechnology",
+   "t": 1796644930.861707
   },
   "BHP": {
    "cap": 282.895723016,
@@ -1008,8 +1009,12 @@
    "t": 1796337409.8366694
   },
   "BSP": {
-   "cap": 28.18067674758969,
-   "t": 1796303946.2319276
+   "cap": 27.280945271000004,
+   "name": "Bending Spoons SpA",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IT",
+   "industry": "Technology",
+   "t": 1796644936.5935907
   },
   "HSBC": {
    "cap": 221.275312625,
@@ -3402,6 +3407,134 @@
    "country": "MX",
    "industry": "Transportation Infrastructure",
    "t": 1796641608.6265008
+  },
+  "DNTH": {
+   "cap": 4.862602405999999,
+   "name": "Dianthus Therapeutics, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1796644907.0715942
+  },
+  "AZIO": {
+   "cap": 0.006985706,
+   "name": "Azio AI Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Automobiles",
+   "t": 1796644908.2180426
+  },
+  "ATMU": {
+   "cap": 4.613229392999998,
+   "name": "Atmus Filtration Technologies Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Machinery",
+   "t": 1796644909.3668792
+  },
+  "SUIG": {
+   "cap": 0.049107757,
+   "name": "Sui Group Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1796644910.5106323
+  },
+  "OVV": {
+   "cap": 16.719016084659284,
+   "name": "Ovintiv Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1796644911.6618986
+  },
+  "ACN": {
+   "cap": 151.6781213502282,
+   "name": "Accenture PLC",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "IE",
+   "industry": "Technology",
+   "t": 1796644914.3056288
+  },
+  "BILI": {
+   "cap": 4.787459906855149,
+   "name": "Bilibili Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Media",
+   "t": 1796644917.8677597
+  },
+  "RYAAY": {
+   "cap": 23.76361,
+   "name": "Ryanair Holdings PLC",
+   "exchange": "IRISH STOCK EXCHANGE - ALL MARKET",
+   "country": "IE",
+   "industry": "Airlines",
+   "t": 1796644919.01213
+  },
+  "BN": {
+   "cap": 76.15850619859008,
+   "name": "Brookfield Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CA",
+   "industry": "Financial Services",
+   "t": 1796644920.5725422
+  },
+  "HLN": {
+   "cap": 31.603390117,
+   "name": "Haleon PLC",
+   "exchange": "LONDON STOCK EXCHANGE",
+   "country": "GB",
+   "industry": "Pharmaceuticals",
+   "t": 1796644922.5863318
+  },
+  "YIBO": {
+   "cap": 0.05643,
+   "name": "Planet Image International Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Commercial Services & Supplies",
+   "t": 1796644924.1019392
+  },
+  "ZTO": {
+   "cap": 119.022196307,
+   "name": "ZTO Express (Cayman) Inc",
+   "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
+   "country": "CN",
+   "industry": "Logistics & Transportation",
+   "t": 1796644925.269971
+  },
+  "PUK": {
+   "cap": 23.415622405999997,
+   "name": "Prudential PLC",
+   "exchange": "LONDON STOCK EXCHANGE",
+   "country": "HK",
+   "industry": "Insurance",
+   "t": 1796644929.32141
+  },
+  "ACB": {
+   "cap": 0.400387681,
+   "name": "Aurora Cannabis Inc",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Pharmaceuticals",
+   "t": 1796644932.716795
+  },
+  "KEP": {
+   "cap": 16370.083282471,
+   "name": "Korea Electric Power Corp",
+   "exchange": "KOREA EXCHANGE (STOCK MARKET)",
+   "country": "KR",
+   "industry": "Utilities",
+   "t": 1796644933.8676002
+  },
+  "ZH": {
+   "cap": 1.876200948,
+   "name": "Zhihu Inc",
+   "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
+   "country": "CN",
+   "industry": "Media",
+   "t": 1796644935.442806
   }
  },
  "pending": [
@@ -3410,6 +3543,24 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 9.53,
    "t": 1796641605.7102084
+  },
+  {
+   "ticker": "OVV",
+   "cat": "SEC 1.01",
+   "price": 62.22,
+   "t": 1796644913.1521645
+  },
+  {
+   "ticker": "ACN",
+   "cat": "SEC 5.02",
+   "price": 256.63,
+   "t": 1796644915.787922
+  },
+  {
+   "ticker": "RDY",
+   "cat": "6-K \ud83d\udc8a FDA approval",
+   "price": 15.26,
+   "t": 1796644928.1713552
   }
  ],
  "stats": {
@@ -3838,9 +3989,27 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1796641605.7102065,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "OVV",
+   "cat": "SEC 1.01",
+   "t": 1796644913.1521616,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "ACN",
+   "cat": "SEC 5.02",
+   "t": 1796644915.7879193,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "RDY",
+   "cat": "6-K \ud83d\udc8a FDA approval",
+   "t": 1796644928.171353,
+   "headline": "6-K: \ud83d\udc8a FDA approval"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796641609.0619674,
- "mx_turn": 95
+ "mx_last": 1796644937.009754,
+ "mx_turn": 96
 }
