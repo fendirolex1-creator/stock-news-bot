@@ -1,9 +1,5 @@
 {
  "sent": {
-  "news-8854615": 1796469555.4553392,
-  "news-8854716": 1796469555.4553392,
-  "news-8854616": 1796469555.4553392,
-  "news-8854717": 1796469555.4553392,
   "news-8854816": 1796472626.1556222,
   "news-8855016": 1796476145.5948136,
   "news-8855323": 1796480060.3591328,
@@ -628,7 +624,55 @@
   "news-8869019": 1796727183.2317965,
   "news-8869020": 1796727183.2317965,
   "news-8869017": 1796727183.2317965,
-  "news-8868913": 1796727183.2317965
+  "news-8868913": 1796727183.2317965,
+  "news-8869120": 1796730391.2844174,
+  "news-8869122": 1796730391.2844174,
+  "sec-0001493152-26-055756": 1796730393.8827798,
+  "sec-0001260221-26-000079": 1796730393.8827798,
+  "sec-0000012208-26-000071": 1796730393.8827798,
+  "sec-0001437749-26-039097": 1796730393.8827798,
+  "sec-0000730263-26-000038": 1796730393.8827798,
+  "sec-0001837240-26-000053": 1796730393.8827798,
+  "sec-0001193125-26-490196": 1796730393.8827798,
+  "sec-0001213900-26-127430": 1796730393.8827798,
+  "sec-0001493152-26-055736": 1796730393.8827798,
+  "sec-0001493152-26-055735": 1796730393.8827798,
+  "sec-0001104659-26-135370": 1796730393.8827798,
+  "sec-0000840489-26-000108": 1796730393.8827798,
+  "sec-0001104659-26-135365": 1796730393.8827798,
+  "sec-0001104659-26-135363": 1796730393.8827798,
+  "sec-0000918541-26-000124": 1796730393.8827798,
+  "sec-0001213900-26-127423": 1796730393.8827798,
+  "sec-0001193125-26-490052": 1796730393.8827798,
+  "sec-0001352010-26-000060": 1796730393.8827798,
+  "sec-0001104659-26-135321": 1796730393.8827798,
+  "sec-0001193125-26-489977": 1796730393.8827798,
+  "sec-0001601712-26-000049": 1796730393.8827798,
+  "sec-0001601712-26-000047": 1796730393.8827798,
+  "sec-0001104659-26-135315": 1796730393.8827798,
+  "sec-0001232582-26-000226": 1796730393.8827798,
+  "sec-0001140361-26-047249": 1796730393.8827798,
+  "sec-0001564708-26-000277": 1796730393.8827798,
+  "sec-0001178913-26-005576": 1796730393.8827798,
+  "sec-0001193125-26-490216": 1796730393.8827798,
+  "sec-0001171843-26-007950": 1796730393.8827798,
+  "sec-0001213900-26-127440": 1796730393.8827798,
+  "sec-0001654954-26-010417": 1796730393.8827798,
+  "sec-0001193125-26-490199": 1796730393.8827798,
+  "sec-0001213900-26-127436": 1796730393.8827798,
+  "sec-0001193125-26-490197": 1796730393.8827798,
+  "sec-0001178913-26-005574": 1796730393.8827798,
+  "sec-0001193125-26-490195": 1796730393.8827798,
+  "sec-0001493152-26-055740": 1796730393.8827798,
+  "sec-0001171843-26-007949": 1796730393.8827798,
+  "sec-0001171843-26-007948": 1796730393.8827798,
+  "sec-0001193125-26-490191": 1796730393.8827798,
+  "sec-0001654954-26-010415": 1796730393.8827798,
+  "sec-0001104659-26-135377": 1796730393.8827798,
+  "sec-0001104659-26-135374": 1796730393.8827798,
+  "sec-0001437749-26-039092": 1796730393.8827798,
+  "sec-0001213900-26-127427": 1796730393.8827798,
+  "sec-0001213900-26-127387": 1796730393.8827798
  },
  "caps": {
   "SXTP": {
@@ -796,8 +840,12 @@
    "t": 1796303840.398632
   },
   "TM": {
-   "cap": 40771.434408203,
-   "t": 1796303841.5514307
+   "cap": 41138.53126171901,
+   "name": "Toyota Motor Corp",
+   "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
+   "country": "JP",
+   "industry": "Automobiles",
+   "t": 1796730415.0971448
   },
   "VIST": {
    "cap": 148.31028,
@@ -4766,15 +4814,201 @@
    "country": "US",
    "industry": "Road & Rail",
    "t": 1796683565.5316913
+  },
+  "THO": {
+   "cap": 3.797412872304547,
+   "name": "THOR Industries, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Automobiles",
+   "t": 1796730395.1710699
+  },
+  "SYM": {
+   "cap": 22.347360000000002,
+   "name": "Symbotic Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Machinery",
+   "t": 1796730396.3137755
+  },
+  "CYTK": {
+   "cap": 8.390240391722141,
+   "name": "Cytokinetics, Incorporated",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1796730398.9406633
+  },
+  "VIVC": {
+   "cap": 0.00068,
+   "name": "Vivic Corp",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1796730400.1008747
+  },
+  "EPAM": {
+   "cap": 8.420891343806186,
+   "name": "EPAM Systems, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796730401.2471864
+  },
+  "NBR": {
+   "cap": 1.1722470765906834,
+   "name": "Nabors Industries Ltd.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "BM",
+   "industry": "Energy",
+   "t": 1796730402.3960898
+  },
+  "CBRL": {
+   "cap": 1.6531392119605492,
+   "name": "Cracker Barrel Old Country Store Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1796730403.5505917
+  },
+  "AHT": {
+   "cap": 0.012292645999999999,
+   "name": "Ashford Hospitality Trust Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Real Estate",
+   "t": 1796730404.6967654
+  },
+  "ALLT": {
+   "cap": 0.45802573957569287,
+   "name": "Allot Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IL",
+   "industry": "Technology",
+   "t": 1796730406.0086372
+  },
+  "STN": {
+   "cap": 14.428649461000001,
+   "name": "Stantec Inc",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Construction",
+   "t": 1796730407.1607122
+  },
+  "CRE": {
+   "cap": 0.0047733458484999994,
+   "name": "Cre8 Enterprise Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Commercial Services & Supplies",
+   "t": 1796730409.3569438
+  },
+  "WSE": {
+   "cap": 10.84413,
+   "name": "Wise Group PLC",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GB",
+   "industry": "Financial Services",
+   "t": 1796730410.5054736
+  },
+  "SKHY": {
+   "cap": 883580.818237305,
+   "name": "SK Hynix Inc",
+   "exchange": "KOREA EXCHANGE (STOCK MARKET)",
+   "country": "KR",
+   "industry": "Semiconductors",
+   "t": 1796730412.3027458
+  },
+  "AURE": {
+   "cap": 0.014534424921153847,
+   "name": "Aurelion Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Financial Services",
+   "t": 1796730413.9500546
+  },
+  "ESLT": {
+   "cap": 113.46422026,
+   "name": "Elbit Systems Ltd",
+   "exchange": "TEL AVIV STOCK EXCHANGE",
+   "country": "IL",
+   "industry": "Aerospace & Defense",
+   "t": 1796730418.553988
+  },
+  "HDB": {
+   "cap": 13313.371458851001,
+   "name": "HDFC Bank Ltd",
+   "exchange": "NATIONAL STOCK EXCHANGE OF INDIA",
+   "country": "IN",
+   "industry": "Banking",
+   "t": 1796730420.6072702
+  },
+  "FEBO": {
+   "cap": 0.009513750000000001,
+   "name": "Fenbo Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Consumer products",
+   "t": 1796730422.5749533
+  },
+  "EQNR": {
+   "cap": 934.065672641,
+   "name": "Equinor ASA",
+   "exchange": "OSLO BORS ASA",
+   "country": "NO",
+   "industry": "Energy",
+   "t": 1796730423.7214942
+  },
+  "ING": {
+   "cap": 76.66199707,
+   "name": "ING Groep NV",
+   "exchange": "NYSE EURONEXT - EURONEXT AMSTERDAM",
+   "country": "NL",
+   "industry": "Banking",
+   "t": 1796730425.3968914
+  },
+  "RTO": {
+   "cap": 9.78736334,
+   "name": "Rentokil Initial PLC",
+   "exchange": "LONDON STOCK EXCHANGE",
+   "country": "GB",
+   "industry": "Commercial Services & Supplies",
+   "t": 1796730429.2503257
+  },
+  "DOYU": {
+   "cap": 0.10019381,
+   "name": "Douyu International Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Media",
+   "t": 1796730430.3974357
+  },
+  "ATHE": {
+   "cap": 0.05155894,
+   "name": "Alterity Therapeutics Ltd",
+   "exchange": "ASX - ALL MARKETS",
+   "country": "AU",
+   "industry": "Biotechnology",
+   "t": 1796730431.5435343
+  },
+  "IMRN": {
+   "cap": 0.014205315999999999,
+   "name": "Immuron Ltd",
+   "exchange": "ASX - ALL MARKETS",
+   "country": "AU",
+   "industry": "Biotechnology",
+   "t": 1796730432.695929
+  },
+  "EDHL": {
+   "cap": 0.045826821746093746,
+   "name": "Everbright Digital Holding Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Media",
+   "t": 1796730433.8510733
   }
  },
  "pending": [
-  {
-   "ticker": "LOMA",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 9.53,
-   "t": 1796641605.7102084
-  },
   {
    "ticker": "OVV",
    "cat": "SEC 1.01",
@@ -4924,6 +5158,24 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 262.91,
    "t": 1796683561.9006205
+  },
+  {
+   "ticker": "SYM",
+   "cat": "SEC 5.02",
+   "price": 36.95,
+   "t": 1796730397.7993503
+  },
+  {
+   "ticker": "TM",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 216.81,
+   "t": 1796730417.4100804
+  },
+  {
+   "ticker": "ING",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 30.07,
+   "t": 1796730427.7037373
   }
  ],
  "stats": {
@@ -4948,9 +5200,9 @@
    "up": 3
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 11,
-   "sum": -16.19672804866982,
-   "up": 3
+   "n": 12,
+   "sum": -16.091796254336135,
+   "up": 4
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
    "n": 3,
@@ -5502,9 +5754,27 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1796683561.900619,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "SYM",
+   "cat": "SEC 5.02",
+   "t": 1796730397.7993479,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "TM",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1796730417.410078,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "ING",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1796730427.7037356,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796727186.4642613,
- "mx_turn": 118
+ "mx_last": 1796730433.8522983,
+ "mx_turn": 119
 }
