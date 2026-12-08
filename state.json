@@ -989,7 +989,25 @@
   "sec-0001171843-26-007958": 1796768384.453027,
   "sec-0001193125-26-491059": 1796768384.453027,
   "sec-0001213900-26-127695": 1796768384.453027,
-  "sec-0001213900-26-127693": 1796768384.453027
+  "sec-0001213900-26-127693": 1796768384.453027,
+  "news-8871247": 1796772023.2431831,
+  "news-8871248": 1796772023.2431831,
+  "sec-0001193125-26-491138": 1796772025.7192173,
+  "sec-0001493152-26-055903": 1796772025.7192173,
+  "sec-0001213900-26-127742": 1796772025.7192173,
+  "sec-0001213900-26-127740": 1796772025.7192173,
+  "sec-0001193125-26-491128": 1796772025.7192173,
+  "sec-0001654954-26-010445": 1796772025.7192173,
+  "sec-0001193125-26-491122": 1796772025.7192173,
+  "sec-0001501697-26-000094": 1796772025.7192173,
+  "sec-0001628280-26-077966": 1796772025.7192173,
+  "sec-0000844965-26-000074": 1796772025.7192173,
+  "sec-0001104659-26-135643": 1796772025.7192173,
+  "sec-0001493152-26-055898": 1796772025.7192173,
+  "sec-0001493152-26-055897": 1796772025.7192173,
+  "sec-0001104659-26-135639": 1796772025.7192173,
+  "mx-d835599e-93dd-4494-bbbc-ed534e7ea578": 1796772043.539092,
+  "mx-2c082f0f-b83b-475a-a286-8af2a5b5a0cb": 1796772043.5396068
  },
  "caps": {
   "SXTP": {
@@ -6371,33 +6389,81 @@
    "country": "CN",
    "industry": "Pharmaceuticals",
    "t": 1796768450.4724798
+  },
+  "CELU": {
+   "cap": 0.019976637939297125,
+   "name": "Celularity Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1796772026.9486165
+  },
+  "VEEA": {
+   "cap": 0.01499,
+   "name": "Veea Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796772028.1035912
+  },
+  "GNVR": {
+   "cap": 0.004412906404074703,
+   "name": "Genvor Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1796772029.2366142
+  },
+  "CVM": {
+   "cap": 0.01864432498333334,
+   "name": "CEL-SCI Corp",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1796772030.3779721
+  },
+  "XFOR": {
+   "cap": 0.33214,
+   "name": "X4 Pharmaceuticals, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1796772031.5323975
+  },
+  "XRN": {
+   "cap": 0.40203,
+   "name": "Chiron Real Estate Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Real Estate",
+   "t": 1796772032.6672359
+  },
+  "TTI": {
+   "cap": 0.9024542874430379,
+   "name": "TETRA Technologies, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1796772033.8253856
+  },
+  "FNV": {
+   "cap": 73.78052244499999,
+   "name": "Franco-Nevada Corp",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1796772040.737451
+  },
+  "VIVO": {
+   "cap": 0.08231999999999999,
+   "name": "VivoPower PLC",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GB",
+   "industry": "Utilities",
+   "t": 1796772043.4014711
   }
  },
  "pending": [
-  {
-   "ticker": "LOW",
-   "cat": "SEC 5.02",
-   "price": 233.35,
-   "t": 1796683536.5309033
-  },
-  {
-   "ticker": "ALB",
-   "cat": "SEC 2.05",
-   "price": 84.42,
-   "t": 1796683543.0405622
-  },
-  {
-   "ticker": "ALLE",
-   "cat": "SEC 5.02",
-   "price": 190.48,
-   "t": 1796683553.2901578
-  },
-  {
-   "ticker": "ASR",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 262.91,
-   "t": 1796683561.9006205
-  },
   {
    "ticker": "SYM",
    "cat": "SEC 5.02",
@@ -6573,8 +6639,8 @@
    "up": 10
   },
   "SEC 5.02": {
-   "n": 29,
-   "sum": -13.595576722547355,
+   "n": 31,
+   "sum": -16.12113888539878,
    "up": 7
   },
   "6-K \ud83d\udcb0 Buyback / split": {
@@ -6583,8 +6649,8 @@
    "up": 3
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 12,
-   "sum": -16.091796254336135,
+   "n": 13,
+   "sum": -17.985980575967123,
    "up": 4
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
@@ -6606,6 +6672,11 @@
    "n": 1,
    "sum": 2.2280471821756187,
    "up": 1
+  },
+  "SEC 2.05": {
+   "n": 1,
+   "sum": -5.579246624022749,
+   "up": 0
   }
  },
  "alerts": [
@@ -7307,6 +7378,6 @@
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796768450.4735513,
- "mx_turn": 130
+ "mx_last": 1796772043.402976,
+ "mx_turn": 131
 }
