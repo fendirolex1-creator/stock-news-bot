@@ -1,6 +1,5 @@
 {
  "sent": {
-  "news-8855016": 1796476145.5948136,
   "news-8855323": 1796480060.3591328,
   "news-8855326": 1796482559.260147,
   "news-8855531": 1796484894.6121767,
@@ -709,7 +708,63 @@
   "sec-0001104659-26-135405": 1796734139.2908359,
   "sec-0001999371-26-027169": 1796734139.2908359,
   "sec-0001193125-26-490239": 1796734139.2908359,
-  "sec-0001575872-26-000829": 1796734139.2908359
+  "sec-0001575872-26-000829": 1796734139.2908359,
+  "news-8869449": 1796738426.9526854,
+  "news-8869447": 1796738426.9526854,
+  "news-8869450": 1796738426.9526854,
+  "news-8869448": 1796738426.9526854,
+  "news-8869552": 1796738426.9526854,
+  "news-8869446": 1796738426.9526854,
+  "sec-0001140361-26-047299": 1796738429.7986658,
+  "sec-0001330399-26-000175": 1796738429.7986658,
+  "sec-0001279569-26-001132": 1796738429.7986658,
+  "sec-0001437749-26-039106": 1796738429.7986658,
+  "sec-0001477932-26-007457": 1796738429.7986658,
+  "sec-0001493152-26-055777": 1796738429.7986658,
+  "sec-0001822928-26-000097": 1796738429.7986658,
+  "sec-0001213900-26-127473": 1796738429.7986658,
+  "sec-0001437749-26-039103": 1796738429.7986658,
+  "sec-0001193125-26-490287": 1796738429.7986658,
+  "sec-0001628280-26-077821": 1796738429.7986658,
+  "sec-0001185185-26-005852": 1796738429.7986658,
+  "sec-0001104659-26-135418": 1796738429.7986658,
+  "sec-0001493152-26-055776": 1796738429.7986658,
+  "sec-0001493152-26-055775": 1796738429.7986658,
+  "sec-0001493152-26-055774": 1796738429.7986658,
+  "sec-0001628280-26-077820": 1796738429.7986658,
+  "sec-0001603923-26-000153": 1796738429.7986658,
+  "sec-0001628280-26-077816": 1796738429.7986658,
+  "sec-0001104659-26-135415": 1796738429.7986658,
+  "sec-0001663577-26-000381": 1796738429.7986658,
+  "sec-0001193125-26-490278": 1796738429.7986658,
+  "sec-0001817358-26-000160": 1796738429.7986658,
+  "sec-0001628280-26-077810": 1796738429.7986658,
+  "sec-0001728117-26-000132": 1796738429.7986658,
+  "sec-0001437749-26-039102": 1796738429.7986658,
+  "sec-0001493152-26-055771": 1796738429.7986658,
+  "sec-0001213900-26-127455": 1796738429.7986658,
+  "sec-0001493152-26-055769": 1796738429.7986658,
+  "sec-0001437749-26-039101": 1796738429.7986658,
+  "sec-0001140361-26-047293": 1796738429.7986658,
+  "sec-0001828972-26-000186": 1796738429.7986658,
+  "sec-0001493152-26-055779": 1796738429.7986658,
+  "sec-0001213900-26-127475": 1796738429.7986658,
+  "sec-0001731122-26-001522": 1796738429.7986658,
+  "sec-0001178913-26-005583": 1796738429.7986658,
+  "sec-0001213900-26-127472": 1796738429.7986658,
+  "sec-0001132597-26-000289": 1796738429.7986658,
+  "sec-0001213900-26-127469": 1796738429.7986658,
+  "sec-0001213900-26-127468": 1796738429.7986658,
+  "sec-0001213900-26-127465": 1796738429.7986658,
+  "sec-0001213900-26-127464": 1796738429.7986658,
+  "sec-0001213900-26-127460": 1796738429.7986658,
+  "sec-0001171843-26-007953": 1796738429.7986658,
+  "sec-0001178913-26-005578": 1796738429.7986658,
+  "sec-0001213900-26-127456": 1796738429.7986658,
+  "sec-0001213900-26-127458": 1796738429.7986658,
+  "sec-0001493152-26-055770": 1796738429.7986658,
+  "sec-0001213900-26-127457": 1796738429.7986658,
+  "sec-0000950157-26-001330": 1796738429.7986658
  },
  "caps": {
   "SXTP": {
@@ -5207,15 +5262,241 @@
    "country": "MX",
    "industry": "Transportation Infrastructure",
    "t": 1796734167.9735887
+  },
+  "CENN": {
+   "cap": 0.00608269081858407,
+   "name": "Cenntro Inc (The Corporation)",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Automobiles",
+   "t": 1796738431.1365952
+  },
+  "GRUSF": {
+   "cap": 0.127468877,
+   "name": "Grown Rogue International Inc",
+   "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1796738432.4070263
+  },
+  "EDBL": {
+   "cap": 0.0012855444054878046,
+   "name": "Edible Garden AG Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Food Products",
+   "t": 1796738433.6469805
+  },
+  "HLLY": {
+   "cap": 0.3016847735555555,
+   "name": "Holley Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Auto Components",
+   "t": 1796738434.8245142
+  },
+  "VRA": {
+   "cap": 0.18935,
+   "name": "Vera Bradley Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Textiles, Apparel & Luxury Goods",
+   "t": 1796738436.0911596
+  },
+  "NTWO": {
+   "cap": 0.10034417729643184,
+   "name": "Newbury Street II Acquisition Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1796738437.333396
+  },
+  "SCIA": {
+   "cap": 0.03524402378973717,
+   "name": "SCI Engineered Materials Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Semiconductors",
+   "t": 1796738438.591898
+  },
+  "MTWO": {
+   "cap": 0.01659589471428572,
+   "name": "M2I Global Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796738439.78279
+  },
+  "ACNB": {
+   "cap": 0.6355757045781102,
+   "name": "ACNB Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1796738440.9739
+  },
+  "LPLA": {
+   "cap": 20.82590669374665,
+   "name": "LPL Financial Holdings Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1796738442.263048
+  },
+  "KULR": {
+   "cap": 0.06062751332846714,
+   "name": "KULR Technology Group Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1796738445.190313
+  },
+  "GPC": {
+   "cap": 17.186211639813493,
+   "name": "Genuine Parts Co",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Distributors",
+   "t": 1796738446.3750913
+  },
+  "ASO": {
+   "cap": 3.8197387954175195,
+   "name": "Academy Sports and Outdoors, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Retail",
+   "t": 1796738449.2481813
+  },
+  "YEXT": {
+   "cap": 0.71166,
+   "name": "Yext, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796738450.5204165
+  },
+  "NWTG": {
+   "cap": 0.010989505220338983,
+   "name": "Newton Golf Company Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Leisure Products",
+   "t": 1796738451.7665336
+  },
+  "BZFD": {
+   "cap": 0.05848627848208034,
+   "name": "BuzzFeed, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Media",
+   "t": 1796738452.9512174
+  },
+  "RMSG": {
+   "cap": 0.0026645966006079032,
+   "name": "Real Messenger Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Real Estate",
+   "t": 1796738458.1156638
+  },
+  "TLSA": {
+   "cap": 0.12327940660038837,
+   "name": "Tiziana Life Sciences Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GB",
+   "industry": "Biotechnology",
+   "t": 1796738459.4558914
+  },
+  "CDTG": {
+   "cap": 0.0029971610697087374,
+   "name": "CDT Environmental Technology Investment Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Commercial Services & Supplies",
+   "t": 1796738460.663598
+  },
+  "MNDO": {
+   "cap": 0.024234820896,
+   "name": "Mind CTI Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IL",
+   "industry": "Technology",
+   "t": 1796738461.9581802
+  },
+  "CBAT": {
+   "cap": 0.08422240657515401,
+   "name": "CBAK Energy Technology Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Electrical Equipment",
+   "t": 1796738463.1745737
+  },
+  "AIFU": {
+   "cap": 0.8519030710812444,
+   "name": "AIFU Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Insurance",
+   "t": 1796738465.5565372
+  },
+  "YOUL": {
+   "cap": 0.01993,
+   "name": "Youlife Group Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Professional Services",
+   "t": 1796738466.8037074
+  },
+  "OR": {
+   "cap": 9.622206934,
+   "name": "OR Royalties Inc",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1796738468.0515256
+  },
+  "SILC": {
+   "cap": 0.2607116452897242,
+   "name": "Silicom Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IL",
+   "industry": "Communications",
+   "t": 1796738469.2375448
+  },
+  "RLNDF": {
+   "cap": 0.04492,
+   "name": "RoyaLand Company Ltd",
+   "exchange": "OTC MARKETS",
+   "country": "BM",
+   "industry": "Media",
+   "t": 1796738471.4238853
+  },
+  "GNS": {
+   "cap": 0.011279430962890972,
+   "name": "Genius Group Ltd",
+   "exchange": "NYSE MKT LLC",
+   "country": "SG",
+   "industry": "Diversified Consumer Services",
+   "t": 1796738472.6197886
+  },
+  "NA": {
+   "cap": 0.024867504529411763,
+   "name": "Nano Labs Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Semiconductors",
+   "t": 1796738473.894306
+  },
+  "DHT": {
+   "cap": 3.693907148213636,
+   "name": "DHT Holdings, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "BM",
+   "industry": "Energy",
+   "t": 1796738475.162306
   }
  },
  "pending": [
-  {
-   "ticker": "NVO",
-   "cat": "6-K \ud83d\udcb0 Buyback / split",
-   "price": 41.23,
-   "t": 1796649153.2277677
-  },
   {
    "ticker": "CLH",
    "cat": "SEC 5.02",
@@ -5377,6 +5658,18 @@
    "cat": "SEC 2.02",
    "price": 3237.06,
    "t": 1796734158.6811798
+  },
+  {
+   "ticker": "LPLA",
+   "cat": "SEC 5.02",
+   "price": 267.45,
+   "t": 1796738443.947453
+  },
+  {
+   "ticker": "GPC",
+   "cat": "SEC 5.02",
+   "price": 124.66,
+   "t": 1796738447.966988
   }
  ],
  "stats": {
@@ -5396,8 +5689,8 @@
    "up": 4
   },
   "6-K \ud83d\udcb0 Buyback / split": {
-   "n": 6,
-   "sum": 7.739894444475036,
+   "n": 7,
+   "sum": 6.963760561380204,
    "up": 3
   },
   "6-K \ud83e\udd1d Deal / takeover": {
@@ -5996,9 +6289,21 @@
    "cat": "SEC 2.02",
    "t": 1796734158.681178,
    "headline": "8-K: \ud83d\udcca Earnings results"
+  },
+  {
+   "ticker": "LPLA",
+   "cat": "SEC 5.02",
+   "t": 1796738443.947451,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "GPC",
+   "cat": "SEC 5.02",
+   "t": 1796738447.9669852,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796734169.767115,
- "mx_turn": 120
+ "mx_last": 1796738475.1633284,
+ "mx_turn": 121
 }
