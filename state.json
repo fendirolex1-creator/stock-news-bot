@@ -1,21 +1,5 @@
 {
  "sent": {
-  "news-8845101": 1796561202.2858076,
-  "news-8844066": 1796561202.2858076,
-  "news-8844067": 1796561202.2858076,
-  "news-8844068": 1796561202.2858076,
-  "news-8844069": 1796561202.2858076,
-  "news-8844070": 1796561202.2858076,
-  "news-8844071": 1796561202.2858076,
-  "news-8844072": 1796561202.2858076,
-  "news-8841968": 1796561202.2858076,
-  "news-8841969": 1796561202.2858076,
-  "news-8841970": 1796561202.2858076,
-  "news-8841971": 1796561202.2858076,
-  "news-8841972": 1796561202.2858076,
-  "news-8841973": 1796561202.2858076,
-  "mx-649d3461-9d6e-4cd8-93a7-c1f691c19f49": 1796561205.6113517,
-  "news-8860056": 1796565021.2775126,
   "news-8860158": 1796567542.0009058,
   "news-8860157": 1796567542.0009058,
   "news-8860057": 1796567542.0009058,
@@ -1120,7 +1104,72 @@
   "sec-0001193125-26-491208": 1796819439.3811932,
   "sec-0001104659-26-135653": 1796819439.3811932,
   "mx-d14db066-1db8-41c4-aafd-a6cf2081f7c9": 1796819505.4154763,
-  "mx-ede3d910-14bb-4800-aa18-00bd2abe07c5": 1796819505.4158897
+  "mx-ede3d910-14bb-4800-aa18-00bd2abe07c5": 1796819505.4158897,
+  "news-8874371": 1796826116.0920694,
+  "news-8874370": 1796826116.0920694,
+  "news-8874272": 1796826116.0920694,
+  "news-8874151": 1796826116.0920694,
+  "news-8874270": 1796826116.0920694,
+  "news-8874150": 1796826116.0920694,
+  "news-8874042": 1796826116.0920694,
+  "news-8873941": 1796826116.0920694,
+  "news-8874162": 1796826116.0920694,
+  "news-8874271": 1796826116.0920694,
+  "news-8874273": 1796826116.0920694,
+  "news-8873942": 1796826116.0920694,
+  "news-8874262": 1796826116.0920694,
+  "sec-0001104659-26-135799": 1796826119.2888563,
+  "sec-0001493152-26-055956": 1796826119.2888563,
+  "sec-0001104659-26-135790": 1796826119.2888563,
+  "sec-0001331463-26-000239": 1796826119.2888563,
+  "sec-0001125376-26-000050": 1796826119.2888563,
+  "sec-0001002638-26-000111": 1796826119.2888563,
+  "sec-0001140361-26-047465": 1796826119.2888563,
+  "sec-0000950103-26-019021": 1796826119.2888563,
+  "sec-0001331463-26-000236": 1796826119.2888563,
+  "sec-0001628280-26-078034": 1796826119.2888563,
+  "sec-0001140361-26-047463": 1796826119.2888563,
+  "sec-0001140361-26-047461": 1796826119.2888563,
+  "sec-0001833197-26-000041": 1796826119.2888563,
+  "sec-0001213900-26-127869": 1796826119.2888563,
+  "sec-0001493152-26-055950": 1796826119.2888563,
+  "sec-0001493152-26-055951": 1796826119.2888563,
+  "sec-0001104659-26-135778": 1796826119.2888563,
+  "sec-0001437749-26-039193": 1796826119.2888563,
+  "sec-0001764013-26-000138": 1796826119.2888563,
+  "sec-0001193125-26-491570": 1796826119.2888563,
+  "sec-0001683168-26-009371": 1796826119.2888563,
+  "sec-0001834376-26-000062": 1796826119.2888563,
+  "sec-0001213900-26-127861": 1796826119.2888563,
+  "sec-0001213900-26-127859": 1796826119.2888563,
+  "sec-0001104659-26-135773": 1796826119.2888563,
+  "sec-0001062993-26-006450": 1796826119.2888563,
+  "sec-0001405495-26-000085": 1796826119.2888563,
+  "sec-0001193125-26-491567": 1796826119.2888563,
+  "sec-0001628280-26-078023": 1796826119.2888563,
+  "sec-0000934549-26-000053": 1796826119.2888563,
+  "sec-0000016732-26-000044": 1796826119.2888563,
+  "sec-0001524358-26-000044": 1796826119.2888563,
+  "sec-0001206774-26-000630": 1796826119.2888563,
+  "sec-0001858681-26-000074": 1796826119.2888563,
+  "sec-0001295810-26-000011": 1796826119.2888563,
+  "sec-0001104659-26-135797": 1796826119.2888563,
+  "sec-0001493152-26-055954": 1796826119.2888563,
+  "sec-0001493152-26-055953": 1796826119.2888563,
+  "sec-0002063345-26-000022": 1796826119.2888563,
+  "sec-0001178913-26-005608": 1796826119.2888563,
+  "sec-0001193125-26-491579": 1796826119.2888563,
+  "sec-0001185185-26-005883": 1796826119.2888563,
+  "sec-0001213900-26-127870": 1796826119.2888563,
+  "sec-0001213900-26-127871": 1796826119.2888563,
+  "sec-0001493152-26-055949": 1796826119.2888563,
+  "sec-0001140361-26-047456": 1796826119.2888563,
+  "sec-0001213900-26-127867": 1796826119.2888563,
+  "sec-0001493152-26-055947": 1796826119.2888563,
+  "sec-0001824814-26-000047": 1796826119.2888563,
+  "sec-0001171843-26-007967": 1796826119.2888563,
+  "sec-0001554855-26-002483": 1796826119.2888563,
+  "mx-0d52b408-790e-4b4e-9dd3-7b5270ff5c45": 1796826155.7569308
  },
  "caps": {
   "SXTP": {
@@ -1168,8 +1217,12 @@
    "t": 1796303786.7387996
   },
   "SLNH": {
-   "cap": 0.11165824279165491,
-   "t": 1796303789.4405627
+   "cap": 0.07847654033873876,
+   "name": "Soluna Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796826126.0612898
   },
   "NCPL": {
    "cap": 0.008971914266129031,
@@ -6830,39 +6883,169 @@
    "country": "CA",
    "industry": "Communications",
    "t": 1796819505.0511787
+  },
+  "MOD": {
+   "cap": 10.882493474056012,
+   "name": "Modine Manufacturing Company",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Building",
+   "t": 1796826120.731009
+  },
+  "RAVE": {
+   "cap": 0.030928816672727275,
+   "name": "Rave Restaurant Group Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1796826123.6586068
+  },
+  "SIF": {
+   "cap": 0.10707067593321819,
+   "name": "SIFCO Industries Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Aerospace & Defense",
+   "t": 1796826124.85984
+  },
+  "PPIH": {
+   "cap": 0.21561516694400898,
+   "name": "Perma-Pipe International Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Machinery",
+   "t": 1796826127.2788155
+  },
+  "LSAK": {
+   "cap": 0.29163567016037734,
+   "name": "Lesaka Technologies Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "ZA",
+   "industry": "Financial Services",
+   "t": 1796826128.4812772
+  },
+  "AWI": {
+   "cap": 7.487849033005403,
+   "name": "Armstrong World Industries, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Building",
+   "t": 1796826129.679371
+  },
+  "BBTX": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1796826130.8783603
+  },
+  "CLX": {
+   "cap": 13.736903453573943,
+   "name": "The Clorox Company",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Consumer products",
+   "t": 1796826132.0787125
+  },
+  "APO": {
+   "cap": 69.8422652598969,
+   "name": "Apollo Global Management, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1796826134.9602702
+  },
+  "OKYO": {
+   "cap": 0.1007606892565445,
+   "name": "OKYO Pharma Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GB",
+   "industry": "Biotechnology",
+   "t": 1796826138.0756452
+  },
+  "CDLR": {
+   "cap": 21.573074435,
+   "name": "Cadeler A/S",
+   "exchange": "OSLO BORS ASA",
+   "country": "DK",
+   "industry": "Construction",
+   "t": 1796826139.277059
+  },
+  "PHI": {
+   "cap": 194.66626330600002,
+   "name": "PLDT Inc",
+   "exchange": "PHILIPPINE STOCK EXCHANGE, INC.",
+   "country": "PH",
+   "industry": "Telecommunication",
+   "t": 1796826142.624506
+  },
+  "SAGT": {
+   "cap": 0.02475,
+   "name": "Sagtec Global Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "MY",
+   "industry": "Technology",
+   "t": 1796826144.2785492
+  },
+  "MMA": {
+   "cap": 0.005619807674538428,
+   "name": "Mixed Martial Arts Group Ltd",
+   "exchange": "NYSE MKT LLC",
+   "country": "AU",
+   "industry": "Diversified Consumer Services",
+   "t": 1796826145.480221
+  },
+  "IPX": {
+   "cap": 0.684753662,
+   "name": "Iperionx Ltd",
+   "exchange": "ASX - ALL MARKETS",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1796826146.676763
+  },
+  "TRBG": {
+   "cap": 0.2729341,
+   "name": "Turbogen Ltd",
+   "exchange": "TEL AVIV STOCK EXCHANGE",
+   "country": "IL",
+   "industry": "Electrical Equipment",
+   "t": 1796826147.880662
+  },
+  "ELOG": {
+   "cap": 0.03259328,
+   "name": "Eastern International Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Road & Rail",
+   "t": 1796826149.0843797
+  },
+  "CGNT": {
+   "cap": 0.5951926302666669,
+   "name": "COGNYTE SOFTWARE LTD.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IL",
+   "industry": "Technology",
+   "t": 1796826150.2873418
+  },
+  "MICC": {
+   "cap": 11.291294252,
+   "name": "Magnum Ice Cream Company NV",
+   "exchange": "NYSE EURONEXT - EURONEXT AMSTERDAM",
+   "country": "NL",
+   "industry": "Food Products",
+   "t": 1796826151.5012934
+  },
+  "CSANY": {
+   "cap": 14.686689111,
+   "name": "Cosan SA",
+   "exchange": "B3 S.A.",
+   "country": "BR",
+   "industry": "Retail",
+   "t": 1796826153.1112182
   }
  },
  "pending": [
-  {
-   "ticker": "SAIL",
-   "cat": "SEC 2.02",
-   "price": 23.57,
-   "t": 1796734147.6532621
-  },
-  {
-   "ticker": "SUNB",
-   "cat": "SEC 2.02",
-   "price": 80.64,
-   "t": 1796734152.6166224
-  },
-  {
-   "ticker": "AZO",
-   "cat": "SEC 2.02",
-   "price": 3237.06,
-   "t": 1796734158.6811798
-  },
-  {
-   "ticker": "LPLA",
-   "cat": "SEC 5.02",
-   "price": 267.45,
-   "t": 1796738443.947453
-  },
-  {
-   "ticker": "GPC",
-   "cat": "SEC 5.02",
-   "price": 124.66,
-   "t": 1796738447.966988
-  },
   {
    "ticker": "ITUB",
    "cat": "6-K \u2696\ufe0f Legal / government",
@@ -6994,6 +7177,36 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 81.6,
    "t": 1796819490.8949497
+  },
+  {
+   "ticker": "MOD",
+   "cat": "SEC 1.01",
+   "price": 204.57,
+   "t": 1796826122.4623766
+  },
+  {
+   "ticker": "CLX",
+   "cat": "SEC 5.02",
+   "price": 113.39,
+   "t": 1796826133.7537346
+  },
+  {
+   "ticker": "APO",
+   "cat": "SEC 5.02",
+   "price": 118.29,
+   "t": 1796826136.7313561
+  },
+  {
+   "ticker": "CDLR",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 5.5,
+   "t": 1796826141.425814
+  },
+  {
+   "ticker": "CSANY",
+   "cat": "6-K \ud83c\udfdb\ufe0f Contract / partnership",
+   "price": 2.69,
+   "t": 1796826155.2939212
   }
  ],
  "stats": {
@@ -7003,13 +7216,13 @@
    "up": 5
   },
   "SEC 2.02": {
-   "n": 13,
-   "sum": 12.743370686753309,
-   "up": 10
+   "n": 16,
+   "sum": 21.052343327991533,
+   "up": 12
   },
   "SEC 5.02": {
-   "n": 32,
-   "sum": -17.203682863747915,
+   "n": 34,
+   "sum": -17.571598981642044,
    "up": 7
   },
   "6-K \ud83d\udcb0 Buyback / split": {
@@ -7774,9 +7987,39 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1796819490.8949478,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "MOD",
+   "cat": "SEC 1.01",
+   "t": 1796826122.4623747,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "CLX",
+   "cat": "SEC 5.02",
+   "t": 1796826133.7537324,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "APO",
+   "cat": "SEC 5.02",
+   "t": 1796826136.7313545,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "CDLR",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1796826141.4258122,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "CSANY",
+   "cat": "6-K \ud83c\udfdb\ufe0f Contract / partnership",
+   "t": 1796826155.2939193,
+   "headline": "6-K: \ud83c\udfdb\ufe0f Contract / partnership"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796819505.052486,
- "mx_turn": 140
+ "mx_last": 1796826155.2949944,
+ "mx_turn": 141
 }
