@@ -1326,7 +1326,46 @@
   "sec-0001104659-26-135944": 1796853200.186178,
   "sec-0001213900-26-128020": 1796853200.186178,
   "sec-0001213900-26-128019": 1796853200.186178,
-  "sec-0001711375-26-000073": 1796853200.186178
+  "sec-0001711375-26-000073": 1796853200.186178,
+  "news-7893565": 1796856795.6565318,
+  "news-8875978": 1796856795.6565318,
+  "news-8875877": 1796856795.6565318,
+  "news-8876084": 1796856795.6565318,
+  "sec-0001505155-26-000089": 1796856798.7965455,
+  "sec-0001493152-26-056067": 1796856798.7965455,
+  "sec-0001836875-26-000100": 1796856798.7965455,
+  "sec-0000927089-26-000200": 1796856798.7965455,
+  "sec-0001193125-26-492234": 1796856798.7965455,
+  "sec-0001477932-26-007486": 1796856798.7965455,
+  "sec-0001193125-26-492219": 1796856798.7965455,
+  "sec-0001104659-26-135992": 1796856798.7965455,
+  "sec-0001193125-26-492213": 1796856798.7965455,
+  "sec-0001213900-26-128085": 1796856798.7965455,
+  "sec-0001213900-26-128084": 1796856798.7965455,
+  "sec-0001670541-26-000153": 1796856798.7965455,
+  "sec-0001402829-26-000063": 1796856798.7965455,
+  "sec-0001628280-26-078226": 1796856798.7965455,
+  "sec-0001488813-26-000110": 1796856798.7965455,
+  "sec-0001140361-26-047566": 1796856798.7965455,
+  "sec-0001628280-26-078223": 1796856798.7965455,
+  "sec-0001193125-26-492181": 1796856798.7965455,
+  "sec-0001185185-26-005903": 1796856798.7965455,
+  "sec-0001193125-26-492179": 1796856798.7965455,
+  "sec-0001213900-26-128077": 1796856798.7965455,
+  "sec-0001193125-26-492169": 1796856798.7965455,
+  "sec-0001193125-26-492167": 1796856798.7965455,
+  "sec-0001381668-26-000052": 1796856798.7965455,
+  "sec-0000716634-26-000044": 1796856798.7965455,
+  "sec-0001171843-26-007980": 1796856798.7965455,
+  "sec-0001104659-26-135996": 1796856798.7965455,
+  "sec-0001520138-26-000566": 1796856798.7965455,
+  "sec-0001171843-26-007979": 1796856798.7965455,
+  "sec-0001193125-26-492203": 1796856798.7965455,
+  "sec-0001193125-26-492199": 1796856798.7965455,
+  "sec-0001104659-26-135984": 1796856798.7965455,
+  "sec-0001493152-26-056051": 1796856798.7965455,
+  "sec-0001213900-26-128076": 1796856798.7965455,
+  "sec-0001213900-26-128073": 1796856798.7965455
  },
  "caps": {
   "SXTP": {
@@ -7784,45 +7823,177 @@
    "country": "IL",
    "industry": "Technology",
    "t": 1796853309.1504197
+  },
+  "UPLD": {
+   "cap": 0.01176962,
+   "name": "Upland Software Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796856800.2280283
+  },
+  "NVVE": {
+   "cap": 0.0005341622222222222,
+   "name": "Nuvve Holding Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1796856801.4953535
+  },
+  "NTH": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1796856802.7722385
+  },
+  "BCLI": {
+   "cap": 0.009838969999999999,
+   "name": "Brainstorm Cell Therapeutics Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1796856804.1015007
+  },
+  "EXOD": {
+   "cap": 0.09333834955491328,
+   "name": "Exodus Movement Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796856805.3715534
+  },
+  "EMAT": {
+   "cap": 0.4830514676128735,
+   "name": "Evolution Metals & Technologies Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1796856806.6265426
+  },
+  "ADNT": {
+   "cap": 1.0822224306949262,
+   "name": "Adient PLC",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "IE",
+   "industry": "Auto Components",
+   "t": 1796856807.995376
+  },
+  "TRNR": {
+   "cap": 0.00046569878048780477,
+   "name": "Interactive Strength Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Leisure Products",
+   "t": 1796856809.266347
+  },
+  "TOPP": {
+   "cap": 0.0015066999999999997,
+   "name": "Toppoint Holdings Inc.",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Road & Rail",
+   "t": 1796856810.5603497
+  },
+  "SGST": {
+   "cap": 0.0,
+   "name": "Strategic Storage Trust VI Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1796856811.8028152
+  },
+  "STSR": {
+   "cap": 0.030449999999999998,
+   "name": "Strategic Student & Senior Housing Trust Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Real Estate",
+   "t": 1796856813.048764
+  },
+  "TFSL": {
+   "cap": 4.180516888913514,
+   "name": "TFS Financial Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1796856814.3444486
+  },
+  "RUBI": {
+   "cap": 0.000632135,
+   "name": "Rubico Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GR",
+   "industry": "Energy",
+   "t": 1796856816.4864712
+  },
+  "RYET": {
+   "cap": 0.013906300035882349,
+   "name": "Ruanyun Edai Technology Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Diversified Consumer Services",
+   "t": 1796856818.2896912
+  },
+  "LKFT": {
+   "cap": 2.359115122,
+   "name": "Galapagos NV",
+   "exchange": "NYSE EURONEXT - EURONEXT AMSTERDAM",
+   "country": "BE",
+   "industry": "Biotechnology",
+   "t": 1796856819.5907645
+  },
+  "ASND": {
+   "cap": 18.07213561830035,
+   "name": "Ascendis Pharma A/S",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "DK",
+   "industry": "Biotechnology",
+   "t": 1796856820.8547664
+  },
+  "WFG": {
+   "cap": 7.12329,
+   "name": "West Fraser Timber Co Ltd",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Paper & Forest",
+   "t": 1796856823.2131717
+  },
+  "PRQR": {
+   "cap": 0.16111575635,
+   "name": "ProQR Therapeutics NV",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "NL",
+   "industry": "Biotechnology",
+   "t": 1796856824.5000408
+  },
+  "CHOW": {
+   "cap": 0.004104555,
+   "name": "ChowChow Cloud International Holdings Ltd",
+   "exchange": "NYSE MKT LLC",
+   "country": "HK",
+   "industry": "Technology",
+   "t": 1796856825.8047972
+  },
+  "WCT": {
+   "cap": 0.00366,
+   "name": "Wellchange Holdings Co Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Technology",
+   "t": 1796856827.0994925
+  },
+  "WQEY": {
+   "cap": 0.02885,
+   "name": "Wisekey International Holding AG",
+   "exchange": "SWISS EXCHANGE",
+   "country": "CH",
+   "industry": "Semiconductors",
+   "t": 1796856828.3945417
   }
  },
  "pending": [
-  {
-   "ticker": "GME",
-   "cat": "SEC 2.02",
-   "price": 25.41,
-   "t": 1796768395.084479
-  },
-  {
-   "ticker": "META",
-   "cat": "SEC 5.02",
-   "price": 660.62,
-   "t": 1796768400.6332328
-  },
-  {
-   "ticker": "CASY",
-   "cat": "SEC 2.02",
-   "price": 720.5,
-   "t": 1796768410.9594042
-  },
-  {
-   "ticker": "HII",
-   "cat": "SEC 5.02",
-   "price": 306.52,
-   "t": 1796768421.3757758
-  },
-  {
-   "ticker": "NU",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 12.01,
-   "t": 1796768436.2105522
-  },
-  {
-   "ticker": "TS",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 58.96,
-   "t": 1796768439.6065347
-  },
   {
    "ticker": "CEG",
    "cat": "SEC 5.02",
@@ -7945,14 +8116,14 @@
    "up": 5
   },
   "SEC 2.02": {
-   "n": 19,
-   "sum": 33.4533759265552,
-   "up": 14
+   "n": 21,
+   "sum": 35.5549167636963,
+   "up": 15
   },
   "SEC 5.02": {
-   "n": 39,
-   "sum": -17.240502835205618,
-   "up": 10
+   "n": 41,
+   "sum": -18.194662478806634,
+   "up": 11
   },
   "6-K \ud83d\udcb0 Buyback / split": {
    "n": 9,
@@ -7960,9 +8131,9 @@
    "up": 5
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 17,
-   "sum": -14.747094066876128,
-   "up": 7
+   "n": 19,
+   "sum": -2.6585134290765664,
+   "up": 9
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
    "n": 3,
@@ -8815,6 +8986,6 @@
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796853311.410906,
- "mx_turn": 147
+ "mx_last": 1796856828.3955598,
+ "mx_turn": 148
 }
