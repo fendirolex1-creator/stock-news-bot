@@ -1,6 +1,5 @@
 {
  "sent": {
-  "news-8859456": 1796555622.1042514,
   "news-8845101": 1796561202.2858076,
   "news-8844066": 1796561202.2858076,
   "news-8844067": 1796561202.2858076,
@@ -1048,7 +1047,80 @@
   "news-8873319": 1796814004.4420207,
   "news-8873625": 1796814004.4420207,
   "news-8873521": 1796814004.4420207,
-  "mx-17aa24a6-4f80-427d-ac54-7d0893ca4186": 1796814022.171139
+  "mx-17aa24a6-4f80-427d-ac54-7d0893ca4186": 1796814022.171139,
+  "news-8873939": 1796819436.7900252,
+  "news-8873940": 1796819436.7900252,
+  "news-8873839": 1796819436.7900252,
+  "news-8873628": 1796819436.7900252,
+  "news-8873733": 1796819436.7900252,
+  "news-8873835": 1796819436.7900252,
+  "sec-0001279569-26-001138": 1796819439.3811932,
+  "sec-0000016732-26-000040": 1796819439.3811932,
+  "sec-0001018164-26-000096": 1796819439.3811932,
+  "sec-0001104659-26-135755": 1796819439.3811932,
+  "sec-0001213900-26-127845": 1796819439.3811932,
+  "sec-0001628280-26-078019": 1796819439.3811932,
+  "sec-0001193125-26-491550": 1796819439.3811932,
+  "sec-0001193125-26-491549": 1796819439.3811932,
+  "sec-0001101215-26-000104": 1796819439.3811932,
+  "sec-0001868275-26-000125": 1796819439.3811932,
+  "sec-0001140361-26-047453": 1796819439.3811932,
+  "sec-0001178913-26-005603": 1796819439.3811932,
+  "sec-0001690585-26-000051": 1796819439.3811932,
+  "sec-0001493152-26-055936": 1796819439.3811932,
+  "sec-0001193125-26-491533": 1796819439.3811932,
+  "sec-0001670541-26-000150": 1796819439.3811932,
+  "sec-0001104659-26-135742": 1796819439.3811932,
+  "sec-0001493152-26-055930": 1796819439.3811932,
+  "sec-0001213900-26-127830": 1796819439.3811932,
+  "sec-0001306830-26-000143": 1796819439.3811932,
+  "sec-0001213900-26-127827": 1796819439.3811932,
+  "sec-0001829126-26-013251": 1796819439.3811932,
+  "sec-0000060667-26-000136": 1796819439.3811932,
+  "sec-0002105398-26-000011": 1796819439.3811932,
+  "sec-0001880661-26-000067": 1796819439.3811932,
+  "sec-0001193125-26-491306": 1796819439.3811932,
+  "sec-0001193125-26-491300": 1796819439.3811932,
+  "sec-0000918541-26-000127": 1796819439.3811932,
+  "sec-0001564708-26-000278": 1796819439.3811932,
+  "sec-0001675644-26-000093": 1796819439.3811932,
+  "sec-0001213900-26-127754": 1796819439.3811932,
+  "sec-0001493152-26-055904": 1796819439.3811932,
+  "sec-0001104659-26-135768": 1796819439.3811932,
+  "sec-0001654954-26-010455": 1796819439.3811932,
+  "sec-0001104659-26-135765": 1796819439.3811932,
+  "sec-0001654954-26-010453": 1796819439.3811932,
+  "sec-0001193125-26-491554": 1796819439.3811932,
+  "sec-0001178913-26-005605": 1796819439.3811932,
+  "sec-0001213900-26-127847": 1796819439.3811932,
+  "sec-0001104659-26-135754": 1796819439.3811932,
+  "sec-0001654954-26-010451": 1796819439.3811932,
+  "sec-0001437749-26-039181": 1796819439.3811932,
+  "sec-0001171843-26-007965": 1796819439.3811932,
+  "sec-0001213900-26-127843": 1796819439.3811932,
+  "sec-0001193125-26-491540": 1796819439.3811932,
+  "sec-0001185185-26-005881": 1796819439.3811932,
+  "sec-0001654954-26-010449": 1796819439.3811932,
+  "sec-0001654954-26-010447": 1796819439.3811932,
+  "sec-0001193125-26-491519": 1796819439.3811932,
+  "sec-0001213900-26-127837": 1796819439.3811932,
+  "sec-0001205613-26-000089": 1796819439.3811932,
+  "sec-0001104659-26-135731": 1796819439.3811932,
+  "sec-0001140361-26-047440": 1796819439.3811932,
+  "sec-0000950103-26-019020": 1796819439.3811932,
+  "sec-0001193125-26-491491": 1796819439.3811932,
+  "sec-0001561861-26-000095": 1796819439.3811932,
+  "sec-0000950103-26-019019": 1796819439.3811932,
+  "sec-0001193125-26-491485": 1796819439.3811932,
+  "sec-0001140361-26-047437": 1796819439.3811932,
+  "sec-0001213900-26-127821": 1796819439.3811932,
+  "sec-0001213900-26-127818": 1796819439.3811932,
+  "sec-0001292814-26-005472": 1796819439.3811932,
+  "sec-0001493152-26-055918": 1796819439.3811932,
+  "sec-0001193125-26-491208": 1796819439.3811932,
+  "sec-0001104659-26-135653": 1796819439.3811932,
+  "mx-d14db066-1db8-41c4-aafd-a6cf2081f7c9": 1796819505.4154763,
+  "mx-ede3d910-14bb-4800-aa18-00bd2abe07c5": 1796819505.4158897
  },
  "caps": {
   "SXTP": {
@@ -6502,27 +6574,265 @@
    "country": "GB",
    "industry": "Utilities",
    "t": 1796772043.4014711
+  },
+  "CPB": {
+   "cap": 6.802733185529658,
+   "name": "Campbell's Co",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Food Products",
+   "t": 1796819448.7955084
+  },
+  "WLFC": {
+   "cap": 0.8796,
+   "name": "Willis Lease Finance Corporation",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Trading Companies & Distributors",
+   "t": 1796819449.9498665
+  },
+  "AUID": {
+   "cap": 0.00666639924185022,
+   "name": "Authid Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796819451.1225214
+  },
+  "CHWY": {
+   "cap": 8.267643365116665,
+   "name": "Chewy Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Retail",
+   "t": 1796819452.2865133
+  },
+  "CEG": {
+   "cap": 84.42822913333947,
+   "name": "Constellation Energy Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Utilities",
+   "t": 1796819453.4906788
+  },
+  "SLXN": {
+   "cap": 0.0013315330421686748,
+   "name": "Silexion Therapeutics Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IL",
+   "industry": "Biotechnology",
+   "t": 1796819456.1415048
+  },
+  "JILL": {
+   "cap": 0.26738496215852264,
+   "name": "JJill Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Retail",
+   "t": 1796819457.3067305
+  },
+  "TEGO": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1796819458.472094
+  },
+  "VESI": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1796819459.6367571
+  },
+  "CSQR": {
+   "cap": 2.589492126998729,
+   "name": "Csquare Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796819460.786804
+  },
+  "BETA": {
+   "cap": 4.149448347012616,
+   "name": "BETA Technologies, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Aerospace & Defense",
+   "t": 1796819461.9434333
+  },
+  "NNBR": {
+   "cap": 0.2999815715804196,
+   "name": "NN Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Machinery",
+   "t": 1796819463.1018074
+  },
+  "ELRY": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1796819464.2612677
+  },
+  "SNN": {
+   "cap": 10.141882776000001,
+   "name": "Smith & Nephew PLC",
+   "exchange": "LONDON STOCK EXCHANGE",
+   "country": "GB",
+   "industry": "Health Care",
+   "t": 1796819466.210716
+  },
+  "VRAX": {
+   "cap": 0.0016,
+   "name": "Virax Biolabs Group Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GB",
+   "industry": "Health Care",
+   "t": 1796819467.877545
+  },
+  "IHG": {
+   "cap": 26.392564188,
+   "name": "InterContinental Hotels Group PLC",
+   "exchange": "LONDON STOCK EXCHANGE",
+   "country": "GB",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1796819474.3633585
+  },
+  "ANTA": {
+   "cap": 0.028191206554054053,
+   "name": "Antalpha Platform Holding Co",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "SG",
+   "industry": "Financial Services",
+   "t": 1796819476.1479695
+  },
+  "DEO": {
+   "cap": 45.403013116000004,
+   "name": "Diageo PLC",
+   "exchange": "LONDON STOCK EXCHANGE",
+   "country": "GB",
+   "industry": "Beverages",
+   "t": 1796819477.967048
+  },
+  "YQ": {
+   "cap": 0.0292,
+   "name": "17 Education and Technology Group Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Diversified Consumer Services",
+   "t": 1796819480.2719479
+  },
+  "HPAI": {
+   "cap": 0.008876894386363635,
+   "name": "Helport AI Ltd",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "SG",
+   "industry": "Technology",
+   "t": 1796819481.4415815
+  },
+  "SBSW": {
+   "cap": 107.957828941,
+   "name": "Sibanye Stillwater Ltd",
+   "exchange": "JOHANNESBURG STOCK EXCHANGE",
+   "country": "ZA",
+   "industry": "Metals & Mining",
+   "t": 1796819482.5932972
+  },
+  "HAFN": {
+   "cap": 48.307952956,
+   "name": "Hafnia Ltd",
+   "exchange": "OSLO BORS ASA",
+   "country": "SG",
+   "industry": "Energy",
+   "t": 1796819484.763854
+  },
+  "TIGO": {
+   "cap": 13.671331521835675,
+   "name": "Millicom International Cellular S.A.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "LU",
+   "industry": "Telecommunication",
+   "t": 1796819488.6846738
+  },
+  "KB": {
+   "cap": 50370.474783325,
+   "name": "KB Financial Group Inc",
+   "exchange": "KOREA EXCHANGE (STOCK MARKET)",
+   "country": "KR",
+   "industry": "Banking",
+   "t": 1796819492.1359582
+  },
+  "AERO": {
+   "cap": 2.368012308,
+   "name": "Grupo Aeromexico SAB de CV",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "MX",
+   "industry": "Airlines",
+   "t": 1796819493.9944804
+  },
+  "ASX": {
+   "cap": 2393.010188477,
+   "name": "ASE Technology Holding Co Ltd",
+   "exchange": "TAIWAN STOCK EXCHANGE",
+   "country": "TW",
+   "industry": "Semiconductors",
+   "t": 1796819495.2243671
+  },
+  "SPOT": {
+   "cap": 133.08645680463607,
+   "name": "Spotify Technology S.A.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "LU",
+   "industry": "Media",
+   "t": 1796819497.7732983
+  },
+  "FMFC": {
+   "cap": 0.0004531808330097087,
+   "name": "Kandal M Venture Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "KH",
+   "industry": "Textiles, Apparel & Luxury Goods",
+   "t": 1796819499.6236846
+  },
+  "HUHU": {
+   "cap": 0.0044759147944535066,
+   "name": "Huhutech International Group Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Construction",
+   "t": 1796819500.8020298
+  },
+  "ELVA": {
+   "cap": 0.262994213,
+   "name": "Electrovaya Inc",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Electrical Equipment",
+   "t": 1796819502.637404
+  },
+  "DOX": {
+   "cap": 4.784757925751586,
+   "name": "Amdocs Limited",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GG",
+   "industry": "Technology",
+   "t": 1796819503.8457823
+  },
+  "SANG": {
+   "cap": 0.218014926,
+   "name": "Sangoma Technologies Corp",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Communications",
+   "t": 1796819505.0511787
   }
  },
  "pending": [
-  {
-   "ticker": "SYM",
-   "cat": "SEC 5.02",
-   "price": 36.95,
-   "t": 1796730397.7993503
-  },
-  {
-   "ticker": "TM",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 216.81,
-   "t": 1796730417.4100804
-  },
-  {
-   "ticker": "ING",
-   "cat": "6-K \ud83d\udcb0 Buyback / split",
-   "price": 30.07,
-   "t": 1796730427.7037373
-  },
   {
    "ticker": "SAIL",
    "cat": "SEC 2.02",
@@ -6666,6 +6976,24 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 58.96,
    "t": 1796768439.6065347
+  },
+  {
+   "ticker": "CEG",
+   "cat": "SEC 5.02",
+   "price": 240.12,
+   "t": 1796819454.985197
+  },
+  {
+   "ticker": "HAFN",
+   "cat": "6-K \ud83d\udea8 Trouble",
+   "price": 9.61,
+   "t": 1796819487.4998286
+  },
+  {
+   "ticker": "TIGO",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 81.6,
+   "t": 1796819490.8949497
   }
  ],
  "stats": {
@@ -6680,18 +7008,18 @@
    "up": 10
   },
   "SEC 5.02": {
-   "n": 31,
-   "sum": -16.12113888539878,
+   "n": 32,
+   "sum": -17.203682863747915,
    "up": 7
   },
   "6-K \ud83d\udcb0 Buyback / split": {
-   "n": 7,
-   "sum": 6.963760561380204,
-   "up": 3
+   "n": 8,
+   "sum": 7.16329498106759,
+   "up": 4
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 13,
-   "sum": -17.985980575967123,
+   "n": 14,
+   "sum": -20.4581912673559,
    "up": 4
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
@@ -7416,9 +7744,39 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1796768439.606533,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "CEG",
+   "cat": "SEC 5.02",
+   "t": 1796819454.985195,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "NICE",
+   "cat": "6-K \ud83c\udfdb\ufe0f Contract / partnership",
+   "t": 1796819470.6923566,
+   "headline": "6-K: \ud83c\udfdb\ufe0f Contract / partnership"
+  },
+  {
+   "ticker": "BBVA",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1796819473.2104664,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "HAFN",
+   "cat": "6-K \ud83d\udea8 Trouble",
+   "t": 1796819487.4998245,
+   "headline": "6-K: \ud83d\udea8 Trouble"
+  },
+  {
+   "ticker": "TIGO",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1796819490.8949478,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796814008.4969025,
- "mx_turn": 139
+ "mx_last": 1796819505.052486,
+ "mx_turn": 140
 }
