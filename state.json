@@ -1,8 +1,5 @@
 {
  "sent": {
-  "news-8860564": 1796575629.0175881,
-  "news-8860565": 1796575629.0175881,
-  "news-8860665": 1796575629.0175881,
   "news-8860666": 1796578197.6366625,
   "news-8845731": 1796578197.6366625,
   "news-8845732": 1796578197.6366625,
@@ -1176,7 +1173,26 @@
   "sec-0001213900-26-127885": 1796832142.6128814,
   "sec-0001978867-26-000161": 1796832142.6128814,
   "sec-0000929638-26-004588": 1796832142.6128814,
-  "sec-0001493152-26-055957": 1796832142.6128814
+  "sec-0001493152-26-055957": 1796832142.6128814,
+  "news-8874915": 1796837258.1117258,
+  "news-8874708": 1796837258.1117258,
+  "news-8874707": 1796837258.1117258,
+  "news-8874811": 1796837258.1117258,
+  "sec-0001437749-26-039211": 1796837260.949392,
+  "sec-0001493152-26-055971": 1796837260.949392,
+  "sec-0001304280-26-000046": 1796837260.949392,
+  "sec-0000350894-26-000065": 1796837260.949392,
+  "sec-0001493152-26-055968": 1796837260.949392,
+  "sec-0001185185-26-005886": 1796837260.949392,
+  "sec-0000950157-26-001335": 1796837260.949392,
+  "sec-0000863064-26-000047": 1796837260.949392,
+  "sec-0001193125-26-491772": 1796837260.949392,
+  "sec-0001174947-26-001034": 1796837260.949392,
+  "sec-0001193125-26-491732": 1796837260.949392,
+  "sec-0001493152-26-055969": 1796837260.949392,
+  "sec-0001654954-26-010458": 1796837260.949392,
+  "sec-0002063345-26-000025": 1796837260.949392,
+  "sec-0001978867-26-000163": 1796837260.949392
  },
  "caps": {
   "SXTP": {
@@ -1704,8 +1720,12 @@
    "t": 1796337446.148803
   },
   "E": {
-   "cap": 73.19305901,
-   "t": 1796303954.8791664
+   "cap": 71.67216291499999,
+   "name": "Eni SpA",
+   "exchange": "AIM ITALIA - MERCATO ALTERNATIVO DEL CAPITALE",
+   "country": "IT",
+   "industry": "Energy",
+   "t": 1796837279.866914
   },
   "WPP": {
    "cap": 4.37042,
@@ -7058,21 +7078,49 @@
    "country": "US",
    "industry": "Life Sciences Tools & Services",
    "t": 1796832152.6813087
+  },
+  "SGRP": {
+   "cap": 0.009840100866388308,
+   "name": "SPAR Group Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Media",
+   "t": 1796837270.9181075
+  },
+  "AMOD": {
+   "cap": 0.005049342639484979,
+   "name": "Alpha Modus Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796837272.1479902
+  },
+  "RTNTF": {
+   "cap": 207.583908277,
+   "name": "Rio Tinto Ltd",
+   "exchange": "ASX - ALL MARKETS",
+   "country": "AU",
+   "industry": "Metals & Mining",
+   "t": 1796837276.399253
+  },
+  "EFXT": {
+   "cap": 3.49336354,
+   "name": "Enerflex Ltd",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Energy",
+   "t": 1796837278.6439893
+  },
+  "SNY": {
+   "cap": 118.79438183699999,
+   "name": "Sanofi SA",
+   "exchange": "NYSE EURONEXT - EURONEXT PARIS",
+   "country": "FR",
+   "industry": "Pharmaceuticals",
+   "t": 1796837283.513105
   }
  },
  "pending": [
-  {
-   "ticker": "GFI",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 38.39,
-   "t": 1796748907.5550978
-  },
-  {
-   "ticker": "GFI",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 38.39,
-   "t": 1796748910.551956
-  },
   {
    "ticker": "MT",
    "cat": "6-K \ud83d\udcb0 Buyback / split",
@@ -7210,6 +7258,24 @@
    "cat": "6-K \ud83c\udfdb\ufe0f Contract / partnership",
    "price": 2.69,
    "t": 1796826155.2939212
+  },
+  {
+   "ticker": "BTI",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 59.61,
+   "t": 1796837275.1781867
+  },
+  {
+   "ticker": "E",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 53.67,
+   "t": 1796837282.2770371
+  },
+  {
+   "ticker": "SNY",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 53.7,
+   "t": 1796837286.279801
   }
  ],
  "stats": {
@@ -7234,9 +7300,9 @@
    "up": 4
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 15,
-   "sum": -18.550167783989963,
-   "up": 5
+   "n": 17,
+   "sum": -14.747094066876128,
+   "up": 7
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
    "n": 3,
@@ -8020,9 +8086,27 @@
    "cat": "6-K \ud83c\udfdb\ufe0f Contract / partnership",
    "t": 1796826155.2939193,
    "headline": "6-K: \ud83c\udfdb\ufe0f Contract / partnership"
+  },
+  {
+   "ticker": "BTI",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1796837275.178185,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "E",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1796837282.277035,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "SNY",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1796837286.2797978,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796832153.60921,
- "mx_turn": 142
+ "mx_last": 1796837287.3986604,
+ "mx_turn": 143
 }
