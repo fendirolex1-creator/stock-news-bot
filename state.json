@@ -1193,7 +1193,19 @@
   "sec-0001829126-26-013264": 1796841445.8422348,
   "sec-0001364250-26-000060": 1796841445.8422348,
   "sec-0001331757-26-000219": 1796841445.8422348,
-  "sec-0001140361-26-047501": 1796841445.8422348
+  "sec-0001140361-26-047501": 1796841445.8422348,
+  "news-8875339": 1796845563.2877283,
+  "news-8875448": 1796845563.2877283,
+  "news-8875346": 1796845563.2877283,
+  "news-8875237": 1796845563.2877283,
+  "news-8875347": 1796845563.2877283,
+  "news-8875345": 1796845563.2877283,
+  "sec-0001663577-26-000385": 1796845566.212292,
+  "sec-0001888524-26-022415": 1796845566.212292,
+  "sec-0001193125-26-491907": 1796845566.212292,
+  "sec-0001178913-26-005617": 1796845566.212292,
+  "sec-0001468522-26-000092": 1796845566.212292,
+  "sec-0001648416-26-000151": 1796845566.212292
  },
  "caps": {
   "SXTP": {
@@ -1801,8 +1813,12 @@
    "t": 1796314091.682511
   },
   "FER": {
-   "cap": 40.04297307,
-   "t": 1796321033.973011
+   "cap": 39.885884934,
+   "name": "Ferrovial SE",
+   "exchange": "BOLSA DE MADRID",
+   "country": "NL",
+   "industry": "Construction",
+   "t": 1796845571.3014004
   },
   "BMEA": {
    "cap": 0.046237792798180445,
@@ -7135,15 +7151,25 @@
    "country": "US",
    "industry": "Banking",
    "t": 1796841448.4870052
+  },
+  "ENLT": {
+   "cap": 34.778982098,
+   "name": "Enlight Renewable Energy Ltd",
+   "exchange": "TEL AVIV STOCK EXCHANGE",
+   "country": "IL",
+   "industry": "Utilities",
+   "t": 1796845569.6709611
+  },
+  "RACE": {
+   "cap": 66.843424,
+   "name": "Ferrari NV",
+   "exchange": "AIM ITALIA - MERCATO ALTERNATIVO DEL CAPITALE",
+   "country": "IT",
+   "industry": "Automobiles",
+   "t": 1796845575.3856406
   }
  },
  "pending": [
-  {
-   "ticker": "MT",
-   "cat": "6-K \ud83d\udcb0 Buyback / split",
-   "price": 62.24,
-   "t": 1796758888.5325897
-  },
   {
    "ticker": "SNPS",
    "cat": "SEC 2.02",
@@ -7293,6 +7319,18 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 53.7,
    "t": 1796837286.279801
+  },
+  {
+   "ticker": "FER",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 61.65,
+   "t": 1796845574.1768022
+  },
+  {
+   "ticker": "RACE",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 413.2,
+   "t": 1796845578.0339668
   }
  ],
  "stats": {
@@ -7312,9 +7350,9 @@
    "up": 7
   },
   "6-K \ud83d\udcb0 Buyback / split": {
-   "n": 8,
-   "sum": 7.16329498106759,
-   "up": 4
+   "n": 9,
+   "sum": 7.613166446363216,
+   "up": 5
   },
   "6-K \ud83e\udd1d Deal / takeover": {
    "n": 17,
@@ -8121,9 +8159,21 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1796837286.2797978,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "FER",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1796845574.1768003,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "RACE",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1796845578.0339649,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796841448.6285489,
- "mx_turn": 144
+ "mx_last": 1796845578.0348158,
+ "mx_turn": 145
 }
