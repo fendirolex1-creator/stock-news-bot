@@ -1,9 +1,5 @@
 {
  "sent": {
-  "news-8869019": 1796727183.2317965,
-  "news-8869020": 1796727183.2317965,
-  "news-8869017": 1796727183.2317965,
-  "news-8868913": 1796727183.2317965,
   "news-8869120": 1796730391.2844174,
   "news-8869122": 1796730391.2844174,
   "sec-0001493152-26-055756": 1796730393.8827798,
@@ -1289,7 +1285,38 @@
   "mx-00c1e812-7f02-48d6-8f81-b8032c547b35": 1796977022.3442922,
   "news-8883150": 1796983319.1079333,
   "news-8883257": 1796983319.1079333,
-  "mx-274816ff-eb90-4730-bc52-8d7e24c8a9f0": 1796983322.882191
+  "mx-274816ff-eb90-4730-bc52-8d7e24c8a9f0": 1796983322.882191,
+  "news-8883463": 1796988689.0981016,
+  "news-8883462": 1796988689.0981016,
+  "news-8883358": 1796988689.0981016,
+  "news-8883258": 1796988689.0981016,
+  "news-8883259": 1796988689.0981016,
+  "sec-0001104659-26-136383": 1796988691.6497304,
+  "sec-0001193125-26-493802": 1796988691.6497304,
+  "sec-0001213900-26-128631": 1796988691.6497304,
+  "sec-0001140361-26-047735": 1796988691.6497304,
+  "sec-0001408710-26-000043": 1796988691.6497304,
+  "sec-0001493152-26-056278": 1796988691.6497304,
+  "sec-0001104659-26-136370": 1796988691.6497304,
+  "sec-0001413447-26-000066": 1796988691.6497304,
+  "sec-0001193125-26-493784": 1796988691.6497304,
+  "sec-0001104659-26-136362": 1796988691.6497304,
+  "sec-0001193125-26-493690": 1796988691.6497304,
+  "sec-0001493152-26-056271": 1796988691.6497304,
+  "sec-0001213900-26-128612": 1796988691.6497304,
+  "sec-0001493152-26-056261": 1796988691.6497304,
+  "sec-0001193125-26-493606": 1796988691.6497304,
+  "sec-0001564708-26-000280": 1796988691.6497304,
+  "sec-0001213900-26-128495": 1796988691.6497304,
+  "sec-0001609711-26-000141": 1796988691.6497304,
+  "sec-0001829126-26-013366": 1796988691.6497304,
+  "sec-0001493152-26-056287": 1796988691.6497304,
+  "sec-0001104659-26-136374": 1796988691.6497304,
+  "sec-0001213900-26-128622": 1796988691.6497304,
+  "sec-0001193125-26-493787": 1796988691.6497304,
+  "sec-0001648257-26-000089": 1796988691.6497304,
+  "sec-0001683168-26-009423": 1796988691.6497304,
+  "sec-0000950103-26-019127": 1796988691.6497304
  },
  "caps": {
   "SXTP": {
@@ -2409,12 +2436,12 @@
    "t": 1796337411.038801
   },
   "RPGL": {
-   "cap": 0.009701677989073882,
+   "cap": 0.11280650625111112,
    "name": "Republic Power Group Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "SG",
    "industry": "Technology",
-   "t": 1796337412.768398
+   "t": 1796988713.633297
   },
   "GCL": {
    "cap": 0.20289221638749996,
@@ -2801,12 +2828,12 @@
    "t": 1796382960.2047718
   },
   "NTES": {
-   "cap": 66.14945186852988,
+   "cap": 67.7925067263065,
    "name": "NetEase, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Media",
-   "t": 1796382961.4136055
+   "t": 1796988711.6251953
   },
   "SAN": {
    "cap": 158.380278275,
@@ -2825,12 +2852,12 @@
    "t": 1796382966.8296664
   },
   "CMCL": {
-   "cap": 0.3509316632855504,
+   "cap": 0.35441198176510064,
    "name": "Caledonia Mining Corporation PLC",
    "exchange": "NYSE MKT LLC",
    "country": "JE",
    "industry": "Metals & Mining",
-   "t": 1796382968.04235
+   "t": 1796988718.9396255
   },
   "NICM": {
    "cap": null,
@@ -9191,15 +9218,113 @@
    "country": "SG",
    "industry": "Trading Companies & Distributors",
    "t": 1796943577.8788927
+  },
+  "YUMC": {
+   "cap": 15.67773,
+   "name": "Yum China Holdings Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CN",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1796988692.9397392
+  },
+  "NXPI": {
+   "cap": 63.33083079140975,
+   "name": "NXP Semiconductors NV",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "NL",
+   "industry": "Semiconductors",
+   "t": 1796988695.5500262
+  },
+  "OMEX": {
+   "cap": 0.029062893,
+   "name": "Odyssey Marine Exploration Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Commercial Services & Supplies",
+   "t": 1796988699.3621204
+  },
+  "FLUX": {
+   "cap": 0.004647519188351339,
+   "name": "Flux Power Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1796988700.518926
+  },
+  "ONCO": {
+   "cap": 0.0013129775824175824,
+   "name": "Onconetix Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1796988701.6794014
+  },
+  "NORD": {
+   "cap": 0.063251834225,
+   "name": "Nordicus Partners Corp",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1796988702.8385491
+  },
+  "MBC": {
+   "cap": 1.1988914641614905,
+   "name": "MasterBrand, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Building",
+   "t": 1796988703.983993
+  },
+  "GDDY": {
+   "cap": 12.066832865372188,
+   "name": "GoDaddy Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1796988705.1306374
+  },
+  "BDTB": {
+   "cap": 0.0,
+   "name": "Bodhi Tree Biotechnology Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1796988707.7344146
+  },
+  "MNDR": {
+   "cap": 0.0010154769683102755,
+   "name": "Mobile-health Network Solutions",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "SG",
+   "industry": "Health Care",
+   "t": 1796988710.4770892
+  },
+  "SKM": {
+   "cap": 15134.333290100001,
+   "name": "SK Telecom Co Ltd",
+   "exchange": "KOREA EXCHANGE (STOCK MARKET)",
+   "country": "KR",
+   "industry": "Telecommunication",
+   "t": 1796988714.7866974
+  },
+  "HCM": {
+   "cap": 20.534770089000002,
+   "name": "HUTCHMED (China) Ltd",
+   "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
+   "country": "HK",
+   "industry": "Pharmaceuticals",
+   "t": 1796988716.5638714
+  },
+  "IBN": {
+   "cap": 11951.112147461,
+   "name": "ICICI Bank Ltd",
+   "exchange": "NATIONAL STOCK EXCHANGE OF INDIA",
+   "country": "IN",
+   "industry": "Banking",
+   "t": 1796988720.0875483
   }
  },
  "pending": [
-  {
-   "ticker": "SUNB",
-   "cat": "SEC 5.02",
-   "price": 85.19,
-   "t": 1796902118.6630502
-  },
   {
    "ticker": "BWXT",
    "cat": "SEC 5.02",
@@ -9319,6 +9444,24 @@
    "cat": "SEC 5.02",
    "price": 108.99,
    "t": 1796943552.7182972
+  },
+  {
+   "ticker": "YUMC",
+   "cat": "SEC 5.02",
+   "price": 51.72,
+   "t": 1796988694.4045362
+  },
+  {
+   "ticker": "NXPI",
+   "cat": "SEC 1.01",
+   "price": 251.26,
+   "t": 1796988698.200418
+  },
+  {
+   "ticker": "GDDY",
+   "cat": "SEC 1.01",
+   "price": 99.5,
+   "t": 1796988706.5860145
   }
  ],
  "stats": {
@@ -9333,8 +9476,8 @@
    "up": 16
   },
   "SEC 5.02": {
-   "n": 47,
-   "sum": -26.47454949464461,
+   "n": 48,
+   "sum": -34.55061476052089,
    "up": 13
   },
   "6-K \ud83d\udcb0 Buyback / split": {
@@ -10326,9 +10469,27 @@
    "cat": "SEC 5.02",
    "t": 1796943552.7182956,
    "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "YUMC",
+   "cat": "SEC 5.02",
+   "t": 1796988694.4045343,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "NXPI",
+   "cat": "SEC 1.01",
+   "t": 1796988698.2004158,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "GDDY",
+   "cat": "SEC 1.01",
+   "t": 1796988706.5860126,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1796983322.4198842,
- "mx_turn": 171
+ "mx_last": 1796988723.1321776,
+ "mx_turn": 172
 }
