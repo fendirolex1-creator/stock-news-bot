@@ -1,8 +1,5 @@
 {
  "sent": {
-  "news-8890397": 1797108755.518395,
-  "news-8890297": 1797108755.518395,
-  "news-8890197": 1797108755.518395,
   "news-8890700": 1797119007.0210783,
   "news-8875872": 1797119007.0210783,
   "news-8890900": 1797123130.3040318,
@@ -806,7 +803,139 @@
   "sec-0001628280-26-079180": 1797366612.5695662,
   "sec-0001628280-26-079178": 1797366612.5695662,
   "sec-0001331463-26-000243": 1797366612.5695662,
-  "sec-0001171843-26-008062": 1797366612.5695662
+  "sec-0001171843-26-008062": 1797366612.5695662,
+  "news-8904298": 1797370957.9332004,
+  "news-8903990": 1797370957.9332004,
+  "sec-0001140361-26-048179": 1797370960.513808,
+  "sec-0001628280-26-079335": 1797370960.513808,
+  "sec-0001193125-26-497623": 1797370960.513808,
+  "sec-0001213900-26-129754": 1797370960.513808,
+  "sec-0001656472-26-000079": 1797370960.513808,
+  "sec-0001213900-26-129753": 1797370960.513808,
+  "sec-0001171843-26-008070": 1797370960.513808,
+  "sec-0001047340-26-000054": 1797370960.513808,
+  "sec-0000049938-26-000056": 1797370960.513808,
+  "sec-0001628280-26-079325": 1797370960.513808,
+  "sec-0000072331-26-000085": 1797370960.513808,
+  "sec-0001805526-26-000214": 1797370960.513808,
+  "sec-0001185185-26-006059": 1797370960.513808,
+  "sec-0001628280-26-079324": 1797370960.513808,
+  "sec-0000730263-26-000040": 1797370960.513808,
+  "sec-0000846617-26-000058": 1797370960.513808,
+  "sec-0000700564-26-000044": 1797370960.513808,
+  "sec-0001185185-26-006057": 1797370960.513808,
+  "sec-0001213900-26-129742": 1797370960.513808,
+  "sec-0001493152-26-056859": 1797370960.513808,
+  "sec-0001728688-26-000058": 1797370960.513808,
+  "sec-0001193125-26-497576": 1797370960.513808,
+  "sec-0001193125-26-497578": 1797370960.513808,
+  "sec-0001193125-26-497577": 1797370960.513808,
+  "sec-0001193125-26-497579": 1797370960.513808,
+  "sec-0001171843-26-008068": 1797370960.513808,
+  "sec-0001079973-26-001622": 1797370960.513808,
+  "sec-0001538263-26-000128": 1797370960.513808,
+  "sec-0001104659-26-137366": 1797370960.513808,
+  "sec-0000939930-26-000067": 1797370960.513808,
+  "sec-0001628280-26-079322": 1797370960.513808,
+  "sec-0001753926-26-002424": 1797370960.513808,
+  "sec-0001213900-26-129730": 1797370960.513808,
+  "sec-0001663577-26-000416": 1797370960.513808,
+  "sec-0001193125-26-497549": 1797370960.513808,
+  "sec-0001482541-26-000098": 1797370960.513808,
+  "sec-0000950103-26-019310": 1797370960.513808,
+  "sec-0001213900-26-129720": 1797370960.513808,
+  "sec-0001104659-26-137346": 1797370960.513808,
+  "sec-0001437749-26-039887": 1797370960.513808,
+  "sec-0001627282-26-000097": 1797370960.513808,
+  "sec-0001628280-26-079307": 1797370960.513808,
+  "sec-0001193125-26-497524": 1797370960.513808,
+  "sec-0001193125-26-497523": 1797370960.513808,
+  "sec-0001104659-26-137341": 1797370960.513808,
+  "sec-0001837607-26-000094": 1797370960.513808,
+  "sec-0001437749-26-039886": 1797370960.513808,
+  "sec-0001193125-26-497518": 1797370960.513808,
+  "sec-0000049196-26-000096": 1797370960.513808,
+  "sec-0001999371-26-027669": 1797370960.513808,
+  "sec-0001032208-26-000059": 1797370960.513808,
+  "sec-0001482541-26-000096": 1797370960.513808,
+  "sec-0001193125-26-497515": 1797370960.513808,
+  "sec-0001104659-26-137338": 1797370960.513808,
+  "sec-0001213900-26-129714": 1797370960.513808,
+  "sec-0002088896-26-000015": 1797370960.513808,
+  "sec-0001193125-26-497514": 1797370960.513808,
+  "sec-0001493152-26-056853": 1797370960.513808,
+  "sec-0001193125-26-497513": 1797370960.513808,
+  "sec-0000094845-26-000050": 1797370960.513808,
+  "sec-0001193125-26-497510": 1797370960.513808,
+  "sec-0000731766-26-000288": 1797370960.513808,
+  "sec-0001193125-26-497500": 1797370960.513808,
+  "sec-0001493152-26-056852": 1797370960.513808,
+  "sec-0001903596-26-000456": 1797370960.513808,
+  "sec-0001437749-26-039884": 1797370960.513808,
+  "sec-0001213900-26-129713": 1797370960.513808,
+  "sec-0001193125-26-497498": 1797370960.513808,
+  "sec-0000922224-26-000054": 1797370960.513808,
+  "sec-0001058290-26-000043": 1797370960.513808,
+  "sec-0001477449-26-000054": 1797370960.513808,
+  "sec-0001493152-26-056850": 1797370960.513808,
+  "sec-0001178913-26-005727": 1797370960.513808,
+  "sec-0001474098-26-000078": 1797370960.513808,
+  "sec-0001193125-26-497484": 1797370960.513808,
+  "sec-0000706129-26-000092": 1797370960.513808,
+  "sec-0000860731-26-000060": 1797370960.513808,
+  "sec-0000105132-26-000134": 1797370960.513808,
+  "sec-0000864749-26-000125": 1797370960.513808,
+  "sec-0001193125-26-497476": 1797370960.513808,
+  "sec-0001628280-26-079292": 1797370960.513808,
+  "sec-0001570585-26-000169": 1797370960.513808,
+  "sec-0000726728-26-000070": 1797370960.513808,
+  "sec-0001193125-26-497472": 1797370960.513808,
+  "sec-0001914496-26-000176": 1797370960.513808,
+  "sec-0001527541-26-000501": 1797370960.513808,
+  "sec-0001104659-26-137326": 1797370960.513808,
+  "sec-0001437749-26-039877": 1797370960.513808,
+  "sec-0000060667-26-000143": 1797370960.513808,
+  "sec-0001193125-26-497468": 1797370960.513808,
+  "sec-0001104659-26-137324": 1797370960.513808,
+  "sec-0001140361-26-048160": 1797370960.513808,
+  "sec-0001753926-26-002422": 1797370960.513808,
+  "sec-0001493152-26-056846": 1797370960.513808,
+  "sec-0001683168-26-009536": 1797370960.513808,
+  "sec-0001213900-26-129692": 1797370960.513808,
+  "sec-0001104659-26-137322": 1797370960.513808,
+  "sec-0001529274-26-000065": 1797370960.513808,
+  "sec-0001292814-26-005556": 1797370960.513808,
+  "sec-0001213900-26-129743": 1797370960.513808,
+  "sec-0001193125-26-497583": 1797370960.513808,
+  "sec-0001213900-26-129741": 1797370960.513808,
+  "sec-0000950103-26-019312": 1797370960.513808,
+  "sec-0001213900-26-129729": 1797370960.513808,
+  "sec-0001292814-26-005554": 1797370960.513808,
+  "sec-0001292814-26-005552": 1797370960.513808,
+  "sec-0001292814-26-005550": 1797370960.513808,
+  "sec-0001185185-26-006055": 1797370960.513808,
+  "sec-0001193125-26-497516": 1797370960.513808,
+  "sec-0001292814-26-005548": 1797370960.513808,
+  "sec-0000919574-26-008466": 1797370960.513808,
+  "sec-0001062993-26-006552": 1797370960.513808,
+  "sec-0001140361-26-048164": 1797370960.513808,
+  "sec-0001493152-26-056849": 1797370960.513808,
+  "sec-0001493152-26-056848": 1797370960.513808,
+  "sec-0001292814-26-005544": 1797370960.513808,
+  "sec-0001193125-26-497466": 1797370960.513808,
+  "sec-0001213900-26-129696": 1797370960.513808,
+  "sec-0001213900-26-129691": 1797370960.513808,
+  "sec-0001213900-26-129695": 1797370960.513808,
+  "sec-0001104659-26-137320": 1797370960.513808,
+  "sec-0001493152-26-056843": 1797370960.513808,
+  "sec-0001104659-26-137316": 1797370960.513808,
+  "sec-0001104659-26-137315": 1797370960.513808,
+  "sec-0001213900-26-129685": 1797370960.513808,
+  "sec-0001213900-26-129684": 1797370960.513808,
+  "sec-0001213900-26-129682": 1797370960.513808,
+  "sec-0001434265-26-000181": 1797370960.513808,
+  "sec-0001434265-26-000179": 1797370960.513808,
+  "mx-2ea00261-c55e-4a4a-af44-d34fe3654ce4": 1797371051.5060065
  },
  "caps": {
   "SXTP": {
@@ -1142,12 +1271,12 @@
    "t": 1796680131.0336351
   },
   "GMAB": {
-   "cap": 242.782844372,
+   "cap": 220.308500595,
    "name": "Genmab A/S",
    "exchange": "OMX NORDIC EXCHANGE COPENHAGEN A/S",
    "country": "DK",
    "industry": "Biotechnology",
-   "t": 1796409136.7747817
+   "t": 1797371049.756947
   },
   "FRSX": {
    "cap": 0.006851767,
@@ -1218,12 +1347,12 @@
    "t": 1796680138.3853524
   },
   "LICN": {
-   "cap": 0.0002644945233644859,
+   "cap": 0.0009044241549295777,
    "name": "Lichen International Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Professional Services",
-   "t": 1796680134.7180343
+   "t": 1797371026.7184901
   },
   "WBX": {
    "cap": 0.06575,
@@ -1234,8 +1363,12 @@
    "t": 1797249487.538685
   },
   "EJH": {
-   "cap": 0.0892502513362069,
-   "t": 1796303912.6485357
+   "cap": 0.05874016653305264,
+   "name": "E-Home Household Service Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Diversified Consumer Services",
+   "t": 1797371021.159616
   },
   "AHL-PD": {
    "cap": 0.0,
@@ -1294,12 +1427,12 @@
    "t": 1796395777.9471204
   },
   "BZ": {
-   "cap": 6.680328489625979,
+   "cap": 7.663176370120321,
    "name": "KANZHUN LIMITED",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Professional Services",
-   "t": 1796680156.9215078
+   "t": 1797371047.4536083
   },
   "NNOX": {
    "cap": 0.020639591508214285,
@@ -1322,8 +1455,12 @@
    "t": 1797285508.5666864
   },
   "BMO": {
-   "cap": 154.143314833,
-   "t": 1796303932.9150443
+   "cap": 145.549381944,
+   "name": "Bank of Montreal",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Banking",
+   "t": 1797371036.7981277
   },
   "TRP": {
    "cap": 97.025370635,
@@ -1394,8 +1531,12 @@
    "t": 1796303959.1565475
   },
   "OPHI": {
-   "cap": 0.0,
-   "t": 1796303960.9363418
+   "cap": 0.014939861041214749,
+   "name": "Collplant Biotechnologies Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IL",
+   "industry": "Biotechnology",
+   "t": 1797371024.169733
   },
   "KDOZF": {
    "cap": 0.011160883,
@@ -1518,8 +1659,12 @@
    "t": 1796334175.5791621
   },
   "LFWD": {
-   "cap": 0.00746582065950352,
-   "t": 1796334176.7438385
+   "cap": 0.006500657604444444,
+   "name": "Lifeward Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IL",
+   "industry": "Health Care",
+   "t": 1797370996.5391793
   },
   "GHI": {
    "cap": 0.0890386055691906,
@@ -2042,12 +2187,12 @@
    "t": 1796337421.083258
   },
   "GIXI": {
-   "cap": 0.025322286,
+   "cap": 0.023114064,
    "name": "Gix Internet Ltd",
    "exchange": "TEL AVIV STOCK EXCHANGE",
    "country": "IL",
    "industry": "Media",
-   "t": 1796337424.5384095
+   "t": 1797371045.1441433
   },
   "INTR": {
    "cap": 1.885422414288591,
@@ -2058,12 +2203,12 @@
    "t": 1796337425.7291753
   },
   "BWLP": {
-   "cap": 34.556704562,
+   "cap": 33.318221747,
    "name": "BW LPG Ltd",
    "exchange": "OSLO BORS ASA",
    "country": "SG",
    "industry": "Energy",
-   "t": 1796337426.938028
+   "t": 1797371041.3567998
   },
   "IRS": {
    "cap": 1498.2682,
@@ -2306,12 +2451,12 @@
    "t": 1796382947.5527296
   },
   "NNUP": {
-   "cap": 0.02012226179459459,
+   "cap": 0.022685766362036557,
    "name": "Nocopi Technologies Inc",
    "exchange": "OTC MARKETS",
    "country": "US",
    "industry": "Chemicals",
-   "t": 1796382948.8032982
+   "t": 1797370975.5015845
   },
   "KPTIQ": {
    "cap": 0.000907258,
@@ -2871,7 +3016,7 @@
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Electrical Equipment",
-   "t": 1796419193.9782746
+   "t": 1797370995.2094698
   },
   "UAL": {
    "cap": 34.82217960399999,
@@ -3111,7 +3256,7 @@
    "exchange": "BOLSA MEXICANA DE VALORES (MEXICAN STOCK EXCHANGE)",
    "country": "MX",
    "industry": "Construction",
-   "t": 1796419239.3646226
+   "t": 1797371027.9360657
   },
   "EPRX": {
    "cap": 0.622904006,
@@ -3367,7 +3512,7 @@
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Electrical Equipment",
-   "t": 1796422438.4430504
+   "t": 1797370988.9139264
   },
   "CWST": {
    "cap": 6.210375627661551,
@@ -3394,12 +3539,12 @@
    "t": 1797028024.3320582
   },
   "FFAI": {
-   "cap": 0.001430442285714286,
+   "cap": 0.0010970977964519142,
    "name": "Faraday Future Intelligent Electric Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Automobiles",
-   "t": 1796422443.0084672
+   "t": 1797370969.3722944
   },
   "LOPE": {
    "cap": 2.857433014284335,
@@ -3754,12 +3899,12 @@
    "t": 1796641593.9290316
   },
   "LI": {
-   "cap": 92.088911291,
+   "cap": 93.56626814699999,
    "name": "Li Auto Inc",
    "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
    "country": "CN",
    "industry": "Automobiles",
-   "t": 1796641595.1454337
+   "t": 1797371043.3394752
   },
   "KEN": {
    "cap": 3.369329234,
@@ -4559,7 +4704,7 @@
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Health Care",
-   "t": 1796680078.394412
+   "t": 1797370968.039323
   },
   "FBLL": {
    "cap": null,
@@ -4914,12 +5059,12 @@
    "t": 1796683533.6559355
   },
   "LOW": {
-   "cap": 134.387807538526,
+   "cap": 122.96768024559762,
    "name": "Lowe's Companies Inc",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Retail",
-   "t": 1796683534.8639622
+   "t": 1797371004.1769013
   },
   "AGXI": {
    "cap": null,
@@ -11232,6 +11377,310 @@
    "country": "",
    "industry": "",
    "t": 1797366615.9678988
+  },
+  "PLAG": {
+   "cap": 0.0059553360816831675,
+   "name": "Planet Green Holdings Corp",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Food Products",
+   "t": 1797370961.8876812
+  },
+  "EDSA": {
+   "cap": 0.027968869866359446,
+   "name": "Edesa Biotech Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CA",
+   "industry": "Biotechnology",
+   "t": 1797370963.0475237
+  },
+  "DMC": {
+   "cap": 1.209809007234124,
+   "name": "Del Monte Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "KY",
+   "industry": "Food Products",
+   "t": 1797370964.2022188
+  },
+  "NDSN": {
+   "cap": 17.99562954730878,
+   "name": "Nordson Corporation",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Machinery",
+   "t": 1797370965.3599796
+  },
+  "IIIV": {
+   "cap": 0.49622124167743165,
+   "name": "I3 Verticals, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797370970.5261743
+  },
+  "CTGO": {
+   "cap": 0.32458411995629555,
+   "name": "Contango Silver & Gold Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1797370971.8445125
+  },
+  "CNSY": {
+   "cap": 0.0066214289975880716,
+   "name": "Cerenome, Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797370972.991735
+  },
+  "AXSM": {
+   "cap": 7.960612730619798,
+   "name": "Axsome Therapeutics, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1797370974.1927392
+  },
+  "HTB": {
+   "cap": 0.628385949757353,
+   "name": "HomeTrust Bancshares Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797370976.6569562
+  },
+  "WOR": {
+   "cap": 3.09105,
+   "name": "Worthington Enterprises, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Machinery",
+   "t": 1797370977.8112113
+  },
+  "TULP": {
+   "cap": 0.009445986080687961,
+   "name": "Bloomia Holdings, Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Media",
+   "t": 1797370978.970432
+  },
+  "ASTC": {
+   "cap": 0.006190999017857143,
+   "name": "Astrotech Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1797370980.119439
+  },
+  "GNSS": {
+   "cap": 0.06284797007299268,
+   "name": "Genasys Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Communications",
+   "t": 1797370981.3225791
+  },
+  "PHXE-P": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1797370982.632669
+  },
+  "AEON": {
+   "cap": 0.011717472871799998,
+   "name": "AEON Biopharma Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1797370983.7967372
+  },
+  "DAVE": {
+   "cap": 2.8523421805883076,
+   "name": "Dave Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797370984.946929
+  },
+  "SRE": {
+   "cap": 51.03038428824969,
+   "name": "Sempra",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Utilities",
+   "t": 1797370986.1054711
+  },
+  "XZO": {
+   "cap": 1.61074,
+   "name": "Exzeo Group Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Insurance",
+   "t": 1797370990.115583
+  },
+  "LEVI": {
+   "cap": 8.20816972401522,
+   "name": "Levi Strauss & Co",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Textiles, Apparel & Luxury Goods",
+   "t": 1797370991.4189594
+  },
+  "NTNX": {
+   "cap": 12.457393643225515,
+   "name": "Nutanix, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797370992.578297
+  },
+  "RGNX": {
+   "cap": 0.4694704794660895,
+   "name": "REGENXBIO Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797370997.741545
+  },
+  "TRMB": {
+   "cap": 12.037549558587806,
+   "name": "Trimble Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797370999.046627
+  },
+  "WHLR": {
+   "cap": 0.00151,
+   "name": "Wheeler Real Estate Investment Trust Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Real Estate",
+   "t": 1797371001.824854
+  },
+  "FRAF": {
+   "cap": 0.28273292494302554,
+   "name": "Franklin Financial Services Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797371002.9710994
+  },
+  "ARCC": {
+   "cap": 12.920069319057715,
+   "name": "Ares Capital Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797371006.9791217
+  },
+  "DTM": {
+   "cap": 11.87560099765047,
+   "name": "DT Midstream, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1797371009.745629
+  },
+  "WRAP": {
+   "cap": 0.07537,
+   "name": "Wrap Technologies Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1797371012.4202187
+  },
+  "XELB": {
+   "cap": 0.0024300000000000003,
+   "name": "Xcel Brands Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Retail",
+   "t": 1797371013.5764985
+  },
+  "ALKT": {
+   "cap": 1.2523951665660376,
+   "name": "Alkami Technology, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797371014.9072661
+  },
+  "PAM": {
+   "cap": 6512.69576,
+   "name": "Pampa Energia SA",
+   "exchange": "BOLSA DE COMERCIO DE BUENOS AIRES",
+   "country": "AR",
+   "industry": "Utilities",
+   "t": 1797371016.2731373
+  },
+  "MRT": {
+   "cap": 0.15023101,
+   "name": "Marti Technologies Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Road & Rail",
+   "t": 1797371019.83451
+  },
+  "RNTZ": {
+   "cap": 0.0134656303404,
+   "name": "Rantizo",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "SG",
+   "industry": "Construction",
+   "t": 1797371031.4914224
+  },
+  "MMTIF": {
+   "cap": 0.00949557,
+   "name": "Micromem Technologies Inc",
+   "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Electrical Equipment",
+   "t": 1797371032.6525512
+  },
+  "ELVR": {
+   "cap": 0.5674306370000001,
+   "name": "Elevra Lithium Ltd",
+   "exchange": "ASX - ALL MARKETS",
+   "country": "AU",
+   "industry": "Metals & Mining",
+   "t": 1797371033.8589773
+  },
+  "DCX": {
+   "cap": 0.0006556987745732785,
+   "name": "Digital Currency X Technology Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Automobiles",
+   "t": 1797371035.0133352
+  },
+  "GELS": {
+   "cap": 0.002530647831081082,
+   "name": "Gelteq Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "AU",
+   "industry": "Pharmaceuticals",
+   "t": 1797371040.2024217
+  },
+  "MSLE": {
+   "cap": 0.190947962,
+   "name": "Satellos Bioscience Inc",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Biotechnology",
+   "t": 1797371046.2991383
+  },
+  "IOTR": {
+   "cap": 0.0079281142125,
+   "name": "iOThree Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "SG",
+   "industry": "Telecommunication",
+   "t": 1797371048.6047895
   }
  },
  "pending": [
@@ -11408,6 +11857,72 @@
    "cat": "6-K \ud83d\udcb0 Buyback / split",
    "price": 57.22,
    "t": 1797357609.2551677
+  },
+  {
+   "ticker": "NDSN",
+   "cat": "SEC 2.02",
+   "price": 319.09,
+   "t": 1797370966.8289993
+  },
+  {
+   "ticker": "SRE",
+   "cat": "SEC 5.02",
+   "price": 77.32,
+   "t": 1797370987.5832891
+  },
+  {
+   "ticker": "NTNX",
+   "cat": "SEC 5.02",
+   "price": 46.02,
+   "t": 1797370994.0552783
+  },
+  {
+   "ticker": "TRMB",
+   "cat": "SEC 1.01",
+   "price": 51.6,
+   "t": 1797371000.6714435
+  },
+  {
+   "ticker": "LOW",
+   "cat": "SEC 5.02",
+   "price": 216.74,
+   "t": 1797371005.647334
+  },
+  {
+   "ticker": "ARCC",
+   "cat": "SEC 1.01",
+   "price": 17.6,
+   "t": 1797371008.5994413
+  },
+  {
+   "ticker": "DTM",
+   "cat": "SEC 1.01",
+   "price": 115.73,
+   "t": 1797371011.2692127
+  },
+  {
+   "ticker": "PAM",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 66.5,
+   "t": 1797371018.525398
+  },
+  {
+   "ticker": "IBN",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 37,
+   "t": 1797371023.0163078
+  },
+  {
+   "ticker": "BSBR",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 4.53,
+   "t": 1797371030.3456311
+  },
+  {
+   "ticker": "BMO",
+   "cat": "6-K \ud83d\udea8 Trouble",
+   "price": 145.03,
+   "t": 1797371039.05583
   }
  ],
  "stats": {
@@ -12751,9 +13266,75 @@
    "cat": "6-K \ud83d\udcb0 Buyback / split",
    "t": 1797357609.2551644,
    "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "NDSN",
+   "cat": "SEC 2.02",
+   "t": 1797370966.8289974,
+   "headline": "8-K: \ud83d\udcca Earnings results"
+  },
+  {
+   "ticker": "SRE",
+   "cat": "SEC 5.02",
+   "t": 1797370987.5832872,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "NTNX",
+   "cat": "SEC 5.02",
+   "t": 1797370994.055277,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "TRMB",
+   "cat": "SEC 1.01",
+   "t": 1797371000.671442,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "LOW",
+   "cat": "SEC 5.02",
+   "t": 1797371005.6473331,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "ARCC",
+   "cat": "SEC 1.01",
+   "t": 1797371008.59944,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "DTM",
+   "cat": "SEC 1.01",
+   "t": 1797371011.269211,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "PAM",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797371018.5253954,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "IBN",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797371023.0163062,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "BSBR",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797371030.3456297,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "BMO",
+   "cat": "6-K \ud83d\udea8 Trouble",
+   "t": 1797371039.0558288,
+   "headline": "6-K: \ud83d\udea8 Trouble"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797366616.6276612,
- "mx_turn": 250
+ "mx_last": 1797371051.189101,
+ "mx_turn": 251
 }
