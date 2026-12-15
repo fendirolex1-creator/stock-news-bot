@@ -1,10 +1,5 @@
 {
  "sent": {
-  "news-8888675": 1797079135.64143,
-  "news-8888676": 1797079135.64143,
-  "news-8888677": 1797079135.64143,
-  "news-8888674": 1797079135.64143,
-  "mx-294afb2b-b35a-4ea8-988d-00cdff6eb762": 1797079139.309957,
   "news-8888882": 1797083913.906795,
   "news-8888883": 1797083913.906795,
   "news-8888781": 1797083913.906795,
@@ -685,7 +680,61 @@
   "sec-0001493152-26-056741": 1797335884.9674623,
   "sec-0001213900-26-129399": 1797335884.9674623,
   "sec-0001292814-26-005540": 1797335884.9674623,
-  "sec-0001292814-26-005538": 1797335884.9674623
+  "sec-0001292814-26-005538": 1797335884.9674623,
+  "news-8902600": 1797340848.4407818,
+  "news-8902589": 1797340848.4407818,
+  "news-8902587": 1797340848.4407818,
+  "news-8902584": 1797340848.4407818,
+  "news-8902602": 1797340848.4407818,
+  "news-8902604": 1797340848.4407818,
+  "news-8902486": 1797340848.4407818,
+  "news-8902603": 1797340848.4407818,
+  "news-8902484": 1797340848.4407818,
+  "news-8902485": 1797340848.4407818,
+  "news-8902601": 1797340848.4407818,
+  "news-8902593": 1797340848.4407818,
+  "sec-0001331754-26-000249": 1797340851.358611,
+  "sec-0001213900-26-129482": 1797340851.358611,
+  "sec-0001193125-26-496745": 1797340851.358611,
+  "sec-0001213900-26-129481": 1797340851.358611,
+  "sec-0001437749-26-039779": 1797340851.358611,
+  "sec-0001104659-26-137173": 1797340851.358611,
+  "sec-0001637459-26-000095": 1797340851.358611,
+  "sec-0001493152-26-056775": 1797340851.358611,
+  "sec-0001493152-26-056773": 1797340851.358611,
+  "sec-0001193125-26-496741": 1797340851.358611,
+  "sec-0000950103-26-019242": 1797340851.358611,
+  "sec-0001193125-26-496732": 1797340851.358611,
+  "sec-0001193125-26-496727": 1797340851.358611,
+  "sec-0001104659-26-137157": 1797340851.358611,
+  "sec-0000078003-26-000139": 1797340851.358611,
+  "sec-0001672688-26-000156": 1797340851.358611,
+  "sec-0001193125-26-496716": 1797340851.358611,
+  "sec-0001437749-26-039776": 1797340851.358611,
+  "sec-0001193125-26-496712": 1797340851.358611,
+  "sec-0001645113-26-000093": 1797340851.358611,
+  "sec-0001104659-26-137174": 1797340851.358611,
+  "sec-0001279569-26-001156": 1797340851.358611,
+  "sec-0001213900-26-129479": 1797340851.358611,
+  "sec-0001104659-26-137169": 1797340851.358611,
+  "sec-0001493152-26-056776": 1797340851.358611,
+  "sec-0001493152-26-056774": 1797340851.358611,
+  "sec-0001213900-26-129478": 1797340851.358611,
+  "sec-0001213900-26-129474": 1797340851.358611,
+  "sec-0001213900-26-129476": 1797340851.358611,
+  "sec-0001654954-26-010542": 1797340851.358611,
+  "sec-0001193125-26-496737": 1797340851.358611,
+  "sec-0001493152-26-056772": 1797340851.358611,
+  "sec-0001193125-26-496733": 1797340851.358611,
+  "sec-0001213900-26-129467": 1797340851.358611,
+  "sec-0001654954-26-010539": 1797340851.358611,
+  "sec-0001213900-26-129466": 1797340851.358611,
+  "sec-0001345099-26-000113": 1797340851.358611,
+  "sec-0001437749-26-039777": 1797340851.358611,
+  "sec-0001654954-26-010536": 1797340851.358611,
+  "sec-0001628280-26-079067": 1797340851.358611,
+  "sec-0001737450-26-000034": 1797340851.358611,
+  "sec-0001213900-26-129459": 1797340851.358611
  },
  "caps": {
   "SXTP": {
@@ -1881,12 +1930,12 @@
    "t": 1796337415.129156
   },
   "CZZL": {
-   "cap": null,
-   "name": "",
-   "exchange": "",
-   "country": "",
-   "industry": "",
-   "t": 1796337416.332149
+   "cap": 0.0359477235,
+   "name": "Cizzle Brands Corp",
+   "exchange": "AEQUITAS NEO EXCHANGE",
+   "country": "CA",
+   "industry": "Consumer products",
+   "t": 1797340864.0403407
   },
   "BIPH": {
    "cap": null,
@@ -3553,12 +3602,12 @@
    "t": 1796425451.2116573
   },
   "GLDG": {
-   "cap": 0.2154841,
+   "cap": 0.19178306,
    "name": "GoldMining Inc",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Metals & Mining",
-   "t": 1796425452.391373
+   "t": 1797340881.3297482
   },
   "ZCMD": {
    "cap": 0.00453,
@@ -3758,7 +3807,7 @@
    "exchange": "IRISH STOCK EXCHANGE - ALL MARKET",
    "country": "IE",
    "industry": "Airlines",
-   "t": 1796644919.01213
+   "t": 1797340870.532003
   },
   "BN": {
    "cap": 76.15850619859008,
@@ -3809,12 +3858,12 @@
    "t": 1796644932.716795
   },
   "KEP": {
-   "cap": 16370.083282471,
+   "cap": 17493.520370483,
    "name": "Korea Electric Power Corp",
    "exchange": "KOREA EXCHANGE (STOCK MARKET)",
    "country": "KR",
    "industry": "Utilities",
-   "t": 1796644933.8676002
+   "t": 1797340872.3933148
   },
   "ZH": {
    "cap": 1.876200948,
@@ -4177,12 +4226,12 @@
    "t": 1796653992.1868153
   },
   "AAPG": {
-   "cap": 12.558612227,
+   "cap": 11.747659742,
    "name": "Ascentage Pharma Group International",
    "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
    "country": "CN",
    "industry": "Biotechnology",
-   "t": 1796653993.7187693
+   "t": 1797340866.3811274
   },
   "MWC": {
    "cap": 0.09447687,
@@ -4737,12 +4786,12 @@
    "t": 1796680150.7462754
   },
   "OPRA": {
-   "cap": 1.176441378,
+   "cap": 1.1633988098369483,
    "name": "Opera Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "NO",
    "industry": "Technology",
-   "t": 1796680151.9728882
+   "t": 1797340887.132396
   },
   "NVNIF": {
    "cap": null,
@@ -4926,15 +4975,15 @@
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "JP",
    "industry": "Retail",
-   "t": 1796683563.109962
+   "t": 1797340869.3570442
   },
   "CURR": {
-   "cap": 0.27284497794642854,
+   "cap": 0.07073758608,
    "name": "CURRENC Group Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "SG",
    "industry": "Financial Services",
-   "t": 1796683564.330221
+   "t": 1797340865.2188535
   },
   "WETO": {
    "cap": 0.0008,
@@ -5038,7 +5087,7 @@
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "GB",
    "industry": "Financial Services",
-   "t": 1796730410.5054736
+   "t": 1797340878.4586163
   },
   "SKHY": {
    "cap": 894158.401855469,
@@ -5097,12 +5146,12 @@
    "t": 1796730425.3968914
   },
   "RTO": {
-   "cap": 9.78736334,
+   "cap": 9.416736059000002,
    "name": "Rentokil Initial PLC",
    "exchange": "LONDON STOCK EXCHANGE",
    "country": "GB",
    "industry": "Commercial Services & Supplies",
-   "t": 1796730429.2503257
+   "t": 1797340882.506095
   },
   "DOYU": {
    "cap": 0.10019381,
@@ -10895,6 +10944,78 @@
    "country": "CA",
    "industry": "Metals & Mining",
    "t": 1797335931.9277213
+  },
+  "NUE": {
+   "cap": 55.0798274040631,
+   "name": "Nucor Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1797340854.9202785
+  },
+  "AASE": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1797340857.6211379
+  },
+  "VNCE": {
+   "cap": 0.13812,
+   "name": "Vince Holding Corp",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Textiles, Apparel & Luxury Goods",
+   "t": 1797340858.7798517
+  },
+  "SLB": {
+   "cap": 62.99694849669645,
+   "name": "SLB N.V.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1797340859.9415646
+  },
+  "STKH": {
+   "cap": 0.000971312,
+   "name": "Steakholder Foods Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IL",
+   "industry": "Food Products",
+   "t": 1797340862.8371713
+  },
+  "JD": {
+   "cap": 254.000880142,
+   "name": "JD.com Inc",
+   "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
+   "country": "CN",
+   "industry": "Retail",
+   "t": 1797340874.7451634
+  },
+  "CMND": {
+   "cap": 0.0013192507216494844,
+   "name": "Clearmind Medicine Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CA",
+   "industry": "Pharmaceuticals",
+   "t": 1797340880.1626325
+  },
+  "KT": {
+   "cap": 11042.153851318,
+   "name": "KT Corp",
+   "exchange": "KOREA EXCHANGE (STOCK MARKET)",
+   "country": "KR",
+   "industry": "Telecommunication",
+   "t": 1797340883.68861
+  },
+  "PASW": {
+   "cap": 0.0029627595653912812,
+   "name": "Ping An Biomedical Co Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Distributors",
+   "t": 1797340888.32669
   }
  },
  "pending": [
@@ -11017,6 +11138,30 @@
    "cat": "6-K \ud83d\udc8a FDA approval",
    "price": 149.52,
    "t": 1797335923.148157
+  },
+  {
+   "ticker": "NUE",
+   "cat": "SEC 5.02",
+   "price": 244.86,
+   "t": 1797340856.4500272
+  },
+  {
+   "ticker": "SLB",
+   "cat": "SEC 5.02",
+   "price": 42.68,
+   "t": 1797340861.4087582
+  },
+  {
+   "ticker": "JD",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 26.8,
+   "t": 1797340877.299812
+  },
+  {
+   "ticker": "KT",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 17.68,
+   "t": 1797340885.9588647
   }
  ],
  "stats": {
@@ -12294,9 +12439,33 @@
    "cat": "6-K \ud83d\udc8a FDA approval",
    "t": 1797335923.1481547,
    "headline": "6-K: \ud83d\udc8a FDA approval"
+  },
+  {
+   "ticker": "NUE",
+   "cat": "SEC 5.02",
+   "t": 1797340856.4500253,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "SLB",
+   "cat": "SEC 5.02",
+   "t": 1797340861.408756,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "JD",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797340877.299811,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "KT",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797340885.9588633,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797335934.7055168,
- "mx_turn": 244
+ "mx_last": 1797340888.3277314,
+ "mx_turn": 245
 }
