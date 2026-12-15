@@ -1,11 +1,5 @@
 {
  "sent": {
-  "news-8888882": 1797083913.906795,
-  "news-8888883": 1797083913.906795,
-  "news-8888781": 1797083913.906795,
-  "news-8888887": 1797083913.906795,
-  "news-8888885": 1797083913.906795,
-  "mx-b224fe8b-d2c5-4c2c-b026-4ecf70e4b355": 1797083917.5818686,
   "news-8889389": 1797090756.7683032,
   "news-8889288": 1797090756.7683032,
   "news-8889289": 1797090756.7683032,
@@ -734,7 +728,47 @@
   "sec-0001654954-26-010536": 1797340851.358611,
   "sec-0001628280-26-079067": 1797340851.358611,
   "sec-0001737450-26-000034": 1797340851.358611,
-  "sec-0001213900-26-129459": 1797340851.358611
+  "sec-0001213900-26-129459": 1797340851.358611,
+  "news-8902931": 1797347194.9011483,
+  "news-8902932": 1797347194.9011483,
+  "news-8902824": 1797347194.9011483,
+  "news-8902705": 1797347194.9011483,
+  "news-8902714": 1797347194.9011483,
+  "news-8902715": 1797347194.9011483,
+  "news-8902827": 1797347194.9011483,
+  "news-8902933": 1797347194.9011483,
+  "sec-0000037996-26-000222": 1797347197.8634956,
+  "sec-0001331757-26-000223": 1797347197.8634956,
+  "sec-0001753926-26-002420": 1797347197.8634956,
+  "sec-0001325878-26-000255": 1797347197.8634956,
+  "sec-0001193125-26-496806": 1797347197.8634956,
+  "sec-0001795586-26-000059": 1797347197.8634956,
+  "sec-0000811589-26-000167": 1797347197.8634956,
+  "sec-0001493152-26-056786": 1797347197.8634956,
+  "sec-0001538263-26-000125": 1797347197.8634956,
+  "sec-0001683168-26-009520": 1797347197.8634956,
+  "sec-0000785161-26-000254": 1797347197.8634956,
+  "sec-0001493152-26-056783": 1797347197.8634956,
+  "sec-0001193125-26-496757": 1797347197.8634956,
+  "sec-0001628280-26-079083": 1797347197.8634956,
+  "sec-0001615165-26-000014": 1797347197.8634956,
+  "sec-0001193125-26-496751": 1797347197.8634956,
+  "sec-0001213900-26-129508": 1797347197.8634956,
+  "sec-0001628280-26-079090": 1797347197.8634956,
+  "sec-0001193125-26-496788": 1797347197.8634956,
+  "sec-0001654954-26-010548": 1797347197.8634956,
+  "sec-0000950103-26-019243": 1797347197.8634956,
+  "sec-0000933267-26-000101": 1797347197.8634956,
+  "sec-0001493152-26-056787": 1797347197.8634956,
+  "sec-0001193125-26-496760": 1797347197.8634956,
+  "sec-0001654954-26-010544": 1797347197.8634956,
+  "sec-0001493152-26-056782": 1797347197.8634956,
+  "sec-0001062993-26-006541": 1797347197.8634956,
+  "sec-0001104659-26-137181": 1797347197.8634956,
+  "sec-0001493152-26-056781": 1797347197.8634956,
+  "sec-0000933267-26-000099": 1797347197.8634956,
+  "sec-0001493152-26-056780": 1797347197.8634956,
+  "mx-ab8e2058-6343-4f3e-96a0-ab85770def85": 1797347232.9628623
  },
  "caps": {
   "SXTP": {
@@ -2306,12 +2340,12 @@
    "t": 1796988711.6251953
   },
   "SAN": {
-   "cap": 158.380278275,
+   "cap": 151.818283848,
    "name": "Banco Santander SA",
    "exchange": "BOLSA DE MADRID",
    "country": "ES",
    "industry": "Banking",
-   "t": 1796382963.4667494
+   "t": 1797347223.7469428
   },
   "BTE": {
    "cap": 3.956672162,
@@ -2618,12 +2652,12 @@
    "t": 1796395773.023724
   },
   "MB": {
-   "cap": 0.06347350460800798,
+   "cap": 0.05335205365882353,
    "name": "Masterbeef Group",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "HK",
    "industry": "Hotels, Restaurants & Leisure",
-   "t": 1796395774.2648249
+   "t": 1797347231.6422508
   },
   "LUD": {
    "cap": 0.0909869,
@@ -4210,12 +4244,12 @@
    "t": 1796653989.2520835
   },
   "STKE": {
-   "cap": 0.052122680000000005,
+   "cap": 0.041856088,
    "name": "Sol Strategies Inc",
    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
    "country": "CA",
    "industry": "Financial Services",
-   "t": 1796653990.7138348
+   "t": 1797347230.3303216
   },
   "IMTE": {
    "cap": 0.0011924657611940297,
@@ -4386,12 +4420,12 @@
    "t": 1796673835.6506705
   },
   "OGI": {
-   "cap": 0.13123609,
+   "cap": 0.11712468,
    "name": "Organigram Global Inc",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Pharmaceuticals",
-   "t": 1796676970.8570614
+   "t": 1797347218.9063673
   },
   "GDC": {
    "cap": 0.003008655,
@@ -11016,6 +11050,94 @@
    "country": "HK",
    "industry": "Distributors",
    "t": 1797340888.32669
+  },
+  "F": {
+   "cap": 46.241458663193676,
+   "name": "Ford Motor Co",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Automobiles",
+   "t": 1797347199.284702
+  },
+  "PRI": {
+   "cap": 7.958398338402742,
+   "name": "Primerica, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Insurance",
+   "t": 1797347202.098749
+  },
+  "CHYM": {
+   "cap": 12.697108473761293,
+   "name": "Chime Financial, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797347203.4061885
+  },
+  "FFR": {
+   "cap": 0.014944120515285524,
+   "name": "FF EAI Robotics Ecosystem Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797347206.3347552
+  },
+  "NEOV": {
+   "cap": 0.09988438385714285,
+   "name": "NeoVolta Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1797347207.642098
+  },
+  "EHC": {
+   "cap": 12.757050608559503,
+   "name": "Encompass Health Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1797347208.8436549
+  },
+  "GM": {
+   "cap": 70.18331616348465,
+   "name": "General Motors Co",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Automobiles",
+   "t": 1797347211.8485339
+  },
+  "VERI": {
+   "cap": 0.07892,
+   "name": "Veritone Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797347214.84614
+  },
+  "CISS": {
+   "cap": 0.0016111481326530612,
+   "name": "C3is Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GR",
+   "industry": "Marine",
+   "t": 1797347220.2197247
+  },
+  "EH": {
+   "cap": 0.207679342,
+   "name": "EHang Holdings Limited",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Aerospace & Defense",
+   "t": 1797347227.319184
+  },
+  "POWB": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1797347229.030815
   }
  },
  "pending": [
@@ -11162,6 +11284,42 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 17.68,
    "t": 1797340885.9588647
+  },
+  {
+   "ticker": "F",
+   "cat": "SEC 1.01",
+   "price": 11.55,
+   "t": 1797347200.8981612
+  },
+  {
+   "ticker": "CHYM",
+   "cat": "SEC 5.02",
+   "price": 33.71,
+   "t": 1797347205.0054657
+  },
+  {
+   "ticker": "EHC",
+   "cat": "SEC 5.02",
+   "price": 129.01,
+   "t": 1797347210.5182312
+  },
+  {
+   "ticker": "GM",
+   "cat": "SEC 5.02",
+   "price": 81.66,
+   "t": 1797347213.5339968
+  },
+  {
+   "ticker": "PUK",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 23.25,
+   "t": 1797347222.4128695
+  },
+  {
+   "ticker": "SAN",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 10.92,
+   "t": 1797347225.6595538
   }
  ],
  "stats": {
@@ -12463,9 +12621,45 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1797340885.9588633,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "F",
+   "cat": "SEC 1.01",
+   "t": 1797347200.898158,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "CHYM",
+   "cat": "SEC 5.02",
+   "t": 1797347205.0054638,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "EHC",
+   "cat": "SEC 5.02",
+   "t": 1797347210.5182288,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "GM",
+   "cat": "SEC 5.02",
+   "t": 1797347213.5339947,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "PUK",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1797347222.4128668,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "SAN",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1797347225.659552,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797340888.3277314,
- "mx_turn": 245
+ "mx_last": 1797347232.0474267,
+ "mx_turn": 246
 }
