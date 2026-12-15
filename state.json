@@ -1,9 +1,5 @@
 {
  "sent": {
-  "news-8888273": 1797072047.902187,
-  "news-8888373": 1797075867.4071949,
-  "mx-8fe6fe1b-edd3-40bb-b0a1-fc6345e9cb36": 1797075873.2327588,
-  "mx-e48a7425-aacb-4c46-9830-67dcf2f5497d": 1797075873.2347927,
   "news-8888675": 1797079135.64143,
   "news-8888676": 1797079135.64143,
   "news-8888677": 1797079135.64143,
@@ -629,7 +625,67 @@
   "news-8902168": 1797330205.6090858,
   "mx-42969808-5af2-4c02-bc15-9fbf6b0e5978": 1797330208.6306353,
   "mx-427dc492-76e0-43c7-bae0-0ebd3d37020a": 1797330208.6333485,
-  "mx-2e2035e3-beb6-435b-be8c-455d703d8592": 1797330208.6336262
+  "mx-2e2035e3-beb6-435b-be8c-455d703d8592": 1797330208.6336262,
+  "news-8902375": 1797335882.328353,
+  "news-8902376": 1797335882.328353,
+  "news-8902377": 1797335882.328353,
+  "news-8902374": 1797335882.328353,
+  "sec-0001171843-26-008049": 1797335884.9674623,
+  "sec-0001326380-26-000086": 1797335884.9674623,
+  "sec-0001099219-26-000069": 1797335884.9674623,
+  "sec-0001549595-26-000061": 1797335884.9674623,
+  "sec-0001477932-26-007550": 1797335884.9674623,
+  "sec-0001104659-26-137100": 1797335884.9674623,
+  "sec-0001437749-26-039771": 1797335884.9674623,
+  "sec-0001104659-26-137088": 1797335884.9674623,
+  "sec-0001058090-26-000112": 1797335884.9674623,
+  "sec-0001140361-26-048071": 1797335884.9674623,
+  "sec-0001663577-26-000402": 1797335884.9674623,
+  "sec-0001140361-26-048062": 1797335884.9674623,
+  "sec-0001564708-26-000282": 1797335884.9674623,
+  "sec-0001628280-26-079055": 1797335884.9674623,
+  "sec-0001437749-26-039760": 1797335884.9674623,
+  "sec-0001437749-26-039758": 1797335884.9674623,
+  "sec-0001628280-26-079042": 1797335884.9674623,
+  "sec-0001286139-26-000039": 1797335884.9674623,
+  "sec-0001481792-26-000153": 1797335884.9674623,
+  "sec-0001193125-26-496297": 1797335884.9674623,
+  "sec-0000943374-26-000516": 1797335884.9674623,
+  "sec-0001193125-26-496242": 1797335884.9674623,
+  "sec-0000103595-26-000025": 1797335884.9674623,
+  "sec-0000927628-26-000166": 1797335884.9674623,
+  "sec-0001193125-26-496704": 1797335884.9674623,
+  "sec-0001279569-26-001154": 1797335884.9674623,
+  "sec-0001213900-26-129455": 1797335884.9674623,
+  "sec-0001654954-26-010534": 1797335884.9674623,
+  "sec-0001243429-26-000123": 1797335884.9674623,
+  "sec-0001171843-26-008048": 1797335884.9674623,
+  "sec-0001279569-26-001152": 1797335884.9674623,
+  "sec-0001062993-26-006539": 1797335884.9674623,
+  "sec-0001893417-26-000025": 1797335884.9674623,
+  "sec-0001213900-26-129449": 1797335884.9674623,
+  "sec-0001193125-26-496657": 1797335884.9674623,
+  "sec-0001493152-26-056751": 1797335884.9674623,
+  "sec-0001171843-26-008045": 1797335884.9674623,
+  "sec-0001171843-26-008044": 1797335884.9674623,
+  "sec-0001171843-26-008043": 1797335884.9674623,
+  "sec-0001193125-26-496656": 1797335884.9674623,
+  "sec-0001193125-26-496654": 1797335884.9674623,
+  "sec-0001213900-26-129447": 1797335884.9674623,
+  "sec-0001193125-26-496648": 1797335884.9674623,
+  "sec-0001104659-26-137101": 1797335884.9674623,
+  "sec-0001185185-26-006020": 1797335884.9674623,
+  "sec-0001104659-26-137085": 1797335884.9674623,
+  "sec-0001217160-26-000101": 1797335884.9674623,
+  "sec-0001217160-26-000098": 1797335884.9674623,
+  "sec-0001217160-26-000096": 1797335884.9674623,
+  "sec-0001292814-26-005542": 1797335884.9674623,
+  "sec-0001217160-26-000094": 1797335884.9674623,
+  "sec-0001062993-26-006528": 1797335884.9674623,
+  "sec-0001493152-26-056741": 1797335884.9674623,
+  "sec-0001213900-26-129399": 1797335884.9674623,
+  "sec-0001292814-26-005540": 1797335884.9674623,
+  "sec-0001292814-26-005538": 1797335884.9674623
  },
  "caps": {
   "SXTP": {
@@ -761,12 +817,12 @@
    "t": 1796303822.9229903
   },
   "MT": {
-   "cap": 42.293189615,
+   "cap": 41.876653491,
    "name": "ArcelorMittal SA",
    "exchange": "NYSE EURONEXT - EURONEXT AMSTERDAM",
    "country": "LU",
    "industry": "Metals & Mining",
-   "t": 1796665183.3888361
+   "t": 1797335904.3852377
   },
   "HELP": {
    "cap": 0.001917,
@@ -917,12 +973,12 @@
    "t": 1796303877.5031404
   },
   "NVO": {
-   "cap": 1277.104401281,
+   "cap": 1268.6820114299999,
    "name": "Novo Nordisk A/S",
    "exchange": "OMX NORDIC EXCHANGE COPENHAGEN A/S",
    "country": "DK",
    "industry": "Pharmaceuticals",
-   "t": 1796649150.9879096
+   "t": 1797335906.3668933
   },
   "SHG": {
    "cap": 41841.786373901,
@@ -2281,12 +2337,12 @@
    "t": 1796386733.0929377
   },
   "DFSC": {
-   "cap": 0.002832964,
+   "cap": 0.00255222,
    "name": "DEFSEC Technologies Inc",
    "exchange": "TSX VENTURE EXCHANGE - NEX",
    "country": "CA",
    "industry": "Aerospace & Defense",
-   "t": 1796386735.925693
+   "t": 1797335909.6400013
   },
   "GRAN": {
    "cap": 0.03372987028846154,
@@ -3886,7 +3942,7 @@
    "exchange": "AEQUITAS NEO EXCHANGE",
    "country": "CA",
    "industry": "Technology",
-   "t": 1796649148.5216837
+   "t": 1797335933.534848
   },
   "KMRK": {
    "cap": 0.023842999999999996,
@@ -4985,12 +5041,12 @@
    "t": 1796730410.5054736
   },
   "SKHY": {
-   "cap": 883580.818237305,
+   "cap": 894158.401855469,
    "name": "SK Hynix Inc",
    "exchange": "KOREA EXCHANGE (STOCK MARKET)",
    "country": "KR",
    "industry": "Semiconductors",
-   "t": 1796730412.3027458
+   "t": 1797335925.202581
   },
   "AURE": {
    "cap": 0.014534424921153847,
@@ -5009,12 +5065,12 @@
    "t": 1796730418.553988
   },
   "HDB": {
-   "cap": 13313.371458851001,
+   "cap": 13195.295051047,
    "name": "HDFC Bank Ltd",
    "exchange": "NATIONAL STOCK EXCHANGE OF INDIA",
    "country": "IN",
    "industry": "Banking",
-   "t": 1796730420.6072702
+   "t": 1797335914.3933294
   },
   "FEBO": {
    "cap": 0.009513750000000001,
@@ -5025,12 +5081,12 @@
    "t": 1796730422.5749533
   },
   "EQNR": {
-   "cap": 934.065672641,
+   "cap": 929.523191129,
    "name": "Equinor ASA",
    "exchange": "OSLO BORS ASA",
    "country": "NO",
    "industry": "Energy",
-   "t": 1796730423.7214942
+   "t": 1797335919.1396174
   },
   "ING": {
    "cap": 76.66199707,
@@ -5065,12 +5121,12 @@
    "t": 1796730431.5435343
   },
   "IMRN": {
-   "cap": 0.014205315999999999,
+   "cap": 0.013882467999999999,
    "name": "Immuron Ltd",
    "exchange": "ASX - ALL MARKETS",
    "country": "AU",
    "industry": "Biotechnology",
-   "t": 1796730432.695929
+   "t": 1797335913.2150292
   },
   "EDHL": {
    "cap": 0.045826821746093746,
@@ -10679,33 +10735,169 @@
    "country": "US",
    "industry": "Technology",
    "t": 1797289597.3362253
+  },
+  "DMAA": {
+   "cap": 0.2651038938664227,
+   "name": "Drugs Made In America Acquisition Corp.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1797335888.6088028
+  },
+  "RYTM": {
+   "cap": 8.857023696352984,
+   "name": "Rhythm Pharmaceuticals, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797335889.7833889
+  },
+  "SUPA": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1797335890.9696853
+  },
+  "NVTS": {
+   "cap": 1.7949202270173912,
+   "name": "Navitas Semiconductor Corporation",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Semiconductors",
+   "t": 1797335892.155819
+  },
+  "KRAQ": {
+   "cap": 0.4342687300692726,
+   "name": "KRAKacquisition Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1797335893.3376145
+  },
+  "BSRR": {
+   "cap": 0.47042088185919917,
+   "name": "Sierra Bancorp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797335894.519228
+  },
+  "CSBR": {
+   "cap": 0.07863992103923648,
+   "name": "Champions Oncology Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Life Sciences Tools & Services",
+   "t": 1797335895.7064607
+  },
+  "LZ": {
+   "cap": 0.7002748721272727,
+   "name": "LegalZoom.com, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Professional Services",
+   "t": 1797335896.8895347
+  },
+  "VLGEA": {
+   "cap": 0.63327,
+   "name": "Village Super Market Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Retail",
+   "t": 1797335898.0651917
+  },
+  "JYD": {
+   "cap": 0.0019142493518683273,
+   "name": "Jayud Global Logistics Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Logistics & Transportation",
+   "t": 1797335899.78291
+  },
+  "AZN": {
+   "cap": 221.68917792,
+   "name": "AstraZeneca PLC",
+   "exchange": "LONDON STOCK EXCHANGE",
+   "country": "GB",
+   "industry": "Pharmaceuticals",
+   "t": 1797335900.9516382
+  },
+  "ELE": {
+   "cap": 1.5220534882716934,
+   "name": "Elemental Royalty Corp",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1797335910.819218
+  },
+  "BMHL": {
+   "cap": 0.09825256499999999,
+   "name": "Bluemount Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Financial Services",
+   "t": 1797335912.0356221
+  },
+  "AVCRF": {
+   "cap": 0.00379109,
+   "name": "Avricore Health Inc",
+   "exchange": "TSX VENTURE EXCHANGE - NEX",
+   "country": "CA",
+   "industry": "Health Care",
+   "t": 1797335917.9565856
+  },
+  "NVS": {
+   "cap": 242.401337127,
+   "name": "Novartis AG",
+   "exchange": "SWISS EXCHANGE",
+   "country": "CH",
+   "industry": "Pharmaceuticals",
+   "t": 1797335921.1765697
+  },
+  "JZ": {
+   "cap": 6.59e-05,
+   "name": "Jianzhi Education Technology Group Co Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Diversified Consumer Services",
+   "t": 1797335926.822758
+  },
+  "WF": {
+   "cap": 24052.446322632,
+   "name": "Woori Financial Group Inc",
+   "exchange": "KOREA EXCHANGE (STOCK MARKET)",
+   "country": "KR",
+   "industry": "Banking",
+   "t": 1797335928.002048
+  },
+  "SRL": {
+   "cap": 0.045679053821656046,
+   "name": "Scully Royalty Ltd",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CN",
+   "industry": "Metals & Mining",
+   "t": 1797335929.573901
+  },
+  "VMET": {
+   "cap": 1.2515399999999999,
+   "name": "Versamet Royalties Corp",
+   "exchange": "TSX VENTURE EXCHANGE - NEX",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1797335930.749119
+  },
+  "PBMLF": {
+   "cap": 0.08761018500000001,
+   "name": "Pacific Booker Minerals Inc",
+   "exchange": "TSX VENTURE EXCHANGE - NEX",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1797335931.9277213
   }
  },
  "pending": [
-  {
-   "ticker": "AFL",
-   "cat": "SEC 5.02",
-   "price": 117.03,
-   "t": 1797249464.9370565
-  },
-  {
-   "ticker": "FANG",
-   "cat": "SEC 1.01",
-   "price": 170.04,
-   "t": 1797249472.5796242
-  },
-  {
-   "ticker": "BBVA",
-   "cat": "6-K \ud83d\udcb0 Buyback / split",
-   "price": 22.71,
-   "t": 1797249477.8133085
-  },
-  {
-   "ticker": "LOMA",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 9.31,
-   "t": 1797249481.6266234
-  },
   {
    "ticker": "JNJ",
    "cat": "SEC 5.02",
@@ -10801,12 +10993,36 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 87.38,
    "t": 1797285506.0874758
+  },
+  {
+   "ticker": "AZN",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 180.5,
+   "t": 1797335903.2112482
+  },
+  {
+   "ticker": "NVO",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 39.51,
+   "t": 1797335908.4608438
+  },
+  {
+   "ticker": "HDB",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 28.6,
+   "t": 1797335916.7569175
+  },
+  {
+   "ticker": "NVS",
+   "cat": "6-K \ud83d\udc8a FDA approval",
+   "price": 149.52,
+   "t": 1797335923.148157
   }
  ],
  "stats": {
   "SEC 1.01": {
-   "n": 24,
-   "sum": 15.73333610009637,
+   "n": 25,
+   "sum": 13.257448073749641,
    "up": 8
   },
   "SEC 2.02": {
@@ -10815,19 +11031,19 @@
    "up": 16
   },
   "SEC 5.02": {
-   "n": 74,
-   "sum": -56.223370811788264,
+   "n": 75,
+   "sum": -60.359062514770415,
    "up": 16
   },
   "6-K \ud83d\udcb0 Buyback / split": {
-   "n": 13,
-   "sum": -1.2594908499237287,
+   "n": 14,
+   "sum": -2.3603274857669674,
    "up": 5
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 28,
-   "sum": -9.934314640468953,
-   "up": 11
+   "n": 29,
+   "sum": -8.860200784400206,
+   "up": 12
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
    "n": 4,
@@ -12054,9 +12270,33 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1797285506.0874739,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "AZN",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797335903.2112455,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "NVO",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1797335908.4608405,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "HDB",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797335916.756916,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "NVS",
+   "cat": "6-K \ud83d\udc8a FDA approval",
+   "t": 1797335923.1481547,
+   "headline": "6-K: \ud83d\udc8a FDA approval"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797330208.3470597,
- "mx_turn": 243
+ "mx_last": 1797335934.7055168,
+ "mx_turn": 244
 }
