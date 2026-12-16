@@ -1262,7 +1262,42 @@
   "news-8894730": 1797454720.555043,
   "sec-0001683168-26-009584": 1797454723.2790353,
   "sec-0001104659-26-137851": 1797454723.2790353,
-  "sec-0001628280-26-079649": 1797454723.2790353
+  "sec-0001628280-26-079649": 1797454723.2790353,
+  "news-8908876": 1797456579.7780263,
+  "news-8908875": 1797456579.7780263,
+  "news-8908775": 1797456579.7780263,
+  "news-8908772": 1797456579.7780263,
+  "news-8908773": 1797456579.7780263,
+  "news-8908774": 1797456579.7780263,
+  "news-8908874": 1797456579.7780263,
+  "sec-0001493152-26-057038": 1797456582.4064763,
+  "sec-0001424929-26-000072": 1797456582.4064763,
+  "sec-0001140361-26-048343": 1797456582.4064763,
+  "sec-0001140361-26-048341": 1797456582.4064763,
+  "sec-0000821026-26-000163": 1797456582.4064763,
+  "sec-0000940944-26-000071": 1797456582.4064763,
+  "sec-0001140361-26-048337": 1797456582.4064763,
+  "sec-0000946673-26-000208": 1797456582.4064763,
+  "sec-0001213900-26-130146": 1797456582.4064763,
+  "sec-0001437749-26-040040": 1797456582.4064763,
+  "sec-0001193125-26-499406": 1797456582.4064763,
+  "sec-0001039828-26-000027": 1797456582.4064763,
+  "sec-0001628280-26-079746": 1797456582.4064763,
+  "sec-0001437749-26-040038": 1797456582.4064763,
+  "sec-0001104659-26-137888": 1797456582.4064763,
+  "sec-0001020859-26-000042": 1797456582.4064763,
+  "sec-0001628280-26-079740": 1797456582.4064763,
+  "sec-0001580642-26-008415": 1797456582.4064763,
+  "sec-0001520138-26-000593": 1797456582.4064763,
+  "sec-0001104659-26-137883": 1797456582.4064763,
+  "sec-0001493152-26-057035": 1797456582.4064763,
+  "sec-0000950103-26-019362": 1797456582.4064763,
+  "sec-0001193125-26-499384": 1797456582.4064763,
+  "sec-0001171843-26-008111": 1797456582.4064763,
+  "sec-0001193125-26-499382": 1797456582.4064763,
+  "sec-0001604028-26-000050": 1797456582.4064763,
+  "sec-0001005817-26-000195": 1797456582.4064763,
+  "sec-0001193125-26-499372": 1797456582.4064763
  },
  "caps": {
   "SXTP": {
@@ -3838,12 +3873,12 @@
    "t": 1796422435.023061
   },
   "KBR": {
-   "cap": 4.624416297821995,
+   "cap": 4.486957587053616,
    "name": "KBR Inc",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Professional Services",
-   "t": 1796422436.1626768
+   "t": 1797456592.5573955
   },
   "DVLT": {
    "cap": 0.025096976521153846,
@@ -5819,7 +5854,7 @@
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Retail",
-   "t": 1796734153.7696707
+   "t": 1797456601.2849326
   },
   "PODD": {
    "cap": 9.322081469329426,
@@ -12652,6 +12687,102 @@
    "country": "US",
    "industry": "N/A",
    "t": 1797454725.9657593
+  },
+  "OPXS": {
+   "cap": 0.052825438565127496,
+   "name": "Optex Systems Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Aerospace & Defense",
+   "t": 1797456590.2009056
+  },
+  "FOXF": {
+   "cap": 0.6477115838066124,
+   "name": "Fox Factory Holding Corp.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Auto Components",
+   "t": 1797456591.366517
+  },
+  "ANDE": {
+   "cap": 1.368045472738522,
+   "name": "Andersons Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Retail",
+   "t": 1797456593.7277348
+  },
+  "BANR": {
+   "cap": 2.251026209691526,
+   "name": "Banner Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797456594.9413266
+  },
+  "VPRB": {
+   "cap": 0.00917,
+   "name": "VPR Brands LP",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Tobacco",
+   "t": 1797456596.1098187
+  },
+  "JUSH": {
+   "cap": 0.11383371099999999,
+   "name": "Jushi Holdings Inc",
+   "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1797456597.3287323
+  },
+  "EXE": {
+   "cap": 18.629019312378013,
+   "name": "Expand Energy Corporation",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1797456598.501914
+  },
+  "BXC": {
+   "cap": 0.39967636281065977,
+   "name": "BlueLinx Holdings Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Trading Companies & Distributors",
+   "t": 1797456602.460578
+  },
+  "DBGI": {
+   "cap": 0.0015407610483870967,
+   "name": "Digital Brands Group Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Retail",
+   "t": 1797456603.6793194
+  },
+  "CMPX": {
+   "cap": 0.13405745067606775,
+   "name": "Compass Therapeutics Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797456604.856168
+  },
+  "TMP": {
+   "cap": 1.2209362662644399,
+   "name": "Tompkins Financial Corp",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797456606.0213537
+  },
+  "EOG": {
+   "cap": 70.32201373635583,
+   "name": "EOG Resources, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1797456607.259562
   }
  },
  "pending": [
@@ -12816,6 +12947,12 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 43.15,
    "t": 1797446115.815758
+  },
+  {
+   "ticker": "EXE",
+   "cat": "SEC 5.02",
+   "price": 80.2,
+   "t": 1797456600.1109328
   }
  ],
  "stats": {
@@ -14321,9 +14458,15 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1797446115.8157556,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "EXE",
+   "cat": "SEC 5.02",
+   "t": 1797456600.1109312,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797454727.5386603,
- "mx_turn": 283
+ "mx_last": 1797456608.780689,
+ "mx_turn": 284
 }
