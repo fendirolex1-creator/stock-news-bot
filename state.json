@@ -1024,7 +1024,57 @@
   "news-8906563": 1797415317.823667,
   "news-8906564": 1797418036.307977,
   "news-8906569": 1797418036.307977,
-  "news-8906567": 1797418036.307977
+  "news-8906567": 1797418036.307977,
+  "news-8906776": 1797420578.081479,
+  "news-8906673": 1797420578.081479,
+  "news-8906671": 1797420578.081479,
+  "sec-0001628280-26-079447": 1797420596.4044945,
+  "sec-0001213900-26-129893": 1797420596.4044945,
+  "sec-0001140361-26-048221": 1797420596.4044945,
+  "sec-0001104659-26-137510": 1797420596.4044945,
+  "sec-0001104659-26-137508": 1797420596.4044945,
+  "sec-0001437749-26-039961": 1797420596.4044945,
+  "sec-0001528396-26-000086": 1797420596.4044945,
+  "sec-0001683168-26-009552": 1797420596.4044945,
+  "sec-0001213900-26-129877": 1797420596.4044945,
+  "sec-0001213900-26-129876": 1797420596.4044945,
+  "sec-0001193125-26-498068": 1797420596.4044945,
+  "sec-0001564708-26-000283": 1797420596.4044945,
+  "sec-0001937653-26-000074": 1797420596.4044945,
+  "sec-0001128361-26-000058": 1797420596.4044945,
+  "sec-0001537435-26-000100": 1797420596.4044945,
+  "sec-0000866374-26-000054": 1797420596.4044945,
+  "sec-0001628280-26-079401": 1797420596.4044945,
+  "sec-0001493152-26-056913": 1797420596.4044945,
+  "sec-0000014707-26-000189": 1797420596.4044945,
+  "sec-0001628280-26-079393": 1797420596.4044945,
+  "sec-0001213900-26-129816": 1797420596.4044945,
+  "sec-0001213900-26-129813": 1797420596.4044945,
+  "sec-0001193125-26-497759": 1797420596.4044945,
+  "sec-0001541119-26-000030": 1797420596.4044945,
+  "sec-0001193125-26-497744": 1797420596.4044945,
+  "sec-0001193125-26-498401": 1797420596.4044945,
+  "sec-0001062993-26-006563": 1797420596.4044945,
+  "sec-0001193125-26-498388": 1797420596.4044945,
+  "sec-0001193125-26-498386": 1797420596.4044945,
+  "sec-0001493152-26-056944": 1797420596.4044945,
+  "sec-0001046179-26-000876": 1797420596.4044945,
+  "sec-0001193125-26-498383": 1797420596.4044945,
+  "sec-0001193125-26-498379": 1797420596.4044945,
+  "sec-0001292814-26-005558": 1797420596.4044945,
+  "sec-0001104659-26-137517": 1797420596.4044945,
+  "sec-0001213900-26-129887": 1797420596.4044945,
+  "sec-0001193125-26-498362": 1797420596.4044945,
+  "sec-0001628280-26-079446": 1797420596.4044945,
+  "sec-0001140361-26-048217": 1797420596.4044945,
+  "sec-0001140361-26-048216": 1797420596.4044945,
+  "sec-0001178913-26-005736": 1797420596.4044945,
+  "sec-0001171843-26-008075": 1797420596.4044945,
+  "sec-0001213900-26-129842": 1797420596.4044945,
+  "sec-0001104659-26-137463": 1797420596.4044945,
+  "sec-0001171843-26-008074": 1797420596.4044945,
+  "sec-0001213900-26-129803": 1797420596.4044945,
+  "mx-f8e47598-8c69-4cd1-9e1a-117dfa50ce05": 1797420660.5340254
  },
  "caps": {
   "SXTP": {
@@ -1276,12 +1326,12 @@
    "t": 1796303860.9433134
   },
   "CUVL": {
-   "cap": 0.389255739,
+   "cap": 0.431160049,
    "name": "Clinuvel Pharmaceuticals Ltd",
    "exchange": "ASX - ALL MARKETS",
    "country": "AU",
    "industry": "Biotechnology",
-   "t": 1796644930.861707
+   "t": 1797420638.3036442
   },
   "BHP": {
    "cap": 282.895723016,
@@ -1840,8 +1890,12 @@
    "t": 1796334209.0092156
   },
   "GWRE": {
-   "cap": 12.403355535285783,
-   "t": 1796334210.4786267
+   "cap": 11.03128083843094,
+   "name": "Guidewire Software, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797420618.4520173
   },
   "CNMD": {
    "cap": 1.3389142820923026,
@@ -1964,8 +2018,12 @@
    "t": 1796334255.6235855
   },
   "AREB": {
-   "cap": 0.0014375424000000001,
-   "t": 1796334256.7870784
+   "cap": 0.0006207140082644629,
+   "name": "American Rebel Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Commercial Services & Supplies",
+   "t": 1797420625.013179
   },
   "HHS": {
    "cap": 0.03298501420248869,
@@ -2964,12 +3022,12 @@
    "t": 1796395780.3797495
   },
   "BIDU": {
-   "cap": 22.01322045944568,
+   "cap": 21.81359442299674,
    "name": "Baidu, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Media",
-   "t": 1796395785.3833935
+   "t": 1797420639.9215913
   },
   "KC": {
    "cap": 2.13937875946146,
@@ -4156,12 +4214,12 @@
    "t": 1797255526.1605127
   },
   "ACB": {
-   "cap": 0.400387681,
+   "cap": 0.351078854,
    "name": "Aurora Cannabis Inc",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Pharmaceuticals",
-   "t": 1796644932.716795
+   "t": 1797420656.5631862
   },
   "KEP": {
    "cap": 17493.520370483,
@@ -6353,7 +6411,7 @@
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Technology",
-   "t": 1796768403.0499675
+   "t": 1797420613.653249
   },
   "SERA": {
    "cap": 0.06760872296296296,
@@ -11898,6 +11956,158 @@
    "country": "CN",
    "industry": "Health Care",
    "t": 1797375215.6240714
+  },
+  "TT": {
+   "cap": 85.21595374808449,
+   "name": "Trane Technologies PLC",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "IE",
+   "industry": "Building",
+   "t": 1797420610.7332027
+  },
+  "NGVT": {
+   "cap": 1.7464636111738485,
+   "name": "Ingevity Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Chemicals",
+   "t": 1797420614.85693
+  },
+  "AVAT": {
+   "cap": 0.02298424963369467,
+   "name": "Avalanche Treasury Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797420616.0614367
+  },
+  "VXRT": {
+   "cap": 0.10442,
+   "name": "Vaxart Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797420617.2580497
+  },
+  "AXIN": {
+   "cap": 0.2852093356688996,
+   "name": "Axiom Intelligence Acquisition Corp 1",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GB",
+   "industry": "N/A",
+   "t": 1797420621.4063778
+  },
+  "ZYME": {
+   "cap": 2.0162999999999998,
+   "name": "Zymeworks Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797420622.6170924
+  },
+  "HOPE": {
+   "cap": 1.3235773204165102,
+   "name": "Hope Bancorp Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797420623.8135185
+  },
+  "AG": {
+   "cap": 8.357231809,
+   "name": "First Majestic Silver Corp",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1797420634.4578457
+  },
+  "IQ": {
+   "cap": 0.5115596,
+   "name": "iQIYI Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Media",
+   "t": 1797420641.9346733
+  },
+  "EC": {
+   "cap": 89839.979257812,
+   "name": "Ecopetrol SA",
+   "exchange": "BOLSA DE VALORES DE COLOMBIA",
+   "country": "CO",
+   "industry": "Energy",
+   "t": 1797420643.137655
+  },
+  "MGN": {
+   "cap": 0.08490051,
+   "name": "Megan Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "MY",
+   "industry": "Construction",
+   "t": 1797420647.1272352
+  },
+  "GRVY": {
+   "cap": 0.5122034129999999,
+   "name": "Gravity Co Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "KR",
+   "industry": "Media",
+   "t": 1797420649.383018
+  },
+  "BORR": {
+   "cap": 1.3539109528665105,
+   "name": "Borr Drilling Limited",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "BM",
+   "industry": "Energy",
+   "t": 1797420650.5812714
+  },
+  "IONR": {
+   "cap": 0.228577494,
+   "name": "ioneer Ltd",
+   "exchange": "ASX - ALL MARKETS",
+   "country": "AU",
+   "industry": "Metals & Mining",
+   "t": 1797420651.7781625
+  },
+  "CSTE": {
+   "cap": 0.034087711,
+   "name": "Caesarstone Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IL",
+   "industry": "Building",
+   "t": 1797420652.973157
+  },
+  "EXK": {
+   "cap": 2.8378571700000004,
+   "name": "Endeavour Silver Corp",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1797420654.1673563
+  },
+  "TREO": {
+   "cap": 0.040563861320000005,
+   "name": "Tactical Resources Corp.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1797420655.3698986
+  },
+  "OGG": {
+   "cap": 0.88441196,
+   "name": "Osisko Development Corp",
+   "exchange": "TSX VENTURE EXCHANGE - NEX",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1797420657.7850337
+  },
+  "WBUY": {
+   "cap": 0.00292,
+   "name": "Webuy Global Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "KY",
+   "industry": "Retail",
+   "t": 1797420658.97676
   }
  },
  "pending": [
@@ -12062,6 +12272,36 @@
    "cat": "SEC 2.02",
    "price": 357.5,
    "t": 1797375203.0223837
+  },
+  {
+   "ticker": "TT",
+   "cat": "SEC 5.02",
+   "price": 389.3,
+   "t": 1797420612.446492
+  },
+  {
+   "ticker": "GWRE",
+   "cat": "SEC 1.01",
+   "price": 133.5,
+   "t": 1797420620.208766
+  },
+  {
+   "ticker": "UMC",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 12.03,
+   "t": 1797420633.262086
+  },
+  {
+   "ticker": "KB",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 99.95,
+   "t": 1797420637.1051254
+  },
+  {
+   "ticker": "EC",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 12.17,
+   "t": 1797420645.9175909
   }
  ],
  "stats": {
@@ -13477,9 +13717,39 @@
    "cat": "SEC 2.02",
    "t": 1797375203.0223806,
    "headline": "8-K: \ud83d\udcca Earnings results"
+  },
+  {
+   "ticker": "TT",
+   "cat": "SEC 5.02",
+   "t": 1797420612.4464903,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "GWRE",
+   "cat": "SEC 1.01",
+   "t": 1797420620.2087636,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "UMC",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797420633.2620842,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "KB",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797420637.1051233,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "EC",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797420645.9175892,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797418038.9441764,
- "mx_turn": 267
+ "mx_last": 1797420658.9780254,
+ "mx_turn": 268
 }
