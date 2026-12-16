@@ -1095,7 +1095,25 @@
   "sec-0001104659-26-137569": 1797423079.0606267,
   "sec-0001062993-26-006567": 1797423079.0606267,
   "sec-0001062993-26-006565": 1797423079.0606267,
-  "sec-0001213900-26-129900": 1797423079.0606267
+  "sec-0001213900-26-129900": 1797423079.0606267,
+  "news-8907082": 1797425918.6032722,
+  "news-8907083": 1797425918.6032722,
+  "news-8906979": 1797425918.6032722,
+  "news-8906980": 1797425918.6032722,
+  "news-8906981": 1797425918.6032722,
+  "news-8906982": 1797425918.6032722,
+  "news-8906984": 1797425918.6032722,
+  "news-8906983": 1797425918.6032722,
+  "sec-0001628280-26-079456": 1797425921.1524076,
+  "sec-0001437749-26-039964": 1797425921.1524076,
+  "sec-0001493152-26-056957": 1797425921.1524076,
+  "sec-0001213900-26-129920": 1797425921.1524076,
+  "sec-0001104659-26-137591": 1797425921.1524076,
+  "sec-0001628280-26-079452": 1797425921.1524076,
+  "sec-0001654954-26-010572": 1797425921.1524076,
+  "sec-0001654954-26-010570": 1797425921.1524076,
+  "sec-0001213900-26-129914": 1797425921.1524076,
+  "sec-0001171843-26-008078": 1797425921.1524076
  },
  "caps": {
   "SXTP": {
@@ -1119,8 +1137,12 @@
    "t": 1796303777.8836038
   },
   "HRMY": {
-   "cap": 2.124018004923947,
-   "t": 1796303779.0401137
+   "cap": 2.0834990624874816,
+   "name": "Harmony Biosciences Holdings, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1797425927.7311363
   },
   "DXLG": {
    "cap": 0.024981817974353403,
@@ -1259,8 +1281,12 @@
    "t": 1796649154.443452
   },
   "ELBM": {
-   "cap": 0.062074393,
-   "t": 1796303833.0495365
+   "cap": 0.051907038,
+   "name": "Electra Battery Materials Corporation",
+   "exchange": "TSX VENTURE EXCHANGE - NEX",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1797425931.7050622
   },
   "VOD": {
    "cap": 27.592200000000002,
@@ -12201,6 +12227,30 @@
    "country": "HK",
    "industry": "Construction",
    "t": 1797423095.968637
+  },
+  "JBL": {
+   "cap": 24.38357524367379,
+   "name": "Jabil Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1797425922.555416
+  },
+  "TPB": {
+   "cap": 1.0040289639009472,
+   "name": "Turning Point Brands, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Tobacco",
+   "t": 1797425925.3735847
+  },
+  "SDCH": {
+   "cap": 0.005670217873015872,
+   "name": "SideChannel Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797425926.5569537
   }
  },
  "pending": [
@@ -12377,6 +12427,18 @@
    "cat": "SEC 5.02",
    "price": 104.43,
    "t": 1797423086.7290585
+  },
+  {
+   "ticker": "JBL",
+   "cat": "SEC 2.02",
+   "price": 237.56,
+   "t": 1797425924.1971977
+  },
+  {
+   "ticker": "HSBC",
+   "cat": "6-K \ud83c\udfdb\ufe0f Contract / partnership",
+   "price": 75.39,
+   "t": 1797425930.5231185
   }
  ],
  "stats": {
@@ -13828,9 +13890,21 @@
    "cat": "SEC 5.02",
    "t": 1797423086.7290566,
    "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "JBL",
+   "cat": "SEC 2.02",
+   "t": 1797425924.1971943,
+   "headline": "8-K: \ud83d\udcca Earnings results"
+  },
+  {
+   "ticker": "HSBC",
+   "cat": "6-K \ud83c\udfdb\ufe0f Contract / partnership",
+   "t": 1797425930.5231159,
+   "headline": "6-K: \ud83c\udfdb\ufe0f Contract / partnership"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797423095.969473,
- "mx_turn": 269
+ "mx_last": 1797425931.7062116,
+ "mx_turn": 270
 }
