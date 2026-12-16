@@ -1398,7 +1398,31 @@
   "sec-0001213900-26-130129": 1797458892.4369864,
   "sec-0001104659-26-137869": 1797458892.4369864,
   "sec-0001213900-26-130128": 1797458892.4369864,
-  "sec-0001104659-26-137865": 1797458892.4369864
+  "sec-0001104659-26-137865": 1797458892.4369864,
+  "news-8909087": 1797460745.7884152,
+  "news-8909088": 1797460745.7884152,
+  "sec-0001171843-26-008122": 1797460748.590494,
+  "sec-0001193125-26-499604": 1797460748.590494,
+  "sec-0001104659-26-137941": 1797460748.590494,
+  "sec-0001193125-26-499598": 1797460748.590494,
+  "sec-0001193125-26-499596": 1797460748.590494,
+  "sec-0001493152-26-057076": 1797460748.590494,
+  "sec-0001193125-26-499588": 1797460748.590494,
+  "sec-0001493152-26-057073": 1797460748.590494,
+  "sec-0000067716-26-000097": 1797460748.590494,
+  "sec-0001493152-26-057071": 1797460748.590494,
+  "sec-0001683168-26-009590": 1797460748.590494,
+  "sec-0001193125-26-499568": 1797460748.590494,
+  "sec-0000320335-26-000240": 1797460748.590494,
+  "sec-0001437749-26-040058": 1797460748.590494,
+  "sec-0001493152-26-057068": 1797460748.590494,
+  "sec-0000084748-26-000062": 1797460748.590494,
+  "sec-0001193125-26-499562": 1797460748.590494,
+  "sec-0001213900-26-130177": 1797460748.590494,
+  "sec-0001104659-26-137943": 1797460748.590494,
+  "sec-0001171843-26-008120": 1797460748.590494,
+  "sec-0001104659-26-137935": 1797460748.590494,
+  "sec-0001493152-26-057066": 1797460748.590494
  },
  "caps": {
   "SXTP": {
@@ -2526,12 +2550,12 @@
    "t": 1797028045.9791112
   },
   "FXHO": {
-   "cap": 0.1206083649337748,
+   "cap": 0.12612639334792122,
    "name": "UTime Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Electrical Equipment",
-   "t": 1796337393.8552926
+   "t": 1797460769.6550026
   },
   "SCZM": {
    "cap": 1.033169787,
@@ -4342,12 +4366,12 @@
    "t": 1796641587.7132592
   },
   "CAPN": {
-   "cap": 0.04400476233128835,
+   "cap": 0.04404336400878734,
    "name": "Cayson Acquisition Corp",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "N/A",
-   "t": 1796641588.92807
+   "t": 1797460755.3058968
   },
   "BZAI": {
    "cap": 0.020272877000000005,
@@ -5974,12 +5998,12 @@
    "t": 1796734156.0387447
   },
   "AZO": {
-   "cap": 52.09834821563756,
+   "cap": 47.07190504506427,
    "name": "AutoZone, Inc.",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Retail",
-   "t": 1796734157.1938171
+   "t": 1797460749.9670625
   },
   "ESAB": {
    "cap": 4.984667984279221,
@@ -6030,12 +6054,12 @@
    "t": 1796734165.69535
   },
   "DETX": {
-   "cap": 0.003410014,
+   "cap": 0.0036941820000000003,
    "name": "Liberty Defense Holdings Ltd",
    "exchange": "TSX VENTURE EXCHANGE - NEX",
    "country": "US",
    "industry": "Commercial Services & Supplies",
-   "t": 1796734166.8320267
+   "t": 1797460767.877565
   },
   "OMAB": {
    "cap": 81.83339,
@@ -13156,6 +13180,62 @@
    "country": "NL",
    "industry": "Biotechnology",
    "t": 1797458961.7976627
+  },
+  "SLRC": {
+   "cap": 0.5656884369217718,
+   "name": "SLR Investment Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797460752.8697536
+  },
+  "GVAI": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1797460754.079554
+  },
+  "AUUD": {
+   "cap": 0.0009620182677165352,
+   "name": "Auddia Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797460756.5168283
+  },
+  "GL": {
+   "cap": 10.70942515866127,
+   "name": "Globe Life Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Insurance",
+   "t": 1797460757.7489934
+  },
+  "APAC": {
+   "cap": 0.08332181648843928,
+   "name": "StoneBridge Acquisition II Corporation",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1797460760.579651
+  },
+  "ROG": {
+   "cap": 2.0699654799542624,
+   "name": "Rogers Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1797460761.801
+  },
+  "STI": {
+   "cap": 0.025317992700680275,
+   "name": "Solidion Technology, Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1797460762.9743965
   }
  },
  "pending": [
@@ -13296,6 +13376,18 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 1132.99,
    "t": 1797458964.2796626
+  },
+  {
+   "ticker": "AZO",
+   "cat": "SEC 5.02",
+   "price": 2927.02,
+   "t": 1797460751.6082435
+  },
+  {
+   "ticker": "GL",
+   "cat": "SEC 5.02",
+   "price": 140.77,
+   "t": 1797460759.3628552
   }
  ],
  "stats": {
@@ -14843,9 +14935,21 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1797458964.279661,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "AZO",
+   "cat": "SEC 5.02",
+   "t": 1797460751.6082413,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "GL",
+   "cat": "SEC 5.02",
+   "t": 1797460759.362853,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797458964.2813716,
- "mx_turn": 285
+ "mx_last": 1797460769.6567562,
+ "mx_turn": 286
 }
