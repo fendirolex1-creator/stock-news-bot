@@ -1457,7 +1457,23 @@
   "sec-0001292814-26-005562": 1797505644.625893,
   "mx-71b309ae-3f2c-46c7-9973-4fd5146a2f2b": 1797505685.8658211,
   "mx-749b4d20-fc86-473e-81d0-27a003ab3626": 1797505685.8662543,
-  "mx-21955e26-f4ea-4ca1-87a1-f633b0e52ccc": 1797505685.8666089
+  "mx-21955e26-f4ea-4ca1-87a1-f633b0e52ccc": 1797505685.8666089,
+  "news-8911270": 1797507717.0616608,
+  "sec-0001467373-26-000056": 1797507719.5763063,
+  "sec-0001193125-26-500274": 1797507719.5763063,
+  "sec-0000065270-26-000076": 1797507719.5763063,
+  "sec-0001193125-26-500266": 1797507719.5763063,
+  "sec-0001104659-26-138046": 1797507719.5763063,
+  "sec-0001193125-26-500253": 1797507719.5763063,
+  "sec-0001493152-26-057106": 1797507719.5763063,
+  "sec-0001292814-26-005572": 1797507719.5763063,
+  "sec-0001104659-26-138037": 1797507719.5763063,
+  "sec-0001193125-26-500255": 1797507719.5763063,
+  "sec-0001493152-26-057107": 1797507719.5763063,
+  "sec-0001045986-26-000010": 1797507719.5763063,
+  "sec-0001650107-26-000163": 1797507719.5763063,
+  "mx-7841e269-9930-45ff-a7e1-2065803fbe99": 1797507731.4253662,
+  "mx-f568d0b1-c4a7-4690-8ccb-776c5e6b8c4d": 1797507731.4256659
  },
  "caps": {
   "SXTP": {
@@ -4545,12 +4561,12 @@
    "t": 1796644911.6618986
   },
   "ACN": {
-   "cap": 151.6781213502282,
+   "cap": 130.38152190342262,
    "name": "Accenture PLC",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "IE",
    "industry": "Technology",
-   "t": 1796644914.3056288
+   "t": 1797507720.8870618
   },
   "BILI": {
    "cap": 4.787459906855149,
@@ -4942,7 +4958,7 @@
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "TW",
    "industry": "Leisure Products",
-   "t": 1796653984.9058096
+   "t": 1797507729.7478936
   },
   "BWAY": {
    "cap": 1.282814101,
@@ -7609,12 +7625,12 @@
    "t": 1796853214.2666657
   },
   "MEI": {
-   "cap": 0.3589457021923868,
+   "cap": 0.20238116872183098,
    "name": "Methode Electronics, Inc.",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Electrical Equipment",
-   "t": 1796853217.065888
+   "t": 1797507724.6659834
   },
   "ATH-PA": {
    "cap": null,
@@ -13359,39 +13375,41 @@
    "country": "CN",
    "industry": "Insurance",
    "t": 1797505681.0905972
+  },
+  "PSN": {
+   "cap": 5.977722271169694,
+   "name": "Parsons Corp",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Professional Services",
+   "t": 1797507723.5089262
+  },
+  "NPWR": {
+   "cap": 0.17652503022941482,
+   "name": "NET Power Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1797507725.861982
+  },
+  "IHS": {
+   "cap": 2.8758961560904868,
+   "name": "IHS Holding Limited",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "GB",
+   "industry": "Telecommunication",
+   "t": 1797507728.1258333
+  },
+  "FORTY": {
+   "cap": 6.581639352,
+   "name": "Formula Systems 1985 Ltd",
+   "exchange": "TEL AVIV STOCK EXCHANGE",
+   "country": "IL",
+   "industry": "Technology",
+   "t": 1797507730.8792012
   }
  },
  "pending": [
-  {
-   "ticker": "TT",
-   "cat": "SEC 5.02",
-   "price": 389.3,
-   "t": 1797420612.446492
-  },
-  {
-   "ticker": "GWRE",
-   "cat": "SEC 1.01",
-   "price": 133.5,
-   "t": 1797420620.208766
-  },
-  {
-   "ticker": "UMC",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 12.03,
-   "t": 1797420633.262086
-  },
-  {
-   "ticker": "KB",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 99.95,
-   "t": 1797420637.1051254
-  },
-  {
-   "ticker": "EC",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 12.17,
-   "t": 1797420645.9175909
-  },
   {
    "ticker": "AEE",
    "cat": "SEC 5.02",
@@ -13511,12 +13529,18 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 76.79,
    "t": 1797505677.7866828
+  },
+  {
+   "ticker": "ACN",
+   "cat": "SEC 2.02",
+   "price": 220.9,
+   "t": 1797507722.3558056
   }
  ],
  "stats": {
   "SEC 1.01": {
-   "n": 31,
-   "sum": 34.847101290874335,
+   "n": 32,
+   "sum": 32.59991027963837,
    "up": 13
   },
   "SEC 2.02": {
@@ -13525,9 +13549,9 @@
    "up": 18
   },
   "SEC 5.02": {
-   "n": 93,
-   "sum": -74.18862588368326,
-   "up": 21
+   "n": 94,
+   "sum": -74.04477795149728,
+   "up": 22
   },
   "6-K \ud83d\udcb0 Buyback / split": {
    "n": 20,
@@ -13535,9 +13559,9 @@
    "up": 6
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 37,
-   "sum": -21.121204172666165,
-   "up": 13
+   "n": 40,
+   "sum": -11.91901998408138,
+   "up": 16
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
    "n": 4,
@@ -15076,9 +15100,15 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1797505677.7866797,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "ACN",
+   "cat": "SEC 2.02",
+   "t": 1797507722.3558028,
+   "headline": "8-K: \ud83d\udcca Earnings results"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797505685.5822282,
- "mx_turn": 304
+ "mx_last": 1797507731.2449424,
+ "mx_turn": 305
 }
