@@ -1434,7 +1434,12 @@
   "sec-0001316944-26-000207": 1797533765.1900053,
   "sec-0001654954-26-010630": 1797533765.1900053,
   "sec-0001654954-26-010629": 1797533765.1900053,
-  "sec-0001654954-26-010625": 1797533765.1900053
+  "sec-0001654954-26-010625": 1797533765.1900053,
+  "sec-0000715072-26-000095": 1797535879.6142402,
+  "sec-0001493152-26-057194": 1797535879.6142402,
+  "sec-0001723464-26-000066": 1797535879.6142402,
+  "sec-0001193125-26-501004": 1797535879.6142402,
+  "sec-0001648416-26-000153": 1797535879.6142402
  },
  "caps": {
   "SXTP": {
@@ -7518,12 +7523,12 @@
    "t": 1797505675.0949101
   },
   "RACE": {
-   "cap": 66.843424,
+   "cap": 64.34377599999999,
    "name": "Ferrari NV",
    "exchange": "AIM ITALIA - MERCATO ALTERNATIVO DEL CAPITALE",
    "country": "IT",
    "industry": "Automobiles",
-   "t": 1796845575.3856406
+   "t": 1797535886.1497169
   },
   "BHM": {
    "cap": 0.08582041719225808,
@@ -13756,6 +13761,30 @@
    "country": "",
    "industry": "",
    "t": 1797533776.1936471
+  },
+  "RNST": {
+   "cap": 2.956650890073665,
+   "name": "Renasant Corp",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797535880.965561
+  },
+  "BHST": {
+   "cap": 0.055490000000000005,
+   "name": "BioHarvest Sciences Inc",
+   "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Consumer products",
+   "t": 1797535882.726967
+  },
+  "CCJ": {
+   "cap": 28.00041411873,
+   "name": "Cameco Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CA",
+   "industry": "Energy",
+   "t": 1797535883.9559834
   }
  },
  "pending": [
@@ -13854,6 +13883,12 @@
    "cat": "SEC 1.01",
    "price": 56.39,
    "t": 1797518232.0522895
+  },
+  {
+   "ticker": "RACE",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 388.74,
+   "t": 1797535888.7346454
   }
  ],
  "stats": {
@@ -15455,9 +15490,15 @@
    "cat": "SEC 1.01",
    "t": 1797518232.0522873,
    "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "RACE",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1797535888.7346437,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797533776.1949399,
- "mx_turn": 316
+ "mx_last": 1797535888.735465,
+ "mx_turn": 317
 }
