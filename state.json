@@ -1,20 +1,5 @@
 {
  "sent": {
-  "news-8899782": 1797282039.4705625,
-  "news-8899779": 1797282039.4705625,
-  "news-8899889": 1797282039.4705625,
-  "news-8899780": 1797282039.4705625,
-  "news-8899781": 1797282039.4705625,
-  "news-8899989": 1797282039.4705625,
-  "sec-0001193125-26-495899": 1797282042.8804467,
-  "sec-0001493152-26-056655": 1797282042.8804467,
-  "sec-0001326771-26-000199": 1797282042.8804467,
-  "sec-0000943374-26-000506": 1797282042.8804467,
-  "sec-0001206774-26-000636": 1797282042.8804467,
-  "sec-0001466593-26-000085": 1797282042.8804467,
-  "sec-0001628280-26-078875": 1797282042.8804467,
-  "sec-0001104659-26-136895": 1797282042.8804467,
-  "sec-0001104659-26-136894": 1797282042.8804467,
   "news-8900196": 1797285416.5481899,
   "news-8900093": 1797285416.5481899,
   "news-8900091": 1797285416.5481899,
@@ -1443,7 +1428,58 @@
   "news-8912982": 1797539598.4232845,
   "news-8912880": 1797539598.4232845,
   "news-8912881": 1797539598.4232845,
-  "sec-0001279569-26-001166": 1797539617.2073283
+  "sec-0001279569-26-001166": 1797539617.2073283,
+  "news-8913184": 1797541949.8618176,
+  "news-8913083": 1797541949.8618176,
+  "news-8913081": 1797541949.8618176,
+  "sec-0001866581-26-000214": 1797541952.5778866,
+  "sec-0001104659-26-138454": 1797541952.5778866,
+  "sec-0001628280-26-080053": 1797541952.5778866,
+  "sec-0001193125-26-501323": 1797541952.5778866,
+  "sec-0001299709-26-000094": 1797541952.5778866,
+  "sec-0001528396-26-000089": 1797541952.5778866,
+  "sec-0001802974-26-000053": 1797541952.5778866,
+  "sec-0001628280-26-080049": 1797541952.5778866,
+  "sec-0000866729-26-000029": 1797541952.5778866,
+  "sec-0001193125-26-501310": 1797541952.5778866,
+  "sec-0000876167-26-000145": 1797541952.5778866,
+  "sec-0001832511-26-000048": 1797541952.5778866,
+  "sec-0001140361-26-048570": 1797541952.5778866,
+  "sec-0001193125-26-501307": 1797541952.5778866,
+  "sec-0001104659-26-138449": 1797541952.5778866,
+  "sec-0002039852-26-000143": 1797541952.5778866,
+  "sec-0001213900-26-130504": 1797541952.5778866,
+  "sec-0001214659-26-015578": 1797541952.5778866,
+  "sec-0001193125-26-501303": 1797541952.5778866,
+  "sec-0001829126-26-013561": 1797541952.5778866,
+  "sec-0001193125-26-501292": 1797541952.5778866,
+  "sec-0001331875-26-000163": 1797541952.5778866,
+  "sec-0001381668-26-000054": 1797541952.5778866,
+  "sec-0001474098-26-000081": 1797541952.5778866,
+  "sec-0001651562-26-000077": 1797541952.5778866,
+  "sec-0000875320-26-000319": 1797541952.5778866,
+  "sec-0001193125-26-501282": 1797541952.5778866,
+  "sec-0001628280-26-080048": 1797541952.5778866,
+  "sec-0001193125-26-501277": 1797541952.5778866,
+  "sec-0000723125-26-000042": 1797541952.5778866,
+  "sec-0001213900-26-130497": 1797541952.5778866,
+  "sec-0001662972-26-000186": 1797541952.5778866,
+  "sec-0001437749-26-040158": 1797541952.5778866,
+  "sec-0002144472-26-000022": 1797541952.5778866,
+  "sec-0001493152-26-057209": 1797541952.5778866,
+  "sec-0001552781-26-000576": 1797541952.5778866,
+  "sec-0001654954-26-010636": 1797541952.5778866,
+  "sec-0001193125-26-501217": 1797541952.5778866,
+  "sec-0001140361-26-048556": 1797541952.5778866,
+  "sec-0001213900-26-130503": 1797541952.5778866,
+  "sec-0001104659-26-138446": 1797541952.5778866,
+  "sec-0001193125-26-501291": 1797541952.5778866,
+  "sec-0000950103-26-019428": 1797541952.5778866,
+  "sec-0001104659-26-138440": 1797541952.5778866,
+  "sec-0001213900-26-130496": 1797541952.5778866,
+  "sec-0001493152-26-057211": 1797541952.5778866,
+  "sec-0001493152-26-057210": 1797541952.5778866,
+  "sec-0001213900-26-130494": 1797541952.5778866
  },
  "caps": {
   "SXTP": {
@@ -2251,8 +2287,12 @@
    "t": 1796334202.442691
   },
   "ENTA": {
-   "cap": 0.29712833711121767,
-   "t": 1796334203.623206
+   "cap": 0.27176015407407406,
+   "name": "Enanta Pharmaceuticals Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797541969.8396437
   },
   "S": {
    "cap": 11.212208112942614,
@@ -3767,12 +3807,12 @@
    "t": 1796419235.5157855
   },
   "MENS": {
-   "cap": 0.15589069062200958,
+   "cap": 0.1469826551470588,
    "name": "Jyong Biotech Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "TW",
    "industry": "Biotechnology",
-   "t": 1796419236.9049127
+   "t": 1797541989.1272829
   },
   "PRZO": {
    "cap": 0.0053804762784431135,
@@ -4191,12 +4231,12 @@
    "t": 1796422460.3920846
   },
   "POWI": {
-   "cap": 2.5012800434633125,
+   "cap": 2.4129863421186437,
    "name": "Power Integrations, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Semiconductors",
-   "t": 1796422462.9727826
+   "t": 1797541964.938545
   },
   "CNEY": {
    "cap": 0.018293375442396315,
@@ -6959,12 +6999,12 @@
    "t": 1796768449.237844
   },
   "SXTC": {
-   "cap": 0.00240372,
+   "cap": 2.03288824940048e-05,
    "name": "China SXT Pharmaceuticals Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Pharmaceuticals",
-   "t": 1796768450.4724798
+   "t": 1797541994.5766761
   },
   "CELU": {
    "cap": 0.019976637939297125,
@@ -7279,12 +7319,12 @@
    "t": 1796819502.637404
   },
   "DOX": {
-   "cap": 4.784757925751586,
+   "cap": 4.719139878907694,
    "name": "Amdocs Limited",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "GG",
    "industry": "Technology",
-   "t": 1796819503.8457823
+   "t": 1797541990.3463426
   },
   "SANG": {
    "cap": 0.218014926,
@@ -7655,12 +7695,12 @@
    "t": 1796853224.6773255
   },
   "KEQU": {
-   "cap": 0.0984417987020649,
+   "cap": 0.10032376887057876,
    "name": "Kewaunee Scientific Corp",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Health Care",
-   "t": 1796853225.9788468
+   "t": 1797541967.3869789
   },
   "CROX": {
    "cap": 7.194377666108295,
@@ -8103,12 +8143,12 @@
    "t": 1796856813.048764
   },
   "TFSL": {
-   "cap": 4.180516888913514,
+   "cap": 3.9646215446093196,
    "name": "TFS Financial Corp",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Banking",
-   "t": 1796856814.3444486
+   "t": 1797541971.0754886
   },
   "RUBI": {
    "cap": 0.0002613741303116148,
@@ -8487,12 +8527,12 @@
    "t": 1796907695.775961
   },
   "NXL": {
-   "cap": 0.0015086037266187052,
+   "cap": 0.0012736566687898093,
    "name": "Nexalin Technology, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Health Care",
-   "t": 1796914428.531968
+   "t": 1797541968.619765
   },
   "LYEL": {
    "cap": 0.3923855931970411,
@@ -13789,6 +13829,174 @@
    "country": "CA",
    "industry": "Energy",
    "t": 1797535883.9559834
+  },
+  "BROS": {
+   "cap": 5.616336026582451,
+   "name": "Dutch Bros Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1797541953.930045
+  },
+  "ACCH": {
+   "cap": 0.006595927768181817,
+   "name": "Accendra Health, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1797541955.1464653
+  },
+  "AVO": {
+   "cap": 0.9618321012715828,
+   "name": "Mission Produce Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Food Products",
+   "t": 1797541956.3623276
+  },
+  "SCHL": {
+   "cap": 0.6539034556819084,
+   "name": "Scholastic Corporation",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Media",
+   "t": 1797541957.5806875
+  },
+  "CCAP": {
+   "cap": 0.35114195446521274,
+   "name": "Crescent Capital BDC Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797541958.8015661
+  },
+  "PRGS": {
+   "cap": 1.4959954260648018,
+   "name": "Progress Software Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797541960.034679
+  },
+  "PIII": {
+   "cap": 0.012560845521739129,
+   "name": "P3 Health Partners Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1797541961.2606606
+  },
+  "ADV": {
+   "cap": 0.3033939517714286,
+   "name": "Advantage Solutions Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Media",
+   "t": 1797541962.491962
+  },
+  "TBBK": {
+   "cap": 1.7860868180933362,
+   "name": "Bancorp Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797541963.7277389
+  },
+  "GTIM": {
+   "cap": 0.014569896963503649,
+   "name": "Good Times Restaurants Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1797541966.1609674
+  },
+  "COUR": {
+   "cap": 0.9270780350958905,
+   "name": "Coursera, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Diversified Consumer Services",
+   "t": 1797541972.305126
+  },
+  "VRTX": {
+   "cap": 141.65424,
+   "name": "Vertex Pharmaceuticals Incorporated",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797541973.5478003
+  },
+  "WGO": {
+   "cap": 0.8706799999999999,
+   "name": "Winnebago Industries, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Automobiles",
+   "t": 1797541976.437966
+  },
+  "SION": {
+   "cap": 0.13163549544502617,
+   "name": "Sionna Therapeutics, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797541977.649304
+  },
+  "MU": {
+   "cap": 1027.0403468759334,
+   "name": "Micron Technology, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Semiconductors",
+   "t": 1797541978.8748293
+  },
+  "CNOB": {
+   "cap": 1.316039254790982,
+   "name": "ConnectOne Bancorp, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797541981.798685
+  },
+  "GAME": {
+   "cap": 0.03195600985714286,
+   "name": "GameSquare Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Media",
+   "t": 1797541983.0243382
+  },
+  "WTRG": {
+   "cap": 12.350040000000002,
+   "name": "Essential Utilities Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Utilities",
+   "t": 1797541984.2572289
+  },
+  "BCBP": {
+   "cap": 0.24693714123316707,
+   "name": "BCB Bancorp Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797541987.14184
+  },
+  "BRBI": {
+   "cap": 1.05697,
+   "name": "BRBI BR Partners SA",
+   "exchange": "B3 S.A.",
+   "country": "BR",
+   "industry": "Financial Services",
+   "t": 1797541992.1267843
+  },
+  "RVSN": {
+   "cap": 0.0032428958604651154,
+   "name": "Rail Vision Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IL",
+   "industry": "Electrical Equipment",
+   "t": 1797541993.339012
   }
  },
  "pending": [
@@ -13893,6 +14101,24 @@
    "cat": "6-K \ud83d\udcb0 Buyback / split",
    "price": 388.74,
    "t": 1797535888.7346454
+  },
+  {
+   "ticker": "VRTX",
+   "cat": "SEC 5.02",
+   "price": 528.35,
+   "t": 1797541975.2140372
+  },
+  {
+   "ticker": "MU",
+   "cat": "SEC 2.02",
+   "price": 859.81,
+   "t": 1797541980.5701222
+  },
+  {
+   "ticker": "WTRG",
+   "cat": "SEC 1.01",
+   "price": 46.48,
+   "t": 1797541985.9158015
   }
  ],
  "stats": {
@@ -15500,9 +15726,27 @@
    "cat": "6-K \ud83d\udcb0 Buyback / split",
    "t": 1797535888.7346437,
    "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "VRTX",
+   "cat": "SEC 5.02",
+   "t": 1797541975.2140355,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "MU",
+   "cat": "SEC 2.02",
+   "t": 1797541980.5701203,
+   "headline": "8-K: \ud83d\udcca Earnings results"
+  },
+  {
+   "ticker": "WTRG",
+   "cat": "SEC 1.01",
+   "t": 1797541985.9158003,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797539617.6715674,
- "mx_turn": 319
+ "mx_last": 1797541994.5777678,
+ "mx_turn": 320
 }
