@@ -1427,7 +1427,34 @@
   "sec-0001178913-26-005760": 1797515741.5757554,
   "sec-0001213900-26-130292": 1797515741.5757554,
   "sec-0001104659-26-138108": 1797515741.5757554,
-  "mx-2b446e08-10ec-46e4-b43d-4a9459032c41": 1797515771.7656188
+  "mx-2b446e08-10ec-46e4-b43d-4a9459032c41": 1797515771.7656188,
+  "news-8911701": 1797518225.0440404,
+  "news-8911602": 1797518225.0440404,
+  "news-8911603": 1797518225.0440404,
+  "sec-0001493152-26-057156": 1797518227.8007667,
+  "sec-0001493152-26-057155": 1797518227.8007667,
+  "sec-0001493152-26-057154": 1797518227.8007667,
+  "sec-0001096906-26-002024": 1797518227.8007667,
+  "sec-0001213900-26-130310": 1797518227.8007667,
+  "sec-0001753926-26-002444": 1797518227.8007667,
+  "sec-0001331754-26-000253": 1797518227.8007667,
+  "sec-0001493152-26-057149": 1797518227.8007667,
+  "sec-0000950103-26-019386": 1797518227.8007667,
+  "sec-0001493152-26-057147": 1797518227.8007667,
+  "sec-0001193125-26-500457": 1797518227.8007667,
+  "sec-0001193125-26-500446": 1797518227.8007667,
+  "sec-0001062993-26-006594": 1797518227.8007667,
+  "sec-0001104659-26-138118": 1797518227.8007667,
+  "sec-0001829126-26-013531": 1797518227.8007667,
+  "sec-0001628280-26-079978": 1797518227.8007667,
+  "sec-0001104659-26-138117": 1797518227.8007667,
+  "sec-0001493152-26-057151": 1797518227.8007667,
+  "sec-0001628280-26-079981": 1797518227.8007667,
+  "sec-0001185185-26-006103": 1797518227.8007667,
+  "sec-0001493152-26-057146": 1797518227.8007667,
+  "sec-0001292814-26-005574": 1797518227.8007667,
+  "sec-0001493152-26-057142": 1797518227.8007667,
+  "mx-7909758a-e3f1-4bf9-9807-b86b65064632": 1797518246.7147586
  },
  "caps": {
   "SXTP": {
@@ -2591,12 +2618,12 @@
    "t": 1797362005.204065
   },
   "ALPS": {
-   "cap": 0.012988825847826083,
+   "cap": 0.025020914472903884,
    "name": "Alps Group Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "MY",
    "industry": "Biotechnology",
-   "t": 1796337403.896949
+   "t": 1797518243.9947083
   },
   "ARBE": {
    "cap": 0.05387252998958333,
@@ -6207,12 +6234,12 @@
    "t": 1796738452.9512174
   },
   "RMSG": {
-   "cap": 0.0026645966006079032,
+   "cap": 0.003114086241256969,
    "name": "Real Messenger Corp",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Real Estate",
-   "t": 1796738458.1156638
+   "t": 1797518246.4666593
   },
   "TLSA": {
    "cap": 0.12327940660038837,
@@ -6343,12 +6370,12 @@
    "t": 1796741887.195751
   },
   "SGML": {
-   "cap": 0.703187541,
+   "cap": 0.570212989,
    "name": "Sigma Lithium Corp",
    "exchange": "TSX VENTURE EXCHANGE - NEX",
    "country": "CA",
    "industry": "Metals & Mining",
-   "t": 1796741888.5985084
+   "t": 1797518245.2369547
   },
   "AIOK": {
    "cap": 0.10441,
@@ -13621,6 +13648,86 @@
    "country": "GB",
    "industry": "Technology",
    "t": 1797515771.5867183
+  },
+  "FGC": {
+   "cap": 0.02296800340970072,
+   "name": "FG Communities Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Insurance",
+   "t": 1797518229.1844487
+  },
+  "RKLB": {
+   "cap": 33.99640636939213,
+   "name": "Rocket Lab Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Aerospace & Defense",
+   "t": 1797518230.4130824
+  },
+  "IRDM": {
+   "cap": 5.14443984990601,
+   "name": "Iridium Communications Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Telecommunication",
+   "t": 1797518233.289794
+  },
+  "WOLF": {
+   "cap": 1.16341,
+   "name": "Wolfspeed Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Semiconductors",
+   "t": 1797518234.5176418
+  },
+  "HDSN": {
+   "cap": 0.15993648169665806,
+   "name": "Hudson Technologies Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Trading Companies & Distributors",
+   "t": 1797518235.752218
+  },
+  "FVN": {
+   "cap": 0.08624434582582584,
+   "name": "Future Vision II Acquisition Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "KY",
+   "industry": "N/A",
+   "t": 1797518236.9882443
+  },
+  "TUSK": {
+   "cap": 0.1530457199421222,
+   "name": "Mammoth Energy Services Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1797518238.217872
+  },
+  "IA": {
+   "cap": 0.3594154150327456,
+   "name": "Innovative Solutions and Support Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Aerospace & Defense",
+   "t": 1797518239.4605846
+  },
+  "BTTC": {
+   "cap": 0.004320624879342724,
+   "name": "Black Titan Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "KY",
+   "industry": "Technology",
+   "t": 1797518241.5293555
+  },
+  "ATS": {
+   "cap": 2.3798679959999998,
+   "name": "ATS Corp",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Machinery",
+   "t": 1797518242.757657
   }
  },
  "pending": [
@@ -13737,6 +13844,12 @@
    "cat": "SEC 2.02",
    "price": 217.59,
    "t": 1797515747.8765917
+  },
+  {
+   "ticker": "RKLB",
+   "cat": "SEC 1.01",
+   "price": 56.39,
+   "t": 1797518232.0522895
   }
  ],
  "stats": {
@@ -15332,9 +15445,15 @@
    "cat": "SEC 2.02",
    "t": 1797515747.8765893,
    "headline": "8-K: \ud83d\udcca Earnings results"
+  },
+  {
+   "ticker": "RKLB",
+   "cat": "SEC 1.01",
+   "t": 1797518232.0522873,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797515771.5879824,
- "mx_turn": 308
+ "mx_last": 1797518246.4683418,
+ "mx_turn": 309
 }
