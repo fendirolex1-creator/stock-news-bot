@@ -1442,7 +1442,34 @@
   "sec-0001654954-26-010613": 1797509664.3465405,
   "sec-0001193125-26-500276": 1797509664.3465405,
   "sec-0001437749-26-040089": 1797509664.3465405,
-  "sec-0001493152-26-057118": 1797509664.3465405
+  "sec-0001493152-26-057118": 1797509664.3465405,
+  "news-8911592": 1797512581.667049,
+  "news-8911381": 1797512581.667049,
+  "news-8911382": 1797512581.667049,
+  "news-8911384": 1797512581.667049,
+  "news-8911386": 1797512581.667049,
+  "news-8911388": 1797512581.667049,
+  "news-8911387": 1797512581.667049,
+  "news-8911281": 1797512581.667049,
+  "news-8911385": 1797512581.667049,
+  "news-8911492": 1797512581.667049,
+  "sec-0001213900-26-130282": 1797512584.6087494,
+  "sec-0001493152-26-057129": 1797512584.6087494,
+  "sec-0001213900-26-130280": 1797512584.6087494,
+  "sec-0001683168-26-009601": 1797512584.6087494,
+  "sec-0000022444-26-000072": 1797512584.6087494,
+  "sec-0001013272-26-000031": 1797512584.6087494,
+  "sec-0000899051-26-000168": 1797512584.6087494,
+  "sec-0001104659-26-138076": 1797512584.6087494,
+  "sec-0001193125-26-500304": 1797512584.6087494,
+  "sec-0001193125-26-500303": 1797512584.6087494,
+  "sec-0001193125-26-500300": 1797512584.6087494,
+  "sec-0001104659-26-138072": 1797512584.6087494,
+  "sec-0001193125-26-500294": 1797512584.6087494,
+  "sec-0001213900-26-130281": 1797512584.6087494,
+  "sec-0001213900-26-130278": 1797512584.6087494,
+  "sec-0001193125-26-500367": 1797512584.6087494,
+  "sec-0001213900-26-130266": 1797512584.6087494
  },
  "caps": {
   "SXTP": {
@@ -3138,12 +3165,12 @@
    "t": 1797335909.6400013
   },
   "GRAN": {
-   "cap": 0.03372987028846154,
+   "cap": 0.034979124743589746,
    "name": "Grande Group Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "HK",
    "industry": "Financial Services",
-   "t": 1796386738.3284147
+   "t": 1797512596.6805007
   },
   "HSAI": {
    "cap": 1.976050312451,
@@ -3946,12 +3973,12 @@
    "t": 1796422423.274241
   },
   "NMTC": {
-   "cap": 0.009014704950495049,
+   "cap": 0.006061706824113475,
    "name": "NeuroOne Medical Technologies Corp",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Health Care",
-   "t": 1796422424.4128947
+   "t": 1797512585.9928737
   },
   "GD": {
    "cap": 101.10961393604047,
@@ -6706,12 +6733,12 @@
    "t": 1796764971.300897
   },
   "NIVF": {
-   "cap": 1.7248669292687104e-05,
+   "cap": 1.2198e-05,
    "name": "NewGenIvf Group Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "TH",
    "industry": "Health Care",
-   "t": 1796764972.526665
+   "t": 1797512594.318346
   },
   "ABCP": {
    "cap": 0.016987642,
@@ -13448,21 +13475,65 @@
    "country": "US",
    "industry": "Energy",
    "t": 1797509686.9544706
+  },
+  "MWYN": {
+   "cap": 0.03096935044604316,
+   "name": "Marwynn Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Trading Companies & Distributors",
+   "t": 1797512587.1572678
+  },
+  "CITR": {
+   "cap": 0.04966677734408601,
+   "name": "CitroTech Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Commercial Services & Supplies",
+   "t": 1797512588.330866
+  },
+  "FCEL": {
+   "cap": 0.6412326467224434,
+   "name": "Fuelcell Energy Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1797512589.513376
+  },
+  "CLYM": {
+   "cap": 0.7271786440227828,
+   "name": "Climb Bio Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797512590.6838553
+  },
+  "BLCO": {
+   "cap": 7.046272944,
+   "name": "Bausch + Lomb Corp",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CA",
+   "industry": "Health Care",
+   "t": 1797512591.8511317
+  },
+  "RPC": {
+   "cap": 0.9557695139886235,
+   "name": "Ridgepost Capital Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797512593.0223913
+  },
+  "BGSI": {
+   "cap": 2.8906235689999997,
+   "name": "Boyd Group Services Inc",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Commercial Services & Supplies",
+   "t": 1797512595.4947705
   }
  },
  "pending": [
-  {
-   "ticker": "JBL",
-   "cat": "SEC 2.02",
-   "price": 237.56,
-   "t": 1797425924.1971977
-  },
-  {
-   "ticker": "HSBC",
-   "cat": "6-K \ud83c\udfdb\ufe0f Contract / partnership",
-   "price": 75.39,
-   "t": 1797425930.5231185
-  },
   {
    "ticker": "SYY",
    "cat": "SEC 2.01",
@@ -13597,9 +13668,9 @@
    "up": 13
   },
   "SEC 2.02": {
-   "n": 28,
-   "sum": 29.273058773837224,
-   "up": 18
+   "n": 29,
+   "sum": 50.261440656309034,
+   "up": 19
   },
   "SEC 5.02": {
    "n": 95,
@@ -13617,8 +13688,8 @@
    "up": 16
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
-   "n": 4,
-   "sum": 1.1380784708249436,
+   "n": 5,
+   "sum": -0.334265341351736,
    "up": 2
   },
   "6-K \u2696\ufe0f Legal / government": {
@@ -15180,6 +15251,6 @@
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797509686.9554138,
- "mx_turn": 306
+ "mx_last": 1797512596.6816497,
+ "mx_turn": 307
 }
