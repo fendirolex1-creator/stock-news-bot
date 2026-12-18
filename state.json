@@ -1424,7 +1424,51 @@
   "sec-0001171843-26-008170": 1797630880.133923,
   "sec-0001292814-26-005584": 1797630880.133923,
   "sec-0001213900-26-130932": 1797630880.133923,
-  "sec-0001292814-26-005582": 1797630880.133923
+  "sec-0001292814-26-005582": 1797630880.133923,
+  "news-8917871": 1797632250.6149745,
+  "sec-0001493152-26-057491": 1797632253.4443984,
+  "sec-0001683168-26-009678": 1797632253.4443984,
+  "sec-0001213900-26-130992": 1797632253.4443984,
+  "sec-0001493152-26-057490": 1797632253.4443984,
+  "sec-0001193125-26-503428": 1797632253.4443984,
+  "sec-0001213900-26-130989": 1797632253.4443984,
+  "sec-0001213900-26-130985": 1797632253.4443984,
+  "sec-0001031203-26-000160": 1797632253.4443984,
+  "sec-0001493152-26-057489": 1797632253.4443984,
+  "sec-0001477932-26-007634": 1797632253.4443984,
+  "sec-0001193125-26-503413": 1797632253.4443984,
+  "sec-0001493152-26-057474": 1797632253.4443984,
+  "sec-0001731122-26-001536": 1797632253.4443984,
+  "sec-0001104659-26-139197": 1797632253.4443984,
+  "sec-0001185185-26-006142": 1797632253.4443984,
+  "sec-0001193125-26-503402": 1797632253.4443984,
+  "sec-0001401914-26-000062": 1797632253.4443984,
+  "sec-0001527166-26-000056": 1797632253.4443984,
+  "sec-0001437749-26-040316": 1797632253.4443984,
+  "sec-0001683168-26-009672": 1797632253.4443984,
+  "sec-0001683168-26-009673": 1797632253.4443984,
+  "sec-0001829126-26-013618": 1797632253.4443984,
+  "sec-0001493152-26-057456": 1797632253.4443984,
+  "sec-0001493152-26-057458": 1797632253.4443984,
+  "sec-0001493152-26-057459": 1797632253.4443984,
+  "sec-0001104659-26-139189": 1797632253.4443984,
+  "sec-0001171843-26-008174": 1797632253.4443984,
+  "sec-0001193125-26-503386": 1797632253.4443984,
+  "sec-0001213900-26-130970": 1797632253.4443984,
+  "sec-0001493152-26-057454": 1797632253.4443984,
+  "sec-0001493152-26-057455": 1797632253.4443984,
+  "sec-0001493152-26-057453": 1797632253.4443984,
+  "sec-0001437749-26-040313": 1797632253.4443984,
+  "sec-0001292814-26-005590": 1797632253.4443984,
+  "sec-0001628280-26-080478": 1797632253.4443984,
+  "sec-0001628280-26-080477": 1797632253.4443984,
+  "sec-0001062993-26-006617": 1797632253.4443984,
+  "sec-0001493152-26-057460": 1797632253.4443984,
+  "sec-0001292814-26-005588": 1797632253.4443984,
+  "sec-0001493152-26-057457": 1797632253.4443984,
+  "sec-0001193125-26-503392": 1797632253.4443984,
+  "sec-0001213900-26-130971": 1797632253.4443984,
+  "sec-0001104659-26-139184": 1797632253.4443984
  },
  "caps": {
   "SXTP": {
@@ -1837,7 +1881,7 @@
    "exchange": "BOLSA DE COMERCIO DE BUENOS AIRES",
    "country": "AR",
    "industry": "Banking",
-   "t": 1796943571.8675592
+   "t": 1797632290.1351478
   },
   "WNW": {
    "cap": 0.05292,
@@ -4812,12 +4856,12 @@
    "t": 1796653962.458645
   },
   "ATER": {
-   "cap": 0.3771106671549295,
+   "cap": 0.7227954519172413,
    "name": "Aterian Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Consumer products",
-   "t": 1796653963.9200847
+   "t": 1797632280.1479855
   },
   "RARE": {
    "cap": 1.9182110479025174,
@@ -6900,12 +6944,12 @@
    "t": 1796768419.6250465
   },
   "BQ": {
-   "cap": 0.003714449628341665,
+   "cap": 0.007330719995899958,
    "name": "Boqii Holding Ltd",
    "exchange": "NYSE MKT LLC",
    "country": "CN",
    "industry": "Retail",
-   "t": 1796768432.811056
+   "t": 1797632288.8963485
   },
   "NU": {
    "cap": 58.449493128947445,
@@ -8164,12 +8208,12 @@
    "t": 1796856824.5000408
   },
   "CHOW": {
-   "cap": 0.004104555,
+   "cap": 0.003273193510344828,
    "name": "ChowChow Cloud International Holdings Ltd",
    "exchange": "NYSE MKT LLC",
    "country": "HK",
    "industry": "Technology",
-   "t": 1796856825.8047972
+   "t": 1797632283.654283
   },
   "WCT": {
    "cap": 0.00366,
@@ -15194,21 +15238,169 @@
    "country": "CN",
    "industry": "Media",
    "t": 1797630924.111515
+  },
+  "LIS": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1797632256.4016397
+  },
+  "HCTI": {
+   "cap": 0.00025625294545454544,
+   "name": "Healthcare Triangle Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1797632257.6252499
+  },
+  "TE": {
+   "cap": 0.23386800085740742,
+   "name": "T1 Energy Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Semiconductors",
+   "t": 1797632258.8461566
+  },
+  "CTTH": {
+   "cap": 0.0061516669999999996,
+   "name": "CTT Pharmaceutical Holdings Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1797632260.0765922
+  },
+  "SLTE": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1797632261.3089113
+  },
+  "DTST": {
+   "cap": 0.005243913509433963,
+   "name": "Data Storage Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797632262.5308738
+  },
+  "CSPI": {
+   "cap": 0.07479838503216375,
+   "name": "CSP Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797632263.757396
+  },
+  "RTB": {
+   "cap": 0.043457532761578044,
+   "name": "RTB Digital Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797632264.9884338
+  },
+  "CG": {
+   "cap": 13.070072136778881,
+   "name": "Carlyle Group Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797632266.2231305
+  },
+  "YHNAF": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1797632269.1317773
+  },
+  "APCX": {
+   "cap": 0.007785528315789475,
+   "name": "AppTech Payments Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797632270.3619146
+  },
+  "YYAI": {
+   "cap": 0.00317,
+   "name": "AiRWA Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797632271.59255
+  },
+  "OBMT": {
+   "cap": 0.15747658226253838,
+   "name": "Eagle Bancorp Montana Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797632272.8204865
+  },
+  "CFTR-PA": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1797632274.04103
+  },
+  "HSCS": {
+   "cap": 0.007429521187499999,
+   "name": "HeartSciences Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1797632275.259246
+  },
+  "JUNS": {
+   "cap": 0.0013198392307692305,
+   "name": "Jupiter Neurosciences Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1797632276.4828491
+  },
+  "LGCY": {
+   "cap": 0.11805953889389068,
+   "name": "Legacy Education Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Diversified Consumer Services",
+   "t": 1797632277.7064707
+  },
+  "VIPZ": {
+   "cap": 0.01479,
+   "name": "VIP Play Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1797632278.9248154
+  },
+  "PRE": {
+   "cap": 0.14735815682038836,
+   "name": "Prenetics Global Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Health Care",
+   "t": 1797632282.4304743
+  },
+  "RZLV": {
+   "cap": 0.6127972840808822,
+   "name": "Rezolve AI PLC",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GB",
+   "industry": "Technology",
+   "t": 1797632287.6541166
   }
  },
  "pending": [
-  {
-   "ticker": "SOBO",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 34.06,
-   "t": 1797545733.505852
-  },
-  {
-   "ticker": "SUZ",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 8.19,
-   "t": 1797545739.7090812
-  },
   {
    "ticker": "KLAC",
    "cat": "SEC 5.02",
@@ -15334,6 +15526,18 @@
    "cat": "6-K \ud83d\udc8a FDA approval",
    "price": 38.49,
    "t": 1797630922.2921445
+  },
+  {
+   "ticker": "CG",
+   "cat": "SEC 5.02",
+   "price": 37.27,
+   "t": 1797632267.906024
+  },
+  {
+   "ticker": "EC",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 12.12,
+   "t": 1797632286.4320915
   }
  ],
  "stats": {
@@ -15358,9 +15562,9 @@
    "up": 8
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 46,
-   "sum": 16.861201010290028,
-   "up": 22
+   "n": 48,
+   "sum": 22.538856687945685,
+   "up": 24
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
    "n": 5,
@@ -17109,9 +17313,21 @@
    "cat": "6-K \ud83d\udc8a FDA approval",
    "t": 1797630922.2921429,
    "headline": "6-K: \ud83d\udc8a FDA approval"
+  },
+  {
+   "ticker": "CG",
+   "cat": "SEC 5.02",
+   "t": 1797632267.9060218,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "EC",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797632286.4320893,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797630925.8937485,
- "mx_turn": 359
+ "mx_last": 1797632290.7428904,
+ "mx_turn": 360
 }
