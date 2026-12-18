@@ -1426,7 +1426,26 @@
   "sec-0000950103-26-019485": 1797596189.49409,
   "mx-2da1e1ff-e0ca-4b47-bbb9-a2d261aad562": 1797596212.4583926,
   "mx-11abcb0f-960a-4b4f-ae10-8b3d5fbc56e8": 1797596212.458665,
-  "mx-c08342c8-f3c2-4e58-953a-8f301c98641f": 1797596212.4588625
+  "mx-c08342c8-f3c2-4e58-953a-8f301c98641f": 1797596212.4588625,
+  "news-8915885": 1797599321.9728057,
+  "news-8915886": 1797599321.9728057,
+  "news-8915995": 1797599321.9728057,
+  "news-8915996": 1797599321.9728057,
+  "news-8915994": 1797599321.9728057,
+  "sec-0000874238-26-000128": 1797599325.2593718,
+  "sec-0001104659-26-138876": 1797599325.2593718,
+  "sec-0001032220-26-000060": 1797599325.2593718,
+  "sec-0001193125-26-502156": 1797599325.2593718,
+  "sec-0001628280-26-080245": 1797599325.2593718,
+  "sec-0001493152-26-057290": 1797599325.2593718,
+  "sec-0001193125-26-502133": 1797599325.2593718,
+  "sec-0001104659-26-138879": 1797599325.2593718,
+  "sec-0001104659-26-138877": 1797599325.2593718,
+  "sec-0001213900-26-130685": 1797599325.2593718,
+  "sec-0001213900-26-130686": 1797599325.2593718,
+  "sec-0001654954-26-010647": 1797599325.2593718,
+  "sec-0001205613-26-000091": 1797599325.2593718,
+  "sec-0001654954-26-010644": 1797599325.2593718
  },
  "caps": {
   "SXTP": {
@@ -1607,7 +1626,7 @@
    "exchange": "LONDON STOCK EXCHANGE",
    "country": "GB",
    "industry": "Telecommunication",
-   "t": 1796665181.684697
+   "t": 1797599351.7895455
   },
   "SGHC": {
    "cap": 5.350257832204566,
@@ -3310,12 +3329,12 @@
    "t": 1796391740.7359917
   },
   "BZUN": {
-   "cap": 0.16287060868970998,
+   "cap": 0.17279917279929,
    "name": "Baozun Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Retail",
-   "t": 1796391741.939487
+   "t": 1797599347.2644672
   },
   "ITUB": {
    "cap": 435.717771533,
@@ -6702,12 +6721,12 @@
    "t": 1796764970.0440464
   },
   "CAN": {
-   "cap": 0.07264907599999999,
+   "cap": 0.049481459,
    "name": "Canaan Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "SG",
    "industry": "Technology",
-   "t": 1796764971.300897
+   "t": 1797599348.4868605
   },
   "NIVF": {
    "cap": 1.2198e-05,
@@ -7198,12 +7217,12 @@
    "t": 1797544018.5630245
   },
   "SBSW": {
-   "cap": 107.957828941,
+   "cap": 107.222576166,
    "name": "Sibanye Stillwater Ltd",
    "exchange": "JOHANNESBURG STOCK EXCHANGE",
    "country": "ZA",
    "industry": "Metals & Mining",
-   "t": 1796819482.5932972
+   "t": 1797599349.69863
   },
   "HAFN": {
    "cap": 46.934518202999996,
@@ -14436,6 +14455,46 @@
    "country": "US",
    "industry": "Hotels, Restaurants & Leisure",
    "t": 1797596204.5049112
+  },
+  "FISN": {
+   "cap": 0.2268019247776366,
+   "name": "Deep Fission, Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Utilities",
+   "t": 1797599333.4307284
+  },
+  "MMS": {
+   "cap": 3.119077486925851,
+   "name": "Maximus, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Professional Services",
+   "t": 1797599334.658772
+  },
+  "JAZZ": {
+   "cap": 15.294324293837928,
+   "name": "Jazz Pharmaceuticals PLC",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IE",
+   "industry": "Pharmaceuticals",
+   "t": 1797599335.869778
+  },
+  "ASTS": {
+   "cap": 10.127247100411816,
+   "name": "AST SpaceMobile, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Telecommunication",
+   "t": 1797599338.7354548
+  },
+  "DMRA": {
+   "cap": 2.1022851287737088,
+   "name": "Damora Therapeutics Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797599341.6852677
   }
  },
  "pending": [
@@ -14522,6 +14581,18 @@
    "cat": "SEC 5.02",
    "price": 67.33,
    "t": 1797596203.287429
+  },
+  {
+   "ticker": "JAZZ",
+   "cat": "SEC 5.02",
+   "price": 238.27,
+   "t": 1797599337.519457
+  },
+  {
+   "ticker": "ASTS",
+   "cat": "SEC 5.02",
+   "price": 25.96,
+   "t": 1797599340.4669228
   }
  ],
  "stats": {
@@ -16195,9 +16266,21 @@
    "cat": "SEC 5.02",
    "t": 1797596203.2874265,
    "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "JAZZ",
+   "cat": "SEC 5.02",
+   "t": 1797599337.5194547,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "ASTS",
+   "cat": "SEC 5.02",
+   "t": 1797599340.4669209,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797596212.033884,
- "mx_turn": 343
+ "mx_last": 1797599352.3655753,
+ "mx_turn": 344
 }
