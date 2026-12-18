@@ -1468,7 +1468,23 @@
   "sec-0001493152-26-057457": 1797632253.4443984,
   "sec-0001193125-26-503392": 1797632253.4443984,
   "sec-0001213900-26-130971": 1797632253.4443984,
-  "sec-0001104659-26-139184": 1797632253.4443984
+  "sec-0001104659-26-139184": 1797632253.4443984,
+  "sec-0001193125-26-503454": 1797634150.7625942,
+  "sec-0001493152-26-057509": 1797634150.7625942,
+  "sec-0001193125-26-503450": 1797634150.7625942,
+  "sec-0001437749-26-040321": 1797634150.7625942,
+  "sec-0001104659-26-139208": 1797634150.7625942,
+  "sec-0001193125-26-503443": 1797634150.7625942,
+  "sec-0001539497-26-003383": 1797634150.7625942,
+  "sec-0001493152-26-057499": 1797634150.7625942,
+  "sec-0001213900-26-130998": 1797634150.7625942,
+  "sec-0001836875-26-000104": 1797634150.7625942,
+  "sec-0001628280-26-080488": 1797634150.7625942,
+  "sec-0001193125-26-503438": 1797634150.7625942,
+  "sec-0001193125-26-503436": 1797634150.7625942,
+  "sec-0001493152-26-057511": 1797634150.7625942,
+  "sec-0001104659-26-139207": 1797634150.7625942,
+  "sec-0001217160-26-000112": 1797634150.7625942
  },
  "caps": {
   "SXTP": {
@@ -4392,12 +4408,12 @@
    "t": 1796425449.793305
   },
   "BRAG": {
-   "cap": 0.028888966,
+   "cap": 0.022077488,
    "name": "Bragg Gaming Group Inc",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Hotels, Restaurants & Leisure",
-   "t": 1796425451.2116573
+   "t": 1797634163.453129
   },
   "GLDG": {
    "cap": 0.19178306,
@@ -6224,12 +6240,12 @@
    "t": 1796738442.263048
   },
   "KULR": {
-   "cap": 0.06062751332846714,
+   "cap": 0.06618117999999999,
    "name": "KULR Technology Group Inc",
    "exchange": "NYSE MKT LLC",
    "country": "US",
    "industry": "Electrical Equipment",
-   "t": 1796738445.190313
+   "t": 1797634158.598876
   },
   "GPC": {
    "cap": 17.186211639813493,
@@ -7904,12 +7920,12 @@
    "t": 1796853259.5371099
   },
   "BHLL": {
-   "cap": 0.15221315300000002,
+   "cap": 0.083633598,
    "name": "Bunker Hill Mining Corp",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Metals & Mining",
-   "t": 1796853261.8435223
+   "t": 1797634159.7841575
   },
   "SNOA": {
    "cap": 0.0047589097386,
@@ -10512,12 +10528,12 @@
    "t": 1797028031.3214684
   },
   "PLBY": {
-   "cap": 0.09757016900000001,
+   "cap": 0.08161742633852799,
    "name": "Playboy Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Textiles, Apparel & Luxury Goods",
-   "t": 1797028032.5035257
+   "t": 1797634160.956863
   },
   "B": {
    "cap": 81.920223086,
@@ -15398,6 +15414,46 @@
    "country": "GB",
    "industry": "Technology",
    "t": 1797632287.6541166
+  },
+  "CPRT": {
+   "cap": 28.409588167085868,
+   "name": "Copart Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Commercial Services & Supplies",
+   "t": 1797634152.2837656
+  },
+  "SOAR": {
+   "cap": 0.010854274200000001,
+   "name": "SOAR AI, Inc.",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Airlines",
+   "t": 1797634155.0475194
+  },
+  "HESM": {
+   "cap": 6.06576747161394,
+   "name": "Hess Midstream LP",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1797634156.2377987
+  },
+  "ALCE": {
+   "cap": 0.00064,
+   "name": "Alternus Clean Energy Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Utilities",
+   "t": 1797634157.4189038
+  },
+  "PRLD": {
+   "cap": 0.3346953876836982,
+   "name": "Prelude Therapeutics Incorporated",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797634162.1426008
   }
  },
  "pending": [
@@ -15538,6 +15594,12 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 12.12,
    "t": 1797632286.4320915
+  },
+  {
+   "ticker": "CPRT",
+   "cat": "SEC 1.01",
+   "price": 32.31,
+   "t": 1797634153.8629334
   }
  ],
  "stats": {
@@ -17325,9 +17387,15 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1797632286.4320893,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "CPRT",
+   "cat": "SEC 1.01",
+   "t": 1797634153.8629112,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797632290.7428904,
- "mx_turn": 360
+ "mx_last": 1797634163.4542284,
+ "mx_turn": 361
 }
