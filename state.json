@@ -1424,7 +1424,40 @@
   "news-8915267": 1797587524.5025704,
   "news-8915161": 1797587524.5025704,
   "news-8915467": 1797587524.5025704,
-  "mx-6294cf52-f66f-4ee9-8cb5-22bc36273cf6": 1797587532.6040018
+  "mx-6294cf52-f66f-4ee9-8cb5-22bc36273cf6": 1797587532.6040018,
+  "news-8915577": 1797591992.9303722,
+  "sec-0001213900-26-130656": 1797591995.5080993,
+  "sec-0001193125-26-501998": 1797591995.5080993,
+  "sec-0001062993-26-006609": 1797591995.5080993,
+  "sec-0001193125-26-501862": 1797591995.5080993,
+  "sec-0001493152-26-057279": 1797591995.5080993,
+  "sec-0001193125-26-501791": 1797591995.5080993,
+  "sec-0001193125-26-501779": 1797591995.5080993,
+  "sec-0001564708-26-000285": 1797591995.5080993,
+  "sec-0001193125-26-501761": 1797591995.5080993,
+  "sec-0001193125-26-501753": 1797591995.5080993,
+  "sec-0001193125-26-501702": 1797591995.5080993,
+  "sec-0001193125-26-501678": 1797591995.5080993,
+  "sec-0001193125-26-501669": 1797591995.5080993,
+  "sec-0001213900-26-130612": 1797591995.5080993,
+  "sec-0001708599-26-000075": 1797591995.5080993,
+  "sec-0001213900-26-130594": 1797591995.5080993,
+  "sec-0001140361-26-048643": 1797591995.5080993,
+  "sec-0001628280-26-080138": 1797591995.5080993,
+  "sec-0001466593-26-000090": 1797591995.5080993,
+  "sec-0001104659-26-138783": 1797591995.5080993,
+  "sec-0001193125-26-502004": 1797591995.5080993,
+  "sec-0001193125-26-502000": 1797591995.5080993,
+  "sec-0001437749-26-040230": 1797591995.5080993,
+  "sec-0001213900-26-130652": 1797591995.5080993,
+  "sec-0001213900-26-130651": 1797591995.5080993,
+  "sec-0001683168-26-009627": 1797591995.5080993,
+  "sec-0001193125-26-501822": 1797591995.5080993,
+  "sec-0001628280-26-080189": 1797591995.5080993,
+  "sec-0001279569-26-001168": 1797591995.5080993,
+  "sec-0001213900-26-130625": 1797591995.5080993,
+  "sec-0001104659-26-138605": 1797591995.5080993,
+  "sec-0001171843-26-008149": 1797591995.5080993
  },
  "caps": {
   "SXTP": {
@@ -1896,12 +1929,12 @@
    "t": 1796303920.136827
   },
   "NBTX": {
-   "cap": 1.563224569,
+   "cap": 1.448071771,
    "name": "Nanobiotix SA",
    "exchange": "NYSE EURONEXT - EURONEXT PARIS",
    "country": "FR",
    "industry": "Biotechnology",
-   "t": 1796853298.666637
+   "t": 1797592022.6139815
   },
   "LPA": {
    "cap": 0.0821124120395257,
@@ -2212,8 +2245,12 @@
    "t": 1796334193.8172038
   },
   "BRN": {
-   "cap": 0.01169034737662821,
-   "t": 1796334195.309458
+   "cap": 0.010818258928514589,
+   "name": "Barnwell Industries Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1797592006.423587
   },
   "ZUMZ": {
    "cap": 0.23257,
@@ -2700,12 +2737,12 @@
    "t": 1796337419.9092367
   },
   "TD": {
-   "cap": 282.078258775,
+   "cap": 249.733662618,
    "name": "Toronto-Dominion Bank",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Banking",
-   "t": 1796337421.083258
+   "t": 1797592019.5818193
   },
   "GIXI": {
    "cap": 0.023114064,
@@ -3852,12 +3889,12 @@
    "t": 1796419253.49406
   },
   "NOAH": {
-   "cap": 0.36425156609247,
+   "cap": 0.36250455788007,
    "name": "Noah Holdings Limited",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "CN",
    "industry": "Financial Services",
-   "t": 1796419254.723462
+   "t": 1797592011.0578296
   },
   "TGS": {
    "cap": 2714.38315,
@@ -14234,6 +14271,110 @@
    "country": "US",
    "industry": "Banking",
    "t": 1797547562.6039596
+  },
+  "RDAC": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1797591996.832239
+  },
+  "SMHI": {
+   "cap": 0.2516908992181425,
+   "name": "SEACOR Marine Holdings Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1797591997.978588
+  },
+  "ELDN": {
+   "cap": 0.14020311737037033,
+   "name": "Eledon Pharmaceuticals Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797591999.1216447
+  },
+  "INDP": {
+   "cap": 0.8432782037012196,
+   "name": "Indaptus Therapeutics Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797592000.2743437
+  },
+  "KLAC": {
+   "cap": 197.13821659819607,
+   "name": "KLA Corporation",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Semiconductors",
+   "t": 1797592001.427316
+  },
+  "VEL": {
+   "cap": 0.6206499999999999,
+   "name": "Velocity Financial Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797592004.1014223
+  },
+  "DBCA": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1797592005.267799
+  },
+  "MFG": {
+   "cap": 16795.16953418,
+   "name": "Mizuho Financial Group Inc",
+   "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
+   "country": "JP",
+   "industry": "Banking",
+   "t": 1797592012.59985
+  },
+  "BVC": {
+   "cap": 0.04089567938039216,
+   "name": "BitVentures Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Financial Services",
+   "t": 1797592014.9946146
+  },
+  "HERE": {
+   "cap": 0.082551771,
+   "name": "Here Group Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Leisure Products",
+   "t": 1797592016.1391108
+  },
+  "NAMI": {
+   "cap": 0.0027138490000000004,
+   "name": "Jinxin Technology Holding Co",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Diversified Consumer Services",
+   "t": 1797592017.2876773
+  },
+  "RNW": {
+   "cap": 2.5362427579999993,
+   "name": "Renew Energy Global PLC",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GB",
+   "industry": "Utilities",
+   "t": 1797592018.4405382
+  },
+  "CAAP": {
+   "cap": 3.916280035138594,
+   "name": "Corporacion America Airports SA",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "LU",
+   "industry": "Transportation Infrastructure",
+   "t": 1797592021.468336
   }
  },
  "pending": [
@@ -14326,6 +14467,12 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 8.19,
    "t": 1797545739.7090812
+  },
+  {
+   "ticker": "KLAC",
+   "cat": "SEC 5.02",
+   "price": 151.3,
+   "t": 1797592002.9581447
   }
  ],
  "stats": {
@@ -15975,9 +16122,15 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1797545739.709079,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "KLAC",
+   "cat": "SEC 5.02",
+   "t": 1797592002.9581428,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797589695.215979,
- "mx_turn": 340
+ "mx_last": 1797592022.6149197,
+ "mx_turn": 341
 }
