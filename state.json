@@ -1,22 +1,5 @@
 {
  "sent": {
-  "news-8915781": 1797596186.8462932,
-  "sec-0001193125-26-502119": 1797596189.49409,
-  "sec-0001628280-26-080237": 1797596189.49409,
-  "sec-0000940944-26-000079": 1797596189.49409,
-  "sec-0000832988-26-000298": 1797596189.49409,
-  "sec-0001493152-26-057289": 1797596189.49409,
-  "sec-0001193125-26-502098": 1797596189.49409,
-  "sec-0001104659-26-138850": 1797596189.49409,
-  "sec-0001193125-26-502096": 1797596189.49409,
-  "sec-0001104659-26-138847": 1797596189.49409,
-  "sec-0001213900-26-130678": 1797596189.49409,
-  "sec-0001193125-26-502091": 1797596189.49409,
-  "sec-0001654954-26-010642": 1797596189.49409,
-  "sec-0000950103-26-019485": 1797596189.49409,
-  "mx-2da1e1ff-e0ca-4b47-bbb9-a2d261aad562": 1797596212.4583926,
-  "mx-11abcb0f-960a-4b4f-ae10-8b3d5fbc56e8": 1797596212.458665,
-  "mx-c08342c8-f3c2-4e58-953a-8f301c98641f": 1797596212.4588625,
   "news-8915885": 1797599321.9728057,
   "news-8915886": 1797599321.9728057,
   "news-8915995": 1797599321.9728057,
@@ -596,7 +579,37 @@
   "sec-0001193125-26-503782": 1797854208.7596748,
   "mx-11a58109-36e5-4790-b9bb-450e0975de98": 1797854236.564664,
   "mx-fcae8584-72dd-432a-a70c-042518cf36b6": 1797854237.1273835,
-  "mx-39617010-f843-42f1-9103-d722523a9f29": 1797854237.127792
+  "mx-39617010-f843-42f1-9103-d722523a9f29": 1797854237.127792,
+  "news-8929391": 1797856899.9764245,
+  "news-8929392": 1797856899.9764245,
+  "news-8929389": 1797856899.9764245,
+  "sec-0001193125-26-504225": 1797856902.9412134,
+  "sec-0001193125-26-504223": 1797856902.9412134,
+  "sec-0001193125-26-504221": 1797856902.9412134,
+  "sec-0001140361-26-048932": 1797856902.9412134,
+  "sec-0000950142-26-003343": 1797856902.9412134,
+  "sec-0001628280-26-080525": 1797856902.9412134,
+  "sec-0001193125-26-504110": 1797856902.9412134,
+  "sec-0001193125-26-503991": 1797856902.9412134,
+  "sec-0001299130-26-000149": 1797856902.9412134,
+  "sec-0001933414-26-000146": 1797856902.9412134,
+  "sec-0001654954-26-010674": 1797856902.9412134,
+  "sec-0001175454-26-000071": 1797856902.9412134,
+  "sec-0001839341-26-000037": 1797856902.9412134,
+  "sec-0001193125-26-503982": 1797856902.9412134,
+  "sec-0001193125-26-503979": 1797856902.9412134,
+  "sec-0001104659-26-139365": 1797856902.9412134,
+  "sec-0001213900-26-131125": 1797856902.9412134,
+  "sec-0001104659-26-139379": 1797856902.9412134,
+  "sec-0001213900-26-131119": 1797856902.9412134,
+  "sec-0001493152-26-057566": 1797856902.9412134,
+  "sec-0001213900-26-131116": 1797856902.9412134,
+  "sec-0001171843-26-008189": 1797856902.9412134,
+  "sec-0001651625-26-000029": 1797856902.9412134,
+  "sec-0001493152-26-057564": 1797856902.9412134,
+  "sec-0001493152-26-057563": 1797856902.9412134,
+  "sec-0001062993-26-006622": 1797856902.9412134,
+  "sec-0001171843-26-008188": 1797856902.9412134
  },
  "caps": {
   "SXTP": {
@@ -1164,8 +1177,12 @@
    "t": 1797285499.7943518
   },
   "FCHL": {
-   "cap": 8.572168674698795e-06,
-   "t": 1796303942.7660408
+   "cap": 0.0006815083849122808,
+   "name": "Fitness Champs Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "SG",
+   "industry": "Diversified Consumer Services",
+   "t": 1797856931.4248133
   },
   "GLAS": {
    "cap": 0.09566003879740001,
@@ -2296,12 +2313,12 @@
    "t": 1796386729.7720578
   },
   "NFGC": {
-   "cap": 0.787298727,
+   "cap": 0.690816038,
    "name": "New Found Gold Corp",
    "exchange": "TSX VENTURE EXCHANGE - NEX",
    "country": "CA",
    "industry": "Metals & Mining",
-   "t": 1796386731.8896334
+   "t": 1797856932.5737286
   },
   "ALVO": {
    "cap": 1.2605630055736845,
@@ -7512,12 +7529,12 @@
    "t": 1796902137.5766647
   },
   "EVAX": {
-   "cap": 0.018848886,
+   "cap": 0.016430224,
    "name": "Evaxion A/S",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "DK",
    "industry": "Biotechnology",
-   "t": 1796902138.70537
+   "t": 1797856927.971454
   },
   "SID": {
    "cap": 4.351658616,
@@ -7616,12 +7633,12 @@
    "t": 1796907685.3105202
   },
   "ACIU": {
-   "cap": 0.20863581166666664,
+   "cap": 0.1811569521945946,
    "name": "AC Immune AG",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CH",
    "industry": "Biotechnology",
-   "t": 1796907686.8618875
+   "t": 1797856929.1158333
   },
   "IAG": {
    "cap": 14.722866058,
@@ -9664,12 +9681,12 @@
    "t": 1797028037.7793374
   },
   "THH": {
-   "cap": 0.009158464000000002,
+   "cap": 0.008644598170850362,
    "name": "TryHard Holdings Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "JP",
    "industry": "Media",
-   "t": 1797028038.9221742
+   "t": 1797856930.2730126
   },
   "YAAS": {
    "cap": 0.01194,
@@ -14670,6 +14687,102 @@
    "country": "CN",
    "industry": "Communications",
    "t": 1797854236.3273644
+  },
+  "SRPT": {
+   "cap": 1.479318629,
+   "name": "Sarepta Therapeutics, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797856911.8712742
+  },
+  "MWH": {
+   "cap": 5.908736310999999,
+   "name": "Solv Energy Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Construction",
+   "t": 1797856913.0305479
+  },
+  "FVR": {
+   "cap": 0.5433931310000001,
+   "name": "FrontView REIT, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Real Estate",
+   "t": 1797856915.732501
+  },
+  "BXDC": {
+   "cap": 1.5375165401050586,
+   "name": "Blackstone Digital Infrastructure Trust Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Real Estate",
+   "t": 1797856916.8774717
+  },
+  "PACB": {
+   "cap": 0.47877790200000003,
+   "name": "Pacific Biosciences of California, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Life Sciences Tools & Services",
+   "t": 1797856918.0380445
+  },
+  "AISP": {
+   "cap": 0.06474637963636364,
+   "name": "Airship AI Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797856919.1837661
+  },
+  "CPAY": {
+   "cap": 30.162078037705005,
+   "name": "Corpay, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1797856920.3371994
+  },
+  "RNAZ": {
+   "cap": 0.0216298528761062,
+   "name": "Transcode Therapeutics Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797856922.9494872
+  },
+  "SUPX": {
+   "cap": 0.1817153827822785,
+   "name": "SuperX AI Technology Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "SG",
+   "industry": "Diversified Consumer Services",
+   "t": 1797856924.5017
+  },
+  "PSQL": {
+   "cap": 1.5730962122014287,
+   "name": "Pasqal Holding SA",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "FR",
+   "industry": "Technology",
+   "t": 1797856925.663533
+  },
+  "PLSM": {
+   "cap": 0.028594642,
+   "name": "Pulsenmore Ltd",
+   "exchange": "TEL AVIV STOCK EXCHANGE",
+   "country": "IL",
+   "industry": "Health Care",
+   "t": 1797856926.8227048
+  },
+  "FURY": {
+   "cap": 0.096967414,
+   "name": "Fury Gold Mines Ltd",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1797856933.7190456
   }
  },
  "pending": [
@@ -14714,6 +14827,18 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 11.65,
    "t": 1797854232.685778
+  },
+  {
+   "ticker": "TT",
+   "cat": "SEC 1.01",
+   "price": 396.3,
+   "t": 1797856914.5875292
+  },
+  {
+   "ticker": "CPAY",
+   "cat": "SEC 5.02",
+   "price": 471.49,
+   "t": 1797856921.8045237
   }
  ],
  "stats": {
@@ -16549,9 +16674,21 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1797854232.6857767,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "TT",
+   "cat": "SEC 1.01",
+   "t": 1797856914.5875273,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "CPAY",
+   "cat": "SEC 5.02",
+   "t": 1797856921.8045218,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797854236.3285263,
- "mx_turn": 460
+ "mx_last": 1797856933.7201464,
+ "mx_turn": 461
 }
