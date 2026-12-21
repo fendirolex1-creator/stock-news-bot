@@ -1,29 +1,5 @@
 {
  "sent": {
-  "news-8916199": 1797602197.0948944,
-  "news-8916099": 1797602197.0948944,
-  "news-8916202": 1797602197.0948944,
-  "news-8916203": 1797602197.0948944,
-  "news-8916204": 1797602197.0948944,
-  "news-8916205": 1797602197.0948944,
-  "sec-0001193125-26-502190": 1797602200.7395556,
-  "sec-0001193125-26-502189": 1797602200.7395556,
-  "sec-0001104659-26-138905": 1797602200.7395556,
-  "sec-0001493152-26-057298": 1797602200.7395556,
-  "sec-0001193125-26-502187": 1797602200.7395556,
-  "sec-0001437749-26-040238": 1797602200.7395556,
-  "sec-0001213900-26-130693": 1797602200.7395556,
-  "sec-0001193125-26-502185": 1797602200.7395556,
-  "sec-0002104052-26-000151": 1797602200.7395556,
-  "sec-0001666291-26-000003": 1797602200.7395556,
-  "sec-0001193125-26-502173": 1797602200.7395556,
-  "sec-0001104659-26-138907": 1797602200.7395556,
-  "sec-0000933267-26-000109": 1797602200.7395556,
-  "sec-0001829126-26-013592": 1797602200.7395556,
-  "sec-0001292814-26-005578": 1797602200.7395556,
-  "sec-0001213900-26-130690": 1797602200.7395556,
-  "sec-0001185185-26-006129": 1797602200.7395556,
-  "mx-d1a9ed51-6854-4947-b1aa-64a073453a86": 1797602225.1100447,
   "news-8916413": 1797604570.4696424,
   "news-8916412": 1797604570.4696424,
   "news-8916308": 1797604570.4696424,
@@ -637,7 +613,48 @@
   "sec-0001213900-26-131130": 1797860599.4984019,
   "sec-0001213900-26-131126": 1797860599.4984019,
   "sec-0001104659-26-139382": 1797860599.4984019,
-  "mx-8f531489-8f86-4747-8250-3b8ad50944a1": 1797860629.1963022
+  "mx-8f531489-8f86-4747-8250-3b8ad50944a1": 1797860629.1963022,
+  "news-8929816": 1797863350.4291022,
+  "news-8929814": 1797863350.4291022,
+  "news-8929714": 1797863350.4291022,
+  "news-8929713": 1797863350.4291022,
+  "news-8929704": 1797863350.4291022,
+  "news-8929706": 1797863350.4291022,
+  "news-8929705": 1797863350.4291022,
+  "sec-0001193125-26-504504": 1797863353.2388332,
+  "sec-0001193125-26-504492": 1797863353.2388332,
+  "sec-0001628280-26-080560": 1797863353.2388332,
+  "sec-0001493152-26-057591": 1797863353.2388332,
+  "sec-0001193125-26-504465": 1797863353.2388332,
+  "sec-0001185185-26-006164": 1797863353.2388332,
+  "sec-0001104659-26-139431": 1797863353.2388332,
+  "sec-0001193125-26-504460": 1797863353.2388332,
+  "sec-0001493152-26-057586": 1797863353.2388332,
+  "sec-0001493152-26-057585": 1797863353.2388332,
+  "sec-0001193125-26-504459": 1797863353.2388332,
+  "sec-0001104659-26-139429": 1797863353.2388332,
+  "sec-0001104659-26-139427": 1797863353.2388332,
+  "sec-0000908311-26-000120": 1797863353.2388332,
+  "sec-0001493152-26-057580": 1797863353.2388332,
+  "sec-0001193125-26-504423": 1797863353.2388332,
+  "sec-0001213900-26-131152": 1797863353.2388332,
+  "sec-0001104659-26-139435": 1797863353.2388332,
+  "sec-0001213900-26-131149": 1797863353.2388332,
+  "sec-0001654954-26-010680": 1797863353.2388332,
+  "sec-0001493152-26-057590": 1797863353.2388332,
+  "sec-0000947871-26-001112": 1797863353.2388332,
+  "sec-0001628280-26-080555": 1797863353.2388332,
+  "sec-0001829126-26-013637": 1797863353.2388332,
+  "sec-0001654954-26-010678": 1797863353.2388332,
+  "sec-0001650107-26-000165": 1797863353.2388332,
+  "sec-0001213900-26-131140": 1797863353.2388332,
+  "sec-0001654954-26-010676": 1797863353.2388332,
+  "sec-0001185185-26-006163": 1797863353.2388332,
+  "sec-0001493152-26-057587": 1797863353.2388332,
+  "sec-0000933267-26-000111": 1797863353.2388332,
+  "sec-0001493152-26-057582": 1797863353.2388332,
+  "sec-0001829126-26-013635": 1797863353.2388332,
+  "sec-0001193125-26-504435": 1797863353.2388332
  },
  "caps": {
   "SXTP": {
@@ -750,7 +767,7 @@
    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
    "country": "CA",
    "industry": "N/A",
-   "t": 1796914463.239237
+   "t": 1797863399.4933624
   },
   "CM": {
    "cap": 140.218622033,
@@ -1433,8 +1450,12 @@
    "t": 1796334185.056121
   },
   "JAGX": {
-   "cap": 0.003021528946843854,
-   "t": 1796334188.0841563
+   "cap": 0.002861377,
+   "name": "Jaguar Health Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1797863370.8440943
   },
   "DIS": {
    "cap": 221.94138473414344,
@@ -1974,7 +1995,7 @@
    "exchange": "BOLSA DE COMERCIO DE BUENOS AIRES",
    "country": "AR",
    "industry": "Real Estate",
-   "t": 1797000068.420543
+   "t": 1797863397.37809
   },
   "EDN": {
    "cap": 1031.0441754639999,
@@ -2377,12 +2398,12 @@
    "t": 1797512596.6805007
   },
   "HSAI": {
-   "cap": 1.976050312451,
+   "cap": 2.53913709798102,
    "name": "Hesai Group",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Auto Components",
-   "t": 1796993858.740029
+   "t": 1797863381.5874782
   },
   "CMCM": {
    "cap": 0.063836622,
@@ -6369,12 +6390,12 @@
    "t": 1796819464.2612677
   },
   "SNN": {
-   "cap": 10.141882776000001,
+   "cap": 10.202532517,
    "name": "Smith & Nephew PLC",
    "exchange": "LONDON STOCK EXCHANGE",
    "country": "GB",
    "industry": "Health Care",
-   "t": 1796819466.210716
+   "t": 1797863383.912233
   },
   "VRAX": {
    "cap": 0.0016,
@@ -6382,7 +6403,7 @@
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "GB",
    "industry": "Health Care",
-   "t": 1796819467.877545
+   "t": 1797863401.817364
   },
   "IHG": {
    "cap": 26.392564188,
@@ -7886,7 +7907,7 @@
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CH",
    "industry": "Biotechnology",
-   "t": 1796914472.803527
+   "t": 1797863400.6486242
   },
   "CEPU": {
    "cap": 2618.46706,
@@ -8497,12 +8518,12 @@
    "t": 1796939628.2702644
   },
   "AZI": {
-   "cap": 0.014225453380700913,
+   "cap": 0.045066358,
    "name": "Autozi Internet Technology (Global) Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Retail",
-   "t": 1796939633.835606
+   "t": 1797863396.2020886
   },
   "VSA": {
    "cap": 0.04646,
@@ -8969,12 +8990,12 @@
    "t": 1797000066.556705
   },
   "NRSN": {
-   "cap": 0.0019327248109339407,
+   "cap": 0.002578129,
    "name": "Neurosense Therapeutics Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "IL",
    "industry": "Biotechnology",
-   "t": 1797000070.411601
+   "t": 1797863382.7612948
   },
   "NCTY": {
    "cap": 0.040626512,
@@ -9737,12 +9758,12 @@
    "t": 1797028042.417581
   },
   "CRML": {
-   "cap": 0.452531699,
+   "cap": 0.6020663251072962,
    "name": "Critical Metals Corp",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Metals & Mining",
-   "t": 1797028043.621391
+   "t": 1797863392.6580455
   },
   "SVRE": {
    "cap": 1.079928101,
@@ -14855,6 +14876,102 @@
    "country": "US",
    "industry": "Media",
    "t": 1797860606.5094962
+  },
+  "BLTH": {
+   "cap": 0.000577438,
+   "name": "American Battery Materials Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1797863363.4014173
+  },
+  "AMGN": {
+   "cap": 257.2250608987206,
+   "name": "Amgen Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797863364.5937665
+  },
+  "CRIS": {
+   "cap": 0.00206098406504065,
+   "name": "Curis Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797863367.3396163
+  },
+  "SINT": {
+   "cap": 0.008767560746538228,
+   "name": "SINTX Technologies Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1797863368.5061426
+  },
+  "BTCS": {
+   "cap": 0.028594138485804423,
+   "name": "BTCS Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797863369.6693847
+  },
+  "MXCT": {
+   "cap": 0.16313546199999995,
+   "name": "MaxCyte Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Life Sciences Tools & Services",
+   "t": 1797863372.0165157
+  },
+  "LVLU": {
+   "cap": 0.011929279,
+   "name": "Lulu's Fashion Lounge Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Retail",
+   "t": 1797863373.1740167
+  },
+  "CMCT": {
+   "cap": 0.016645395,
+   "name": "Creative Media & Community Trust Corporation",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Real Estate",
+   "t": 1797863374.3453736
+  },
+  "LGPS": {
+   "cap": 0.014024855000000003,
+   "name": "LogProstyle Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "JP",
+   "industry": "Real Estate",
+   "t": 1797863385.5193841
+  },
+  "DRD": {
+   "cap": 33.271385228999996,
+   "name": "DRDGOLD Ltd",
+   "exchange": "JOHANNESBURG STOCK EXCHANGE",
+   "country": "ZA",
+   "industry": "Metals & Mining",
+   "t": 1797863388.6743727
+  },
+  "VOXR": {
+   "cap": 0.44145,
+   "name": "Vox Royalty Corp",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1797863393.8092573
+  },
+  "DXST": {
+   "cap": 0.0018332792723394168,
+   "name": "Decent Holding Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Commercial Services & Supplies",
+   "t": 1797863395.0408537
   }
  },
  "pending": [
@@ -14923,6 +15040,24 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 8.35,
    "t": 1797860628.9456973
+  },
+  {
+   "ticker": "AMGN",
+   "cat": "SEC 1.01",
+   "price": 475.58,
+   "t": 1797863366.1109493
+  },
+  {
+   "ticker": "STM",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 47.08,
+   "t": 1797863387.446473
+  },
+  {
+   "ticker": "DRD",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 22.02,
+   "t": 1797863390.8527136
   }
  ],
  "stats": {
@@ -14983,24 +15118,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "MCK",
-   "cat": "SEC 1.01",
-   "t": 1796303772.908408,
-   "headline": "8-K: \ud83e\udd1d Major agreement signed"
-  },
-  {
-   "ticker": "BF-B",
-   "cat": "SEC 2.02",
-   "t": 1796303775.5719333,
-   "headline": "8-K: \ud83d\udcca Earnings results"
-  },
-  {
-   "ticker": "HRMY",
-   "cat": "SEC 5.02",
-   "t": 1796303780.5542054,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
   {
    "ticker": "CNM",
    "cat": "SEC 1.01",
@@ -16782,9 +16899,27 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1797860628.9456954,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "AMGN",
+   "cat": "SEC 1.01",
+   "t": 1797863366.1109476,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "STM",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797863387.4464705,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "DRD",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797863390.8527117,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797860628.9470785,
- "mx_turn": 462
+ "mx_last": 1797863401.8186862,
+ "mx_turn": 463
 }
