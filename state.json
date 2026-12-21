@@ -1,9 +1,5 @@
 {
  "sent": {
-  "sec-0002045458-26-000062": 1797627366.1822443,
-  "sec-0001490906-26-000051": 1797627366.1822443,
-  "sec-0001493152-26-057383": 1797627366.1822443,
-  "sec-0001034957-26-000093": 1797627366.1822443,
   "news-8917667": 1797628952.0509133,
   "news-8917666": 1797628952.0509133,
   "sec-0001628280-26-080419": 1797628954.8561845,
@@ -633,7 +629,56 @@
   "news-8930861": 1797885062.0675564,
   "sec-0001628280-26-080631": 1797885064.7344253,
   "sec-0001859919-26-000109": 1797885064.7344253,
-  "sec-0001193125-26-505107": 1797885064.7344253
+  "sec-0001193125-26-505107": 1797885064.7344253,
+  "news-8931068": 1797887512.0211205,
+  "news-8931067": 1797887512.0211205,
+  "news-8930965": 1797887512.0211205,
+  "news-8917459": 1797887512.0211205,
+  "sec-0001730463-26-000156": 1797887515.2364392,
+  "sec-0001628280-26-080664": 1797887515.2364392,
+  "sec-0001628280-26-080663": 1797887515.2364392,
+  "sec-0001437749-26-040448": 1797887515.2364392,
+  "sec-0001193125-26-505253": 1797887515.2364392,
+  "sec-0001438533-26-000084": 1797887515.2364392,
+  "sec-0001213900-26-131356": 1797887515.2364392,
+  "sec-0001104659-26-139602": 1797887515.2364392,
+  "sec-0001493152-26-057657": 1797887515.2364392,
+  "sec-0001493152-26-057658": 1797887515.2364392,
+  "sec-0001104659-26-139600": 1797887515.2364392,
+  "sec-0001493152-26-057653": 1797887515.2364392,
+  "sec-0001193125-26-505250": 1797887515.2364392,
+  "sec-0001628280-26-080656": 1797887515.2364392,
+  "sec-0001213900-26-131346": 1797887515.2364392,
+  "sec-0001193125-26-505247": 1797887515.2364392,
+  "sec-0001193125-26-505244": 1797887515.2364392,
+  "sec-0001628280-26-080658": 1797887515.2364392,
+  "sec-0001628280-26-080657": 1797887515.2364392,
+  "sec-0001628280-26-080655": 1797887515.2364392,
+  "sec-0001628280-26-080654": 1797887515.2364392,
+  "sec-0001877939-26-000108": 1797887515.2364392,
+  "sec-0001193125-26-505231": 1797887515.2364392,
+  "sec-0001213900-26-131343": 1797887515.2364392,
+  "sec-0001193125-26-505228": 1797887515.2364392,
+  "sec-0001493152-26-057651": 1797887515.2364392,
+  "sec-0000109177-26-000048": 1797887515.2364392,
+  "sec-0001193125-26-505224": 1797887515.2364392,
+  "sec-0001163370-26-000038": 1797887515.2364392,
+  "sec-0001193125-26-505207": 1797887515.2364392,
+  "sec-0001628280-26-080644": 1797887515.2364392,
+  "sec-0001539497-26-003391": 1797887515.2364392,
+  "sec-0001999371-26-028150": 1797887515.2364392,
+  "sec-0001213900-26-131359": 1797887515.2364392,
+  "sec-0001104659-26-139606": 1797887515.2364392,
+  "sec-0001292814-26-005594": 1797887515.2364392,
+  "sec-0001213900-26-131355": 1797887515.2364392,
+  "sec-0001493152-26-057655": 1797887515.2364392,
+  "sec-0000919574-26-008542": 1797887515.2364392,
+  "sec-0001185185-26-006174": 1797887515.2364392,
+  "sec-0001213900-26-131342": 1797887515.2364392,
+  "sec-0001104659-26-139597": 1797887515.2364392,
+  "sec-0001213900-26-131339": 1797887515.2364392,
+  "sec-0001213900-26-131338": 1797887515.2364392,
+  "sec-0001217160-26-000114": 1797887515.2364392
  },
  "caps": {
   "SXTP": {
@@ -1873,12 +1918,12 @@
    "t": 1797255536.9034586
   },
   "BSBR": {
-   "cap": 101.380141824,
+   "cap": 97.59338356800001,
    "name": "Banco Santander Brasil SA",
    "exchange": "B3 S.A.",
    "country": "BR",
    "industry": "Banking",
-   "t": 1797023923.8672664
+   "t": 1797887552.2960906
   },
   "RPGL": {
    "cap": 0.11280650625111112,
@@ -2433,12 +2478,12 @@
    "t": 1796386749.2402163
   },
   "SSII": {
-   "cap": 0.27880343342068964,
+   "cap": 0.2908381031521739,
    "name": "SS Innovations International, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Health Care",
-   "t": 1796391721.5817926
+   "t": 1797887524.7230003
   },
   "ACHR": {
    "cap": 2.778077800071225,
@@ -8409,12 +8454,12 @@
    "t": 1796939610.0339139
   },
   "SVRN": {
-   "cap": 0.031608310128205135,
+   "cap": 0.026468442683141503,
    "name": "SVRN, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "GR",
    "industry": "Marine",
-   "t": 1796939611.2710571
+   "t": 1797887556.5823743
   },
   "TIMB": {
    "cap": 50.432974764,
@@ -10129,12 +10174,12 @@
    "t": 1797255538.0954003
   },
   "SAFX": {
-   "cap": 0.1085903656779661,
+   "cap": 0.08023621199999999,
    "name": "XCF Global Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Energy",
-   "t": 1797262472.2851708
+   "t": 1797887526.2625816
   },
   "USAR": {
    "cap": 3.60824,
@@ -15015,6 +15060,142 @@
    "country": "",
    "industry": "",
    "t": 1797883170.6451058
+  },
+  "AUTL": {
+   "cap": 0.234512666,
+   "name": "Autolus Therapeutics PLC",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GB",
+   "industry": "Biotechnology",
+   "t": 1797887516.6052132
+  },
+  "AGL": {
+   "cap": 1.7099776186514792,
+   "name": "agilon health, inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1797887517.897811
+  },
+  "RFIL": {
+   "cap": 0.09535182,
+   "name": "RF Industries Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Electrical Equipment",
+   "t": 1797887519.20445
+  },
+  "SSNC": {
+   "cap": 19.31830728105499,
+   "name": "SS&C Technologies Holdings, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Professional Services",
+   "t": 1797887520.5066273
+  },
+  "TVTX": {
+   "cap": 5.755708931152064,
+   "name": "Travere Therapeutics, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1797887523.4199715
+  },
+  "ODYS": {
+   "cap": 0.032795934000000006,
+   "name": "Odysight.AI Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1797887527.5661695
+  },
+  "PHUN": {
+   "cap": 0.03163480854545454,
+   "name": "Phunware Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797887530.492136
+  },
+  "ZLAB": {
+   "cap": 24.069779363000002,
+   "name": "Zai Lab Ltd",
+   "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
+   "country": "CN",
+   "industry": "Biotechnology",
+   "t": 1797887531.8020117
+  },
+  "KNTK": {
+   "cap": 9.51703128,
+   "name": "Kinetik Holdings Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1797887534.693199
+  },
+  "CVV": {
+   "cap": 0.03378892152989691,
+   "name": "CVD Equipment Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Semiconductors",
+   "t": 1797887535.991508
+  },
+  "SPB": {
+   "cap": 1.6349519238758758,
+   "name": "Spectrum Brands Holdings, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Consumer products",
+   "t": 1797887537.2989445
+  },
+  "CHDN": {
+   "cap": 6.389391532477161,
+   "name": "Churchill Downs Incorporated",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1797887538.8443787
+  },
+  "CWGL": {
+   "cap": 0.07719760282258063,
+   "name": "Crimson Wine Group Ltd",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Beverages",
+   "t": 1797887540.1434712
+  },
+  "ATGL": {
+   "cap": 0.12182249999999999,
+   "name": "Alpha Technology Group Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Technology",
+   "t": 1797887549.684936
+  },
+  "YSXT": {
+   "cap": 0.0424,
+   "name": "YSX Tech Co Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Diversified Consumer Services",
+   "t": 1797887550.9865036
+  },
+  "ITOC": {
+   "cap": 0.010315031126523747,
+   "name": "iTonic Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Health Care",
+   "t": 1797887553.9742677
+  },
+  "ILAG": {
+   "cap": 0.0033023889999999998,
+   "name": "Intelligent Living Application Group Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Building",
+   "t": 1797887555.2808185
   }
  },
  "pending": [
@@ -15125,6 +15306,24 @@
    "cat": "6-K \ud83d\udea8 Trouble",
    "price": 22.78,
    "t": 1797881041.234267
+  },
+  {
+   "ticker": "SSNC",
+   "cat": "SEC 1.01",
+   "price": 81.28,
+   "t": 1797887522.1239288
+  },
+  {
+   "ticker": "TT",
+   "cat": "SEC 1.01",
+   "price": 395.77,
+   "t": 1797887529.1877775
+  },
+  {
+   "ticker": "ZLAB",
+   "cat": "SEC 1.01",
+   "price": 25,
+   "t": 1797887533.3941488
   }
  ],
  "stats": {
@@ -15185,24 +15384,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "PVH",
-   "cat": "SEC 2.02",
-   "t": 1796303800.9698493,
-   "headline": "8-K: \ud83d\udcca Earnings results"
-  },
-  {
-   "ticker": "BHVN",
-   "cat": "SEC 1.01",
-   "t": 1796303804.1797385,
-   "headline": "8-K: \ud83e\udd1d Major agreement signed"
-  },
-  {
-   "ticker": "SAIC",
-   "cat": "SEC 2.02",
-   "t": 1796303806.8693926,
-   "headline": "8-K: \ud83d\udcca Earnings results"
-  },
   {
    "ticker": "DG",
    "cat": "SEC 2.02",
@@ -16984,9 +17165,27 @@
    "cat": "6-K \ud83d\udea8 Trouble",
    "t": 1797881041.2342646,
    "headline": "6-K: \ud83d\udea8 Trouble"
+  },
+  {
+   "ticker": "SSNC",
+   "cat": "SEC 1.01",
+   "t": 1797887522.1239266,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "TT",
+   "cat": "SEC 1.01",
+   "t": 1797887529.1877751,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "ZLAB",
+   "cat": "SEC 1.01",
+   "t": 1797887533.3941476,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797885068.0844378,
- "mx_turn": 472
+ "mx_last": 1797887556.5836303,
+ "mx_turn": 473
 }
