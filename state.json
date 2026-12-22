@@ -1,8 +1,5 @@
 {
  "sent": {
-  "news-8920906": 1797695862.7908895,
-  "news-8920907": 1797697498.679588,
-  "news-8920909": 1797697498.679588,
   "news-8921007": 1797699451.319653,
   "news-8921508": 1797705804.4090724,
   "news-8921809": 1797712972.6881883,
@@ -778,7 +775,20 @@
   "sec-0001711799-26-000113": 1797954847.2339034,
   "sec-0001213900-26-131716": 1797954847.2339034,
   "sec-0001140361-26-049152": 1797954847.2339034,
-  "sec-0001477932-26-007673": 1797954847.2339034
+  "sec-0001477932-26-007673": 1797954847.2339034,
+  "news-8934575": 1797957242.9407876,
+  "news-8934576": 1797957242.9407876,
+  "sec-0001628280-26-080796": 1797957245.8832552,
+  "sec-0001562463-26-000116": 1797957245.8832552,
+  "sec-0001171843-26-008217": 1797957245.8832552,
+  "sec-0001178819-26-000104": 1797957245.8832552,
+  "sec-0001654954-26-010749": 1797957245.8832552,
+  "sec-0001213900-26-131732": 1797957245.8832552,
+  "sec-0001213900-26-131727": 1797957245.8832552,
+  "sec-0001575872-26-000845": 1797957245.8832552,
+  "mx-b0ca3252-655e-4cec-b9b9-7d1eb833bd40": 1797957265.6698568,
+  "mx-f975e481-1179-4fe1-be17-e57a754c5b02": 1797957265.670075,
+  "mx-85a7152f-ccd3-47be-ae2c-e401e094ec70": 1797957265.6702964
  },
  "caps": {
   "SXTP": {
@@ -5198,12 +5208,12 @@
    "t": 1796730406.0086372
   },
   "STN": {
-   "cap": 14.428649461000001,
-   "name": "Stantec Inc",
+   "cap": 14.328518878,
+   "name": "Stantec Inc.",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Construction",
-   "t": 1796730407.1607122
+   "t": 1797957256.787064
   },
   "CRE": {
    "cap": 0.0047733458484999994,
@@ -15836,15 +15846,33 @@
    "country": "",
    "industry": "",
    "t": 1797954854.2889576
+  },
+  "INBK": {
+   "cap": 0.1782522490979055,
+   "name": "First Internet Bancorp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1797957253.904678
+  },
+  "AGI": {
+   "cap": 16.74244873,
+   "name": "Alamos Gold Inc.",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1797957258.7998698
+  },
+  "CGTL": {
+   "cap": 0.003352546874999999,
+   "name": "Creative Global Technology Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Electrical Equipment",
+   "t": 1797957261.5127714
   }
  },
  "pending": [
-  {
-   "ticker": "BBVA",
-   "cat": "6-K \ud83d\udcb0 Buyback / split",
-   "price": 22.71,
-   "t": 1797868740.991101
-  },
   {
    "ticker": "ELPC",
    "cat": "6-K \ud83e\udd1d Deal / takeover",
@@ -15940,6 +15968,12 @@
    "cat": "SEC 2.02",
    "price": 107.46,
    "t": 1797949526.690021
+  },
+  {
+   "ticker": "RDY",
+   "cat": "6-K \u2696\ufe0f Legal / government",
+   "price": 14.62,
+   "t": 1797957265.2194026
   }
  ],
  "stats": {
@@ -15959,9 +15993,9 @@
    "up": 34
   },
   "6-K \ud83d\udcb0 Buyback / split": {
-   "n": 22,
-   "sum": -3.9657325403627564,
-   "up": 8
+   "n": 23,
+   "sum": -2.820862439085805,
+   "up": 9
   },
   "6-K \ud83e\udd1d Deal / takeover": {
    "n": 58,
@@ -16000,12 +16034,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "BSP",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "t": 1796303948.7792761,
-   "headline": "6-K: \ud83e\udd1d Deal / takeover"
-  },
   {
    "ticker": "PSO",
    "cat": "6-K \ud83e\udd1d Deal / takeover",
@@ -17799,9 +17827,15 @@
    "cat": "SEC 2.02",
    "t": 1797949526.6900191,
    "headline": "8-K: \ud83d\udcca Earnings results"
+  },
+  {
+   "ticker": "RDY",
+   "cat": "6-K \u2696\ufe0f Legal / government",
+   "t": 1797957265.2194006,
+   "headline": "6-K: \u2696\ufe0f Legal / government"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797954854.8229785,
- "mx_turn": 498
+ "mx_last": 1797957265.2203956,
+ "mx_turn": 499
 }
