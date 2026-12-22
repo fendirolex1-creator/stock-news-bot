@@ -1,6 +1,5 @@
 {
  "sent": {
-  "news-8920700": 1797689145.4564803,
   "news-8920900": 1797690884.2121916,
   "news-8920906": 1797695862.7908895,
   "news-8920907": 1797697498.679588,
@@ -734,7 +733,39 @@
   "sec-0001213900-26-131650": 1797946498.6988919,
   "sec-0001654954-26-010732": 1797946498.6988919,
   "sec-0001654954-26-010727": 1797946498.6988919,
-  "sec-0001654954-26-010724": 1797946498.6988919
+  "sec-0001654954-26-010724": 1797946498.6988919,
+  "news-8934155": 1797949511.2443879,
+  "news-8934053": 1797949511.2443879,
+  "news-8934055": 1797949511.2443879,
+  "news-8934153": 1797949511.2443879,
+  "news-8934047": 1797949511.2443879,
+  "news-8934154": 1797949511.2443879,
+  "sec-0001213900-26-131670": 1797949514.3835542,
+  "sec-0000890564-26-000062": 1797949514.3835542,
+  "sec-0001193125-26-506225": 1797949514.3835542,
+  "sec-0001213900-26-131667": 1797949514.3835542,
+  "sec-0001193125-26-506223": 1797949514.3835542,
+  "sec-0001193125-26-506222": 1797949514.3835542,
+  "sec-0001493152-26-057797": 1797949514.3835542,
+  "sec-0001171843-26-008213": 1797949514.3835542,
+  "sec-0001831481-26-000127": 1797949514.3835542,
+  "sec-0001493152-26-057795": 1797949514.3835542,
+  "sec-0001493152-26-057792": 1797949514.3835542,
+  "sec-0001628280-26-080778": 1797949514.3835542,
+  "sec-0001104659-26-139912": 1797949514.3835542,
+  "sec-0001437749-26-040535": 1797949514.3835542,
+  "sec-0000723531-26-000011": 1797949514.3835542,
+  "sec-0001193125-26-506207": 1797949514.3835542,
+  "sec-0001140361-26-049145": 1797949514.3835542,
+  "sec-0001279569-26-001172": 1797949514.3835542,
+  "sec-0001213900-26-131669": 1797949514.3835542,
+  "sec-0001493152-26-057805": 1797949514.3835542,
+  "sec-0001493152-26-057796": 1797949514.3835542,
+  "sec-0001185185-26-006181": 1797949514.3835542,
+  "sec-0001575872-26-000843": 1797949514.3835542,
+  "sec-0001213900-26-131661": 1797949514.3835542,
+  "sec-0001493152-26-057791": 1797949514.3835542,
+  "sec-0000933267-26-000113": 1797949514.3835542
  },
  "caps": {
   "SXTP": {
@@ -1246,12 +1277,12 @@
    "t": 1797545734.6510663
   },
   "QTEX": {
-   "cap": 0.052130728534707016,
+   "cap": 0.05290209181366153,
    "name": "Qtrex Quantum Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "IL",
    "industry": "Health Care",
-   "t": 1797285518.281215
+   "t": 1797949541.965695
   },
   "WRD": {
    "cap": 1.38361,
@@ -2170,12 +2201,12 @@
    "t": 1797262488.0977218
   },
   "RDY": {
-   "cap": 1183.590954657,
-   "name": "Dr Reddy's Laboratories Ltd",
+   "cap": 1155.360072385,
+   "name": "Dr. Reddy's Laboratories Limited",
    "exchange": "NATIONAL STOCK EXCHANGE OF INDIA",
    "country": "IN",
    "industry": "Pharmaceuticals",
-   "t": 1797249484.2272584
+   "t": 1797949543.1077933
   },
   "RDCM": {
    "cap": 0.2005037717319631,
@@ -9890,12 +9921,12 @@
    "t": 1797028049.4288902
   },
   "BGL": {
-   "cap": 0.002253634,
+   "cap": 0.0006398954198552224,
    "name": "Blue Gold Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "KY",
    "industry": "Metals & Mining",
-   "t": 1797028050.581572
+   "t": 1797949539.6560044
   },
   "KXIN": {
    "cap": 0.166172291,
@@ -15688,21 +15719,97 @@
    "country": "CL",
    "industry": "Media",
    "t": 1797946515.7698848
+  },
+  "EFOR": {
+   "cap": 1.5416609862276422,
+   "name": "Everforth, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1797949515.6456215
+  },
+  "FBIN": {
+   "cap": 5.390642376140155,
+   "name": "Fortune Brands Innovations, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Building",
+   "t": 1797949516.9339118
+  },
+  "FMC": {
+   "cap": 0.5926775695282556,
+   "name": "FMC Corp",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Chemicals",
+   "t": 1797949518.0762951
+  },
+  "SLSN": {
+   "cap": 0.1236323342987805,
+   "name": "Solesence Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Chemicals",
+   "t": 1797949519.3695736
+  },
+  "SOC": {
+   "cap": 0.09606608864708185,
+   "name": "Sable Offshore Corp.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1797949520.6630092
+  },
+  "EWAV": {
+   "cap": 0.10387001700000001,
+   "name": "East West Ave Acquisition Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1797949521.8121018
+  },
+  "AIR": {
+   "cap": 4.497732154760025,
+   "name": "AAR CORP.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Aerospace & Defense",
+   "t": 1797949522.959029
+  },
+  "FUL": {
+   "cap": 2.518664359078999,
+   "name": "H.B. Fuller Company",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Chemicals",
+   "t": 1797949524.100692
+  },
+  "PAYX": {
+   "cap": 38.25366032104398,
+   "name": "Paychex, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Professional Services",
+   "t": 1797949525.2341528
+  },
+  "NXH": {
+   "cap": 0.12982030807874015,
+   "name": "Neighborhood Intelligence, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Retail",
+   "t": 1797949527.8442845
+  },
+  "ENRD": {
+   "cap": 0.047101936999999997,
+   "name": "Einride AB (publ)",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "SE",
+   "industry": "Road & Rail",
+   "t": 1797949540.812604
   }
  },
  "pending": [
-  {
-   "ticker": "SNY",
-   "cat": "6-K \ud83c\udfdb\ufe0f Contract / partnership",
-   "price": 51.56,
-   "t": 1797860619.8654776
-  },
-  {
-   "ticker": "NOK",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 8.35,
-   "t": 1797860628.9456973
-  },
   {
    "ticker": "AMGN",
    "cat": "SEC 1.01",
@@ -15816,6 +15923,12 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 8.32,
    "t": 1797940485.8686967
+  },
+  {
+   "ticker": "PAYX",
+   "cat": "SEC 2.02",
+   "price": 107.46,
+   "t": 1797949526.690021
   }
  ],
  "stats": {
@@ -15840,14 +15953,14 @@
    "up": 8
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 55,
-   "sum": 24.112172881153977,
-   "up": 26
+   "n": 56,
+   "sum": 24.351693839237793,
+   "up": 27
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
-   "n": 5,
-   "sum": -0.334265341351736,
-   "up": 2
+   "n": 6,
+   "sum": 1.0815608805256782,
+   "up": 3
   },
   "6-K \u2696\ufe0f Legal / government": {
    "n": 4,
@@ -15876,12 +15989,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "TRP",
-   "cat": "6-K \ud83c\udfdb\ufe0f Contract / partnership",
-   "t": 1796303940.4403322,
-   "headline": "6-K: \ud83c\udfdb\ufe0f Contract / partnership"
-  },
   {
    "ticker": "BSP",
    "cat": "6-K \ud83e\udd1d Deal / takeover",
@@ -17675,9 +17782,15 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1797940485.8686943,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "PAYX",
+   "cat": "SEC 2.02",
+   "t": 1797949526.6900191,
+   "headline": "8-K: \ud83d\udcca Earnings results"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797946521.1622477,
- "mx_turn": 495
+ "mx_last": 1797949545.446579,
+ "mx_turn": 496
 }
