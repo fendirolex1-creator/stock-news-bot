@@ -1,8 +1,5 @@
 {
  "sent": {
-  "mx-faceb73a-5f40-41d0-bf23-22e343f6857f": 1797679250.233441,
-  "news-8920294": 1797681053.4734576,
-  "news-8920293": 1797681053.4734576,
   "news-8920394": 1797682629.6000352,
   "news-8920393": 1797682629.6000352,
   "news-8920396": 1797682629.6000352,
@@ -689,7 +686,20 @@
   "sec-0001062993-26-006645": 1797938121.7764351,
   "sec-0001493152-26-057717": 1797938121.7764351,
   "sec-0001062993-26-006641": 1797938121.7764351,
-  "sec-0001279569-26-001170": 1797938121.7764351
+  "sec-0001279569-26-001170": 1797938121.7764351,
+  "news-8933636": 1797940467.2734113,
+  "news-8933635": 1797940467.2734113,
+  "news-8933736": 1797940467.2734113,
+  "sec-0001104659-26-139848": 1797940469.9200668,
+  "sec-0001193125-26-506097": 1797940469.9200668,
+  "sec-0001171843-26-008212": 1797940469.9200668,
+  "sec-0001193125-26-506101": 1797940469.9200668,
+  "sec-0001654954-26-010712": 1797940469.9200668,
+  "sec-0001213900-26-131630": 1797940469.9200668,
+  "sec-0001292814-26-005596": 1797940469.9200668,
+  "sec-0001493152-26-057760": 1797940469.9200668,
+  "sec-0001493152-26-057761": 1797940469.9200668,
+  "mx-8de5ae4d-4bc4-49c4-a72a-0beb0e72e173": 1797940488.5248575
  },
  "caps": {
   "SXTP": {
@@ -945,12 +955,12 @@
    "t": 1797289592.1096761
   },
   "JEM": {
-   "cap": 0.00041104395262267344,
+   "cap": 0.00028775648148148154,
    "name": "707 Cayman Holdings Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "HK",
    "industry": "Distributors",
-   "t": 1797268274.3032377
+   "t": 1797940488.3096957
   },
   "JBDI": {
    "cap": 0.022549469121338914,
@@ -2485,12 +2495,12 @@
    "t": 1797249496.916801
   },
   "LU": {
-   "cap": 0.65870494115493,
+   "cap": 0.6629862977347201,
    "name": "Lufax Holding Ltd",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "CN",
    "industry": "Financial Services",
-   "t": 1796386749.2402163
+   "t": 1797940482.7236247
   },
   "SSII": {
    "cap": 0.2908381031521739,
@@ -15563,27 +15573,25 @@
    "country": "CN",
    "industry": "Tobacco",
    "t": 1797938142.224782
+  },
+  "SKE": {
+   "cap": 5.174022042,
+   "name": "Skeena Resources Limited",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1797940481.4940953
+  },
+  "ROMA": {
+   "cap": 0.26148846943249426,
+   "name": "Roma Green Finance Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Commercial Services & Supplies",
+   "t": 1797940487.096328
   }
  },
  "pending": [
-  {
-   "ticker": "TRGP",
-   "cat": "SEC 1.01",
-   "price": 305.66,
-   "t": 1797851772.487619
-  },
-  {
-   "ticker": "SKHY",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 132.26,
-   "t": 1797851777.8588932
-  },
-  {
-   "ticker": "IBN",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 36.87,
-   "t": 1797851780.9461894
-  },
   {
    "ticker": "RDY",
    "cat": "6-K \u2696\ufe0f Legal / government",
@@ -15739,13 +15747,19 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 81.05,
    "t": 1797938141.070103
+  },
+  {
+   "ticker": "VLRS",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 8.32,
+   "t": 1797940485.8686967
   }
  ],
  "stats": {
   "SEC 1.01": {
-   "n": 38,
-   "sum": 42.17295279220418,
-   "up": 17
+   "n": 39,
+   "sum": 43.105361350733254,
+   "up": 18
   },
   "SEC 2.02": {
    "n": 38,
@@ -15763,8 +15777,8 @@
    "up": 8
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 50,
-   "sum": 22.538856687945685,
+   "n": 52,
+   "sum": 21.377737916169757,
    "up": 24
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
@@ -15799,12 +15813,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "BLSH",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "t": 1796303908.010528,
-   "headline": "6-K: \ud83e\udd1d Deal / takeover"
-  },
   {
    "ticker": "TRP",
    "cat": "6-K \ud83c\udfdb\ufe0f Contract / partnership",
@@ -17598,9 +17606,15 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1797938141.0701008,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "VLRS",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1797940485.8686943,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1797938142.2258396,
- "mx_turn": 492
+ "mx_last": 1797940488.3108811,
+ "mx_turn": 493
 }
