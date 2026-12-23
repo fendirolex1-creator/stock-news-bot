@@ -1,9 +1,5 @@
 {
  "sent": {
-  "news-8924815": 1797768442.0801864,
-  "news-8924817": 1797768442.0801864,
-  "news-8924816": 1797768442.0801864,
-  "mx-0372977c-053c-4a80-838c-bb6be4b5da47": 1797771061.3760655,
   "news-8925223": 1797773652.9000304,
   "news-8925122": 1797773652.9000304,
   "news-8925120": 1797773652.9000304,
@@ -1074,7 +1070,33 @@
   "sec-0001104659-26-140283": 1798027313.3830426,
   "sec-0001171843-26-008244": 1798027313.3830426,
   "sec-0001205613-26-000093": 1798027313.3830426,
-  "mx-45a70ee9-8448-4bc0-ae52-4fe8d21a833a": 1798027325.5388145
+  "mx-45a70ee9-8448-4bc0-ae52-4fe8d21a833a": 1798027325.5388145,
+  "news-8938597": 1798030303.594814,
+  "news-8938593": 1798030303.594814,
+  "news-8938587": 1798030303.594814,
+  "news-8938588": 1798030303.594814,
+  "news-8938592": 1798030303.594814,
+  "news-8938590": 1798030303.594814,
+  "news-8938485": 1798030303.594814,
+  "news-8938487": 1798030303.594814,
+  "news-8938488": 1798030303.594814,
+  "news-8938598": 1798030303.594814,
+  "news-8938486": 1798030303.594814,
+  "news-8938594": 1798030303.594814,
+  "news-8938591": 1798030303.594814,
+  "news-8938596": 1798030303.594814,
+  "sec-0001104659-26-140295": 1798030305.9429426,
+  "sec-0001104659-26-140294": 1798030305.9429426,
+  "sec-0001493152-26-057990": 1798030305.9429426,
+  "sec-0001213900-26-132110": 1798030305.9429426,
+  "sec-0001292814-26-005606": 1798030305.9429426,
+  "sec-0001213900-26-132122": 1798030305.9429426,
+  "sec-0001213900-26-132119": 1798030305.9429426,
+  "sec-0000950103-26-019699": 1798030305.9429426,
+  "sec-0001213900-26-132115": 1798030305.9429426,
+  "sec-0001292814-26-005602": 1798030305.9429426,
+  "sec-0001493152-26-057989": 1798030305.9429426,
+  "mx-6ae85df9-bd73-42fa-8b01-742450f062e0": 1798030319.7269359
  },
  "caps": {
   "SXTP": {
@@ -2738,12 +2760,12 @@
    "t": 1798025169.4772785
   },
   "SAN": {
-   "cap": 151.818283848,
-   "name": "Banco Santander SA",
+   "cap": 150.091442487,
+   "name": "Banco Santander S.A.",
    "exchange": "BOLSA DE MADRID",
    "country": "ES",
    "industry": "Banking",
-   "t": 1797347223.7469428
+   "t": 1798030313.7215142
   },
   "BTE": {
    "cap": 3.625823988,
@@ -8770,12 +8792,12 @@
    "t": 1796939586.135496
   },
   "ALLR": {
-   "cap": 0.0064500344013490715,
+   "cap": 0.0038729529999999997,
    "name": "Allarity Therapeutics Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Biotechnology",
-   "t": 1796939587.3398983
+   "t": 1798030308.5208821
   },
   "CAR": {
    "cap": 4.871319093691967,
@@ -16680,6 +16702,38 @@
    "country": "CA",
    "industry": "Utilities",
    "t": 1798027317.3189218
+  },
+  "TONT": {
+   "cap": 0.154481591,
+   "name": "Graf Global Corp",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1798030307.380596
+  },
+  "UK": {
+   "cap": 0.00108,
+   "name": "Ucommune International Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Real Estate",
+   "t": 1798030312.5881479
+  },
+  "ANGH": {
+   "cap": 0.031726828,
+   "name": "Anghami Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "AE",
+   "industry": "Media",
+   "t": 1798030316.6543689
+  },
+  "GUNN": {
+   "cap": 0.14679034100000002,
+   "name": "Gunnison Copper Corp.",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1798030319.5926242
   }
  },
  "pending": [
@@ -16736,6 +16790,24 @@
    "cat": "6-K \ud83d\udcb0 Buyback / split",
    "price": 38.77,
    "t": 1798027323.3741262
+  },
+  {
+   "ticker": "PBR",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 16.58,
+   "t": 1798030311.4499147
+  },
+  {
+   "ticker": "SAN",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 11.28,
+   "t": 1798030315.5180857
+  },
+  {
+   "ticker": "BSBR",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 4.76,
+   "t": 1798030318.454564
   }
  ],
  "stats": {
@@ -16796,24 +16868,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "IOT",
-   "cat": "SEC 2.02",
-   "t": 1796334207.8458843,
-   "headline": "8-K: \ud83d\udcca Earnings results"
-  },
-  {
-   "ticker": "GWRE",
-   "cat": "SEC 2.02",
-   "t": 1796334212.252185,
-   "headline": "8-K: \ud83d\udcca Earnings results"
-  },
-  {
-   "ticker": "CTAS",
-   "cat": "SEC 5.02",
-   "t": 1796334216.8208551,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
   {
    "ticker": "ULTA",
    "cat": "SEC 2.02",
@@ -18595,9 +18649,27 @@
    "cat": "6-K \ud83d\udcb0 Buyback / split",
    "t": 1798027323.374124,
    "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "PBR",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798030311.4499118,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "SAN",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798030315.5180829,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "BSBR",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798030318.4545622,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798027324.1634068,
- "mx_turn": 526
+ "mx_last": 1798030319.5937,
+ "mx_turn": 527
 }
