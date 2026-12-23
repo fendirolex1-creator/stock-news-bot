@@ -1025,7 +1025,44 @@
   "news-8938076": 1798020123.2129297,
   "mx-46b70aee-fa74-4fb6-ae7a-ec5f21c14ae7": 1798020129.8970225,
   "news-8938078": 1798022756.873616,
-  "news-8938079": 1798022756.873616
+  "news-8938079": 1798022756.873616,
+  "news-8938281": 1798025132.77946,
+  "sec-0001575872-26-000849": 1798025135.639714,
+  "sec-0001104659-26-140241": 1798025135.639714,
+  "sec-0001437749-26-040629": 1798025135.639714,
+  "sec-0001831481-26-000132": 1798025135.639714,
+  "sec-0001564708-26-000288": 1798025135.639714,
+  "sec-0001185185-26-006205": 1798025135.639714,
+  "sec-0001493152-26-057958": 1798025135.639714,
+  "sec-0001193125-26-507104": 1798025135.639714,
+  "sec-0001437749-26-040619": 1798025135.639714,
+  "sec-0001812477-26-000059": 1798025135.639714,
+  "sec-0001493152-26-057943": 1798025135.639714,
+  "sec-0001654954-26-010799": 1798025135.639714,
+  "sec-0001959455-26-000148": 1798025135.639714,
+  "sec-0001171843-26-008243": 1798025135.639714,
+  "sec-0001171843-26-008242": 1798025135.639714,
+  "sec-0001493152-26-057979": 1798025135.639714,
+  "sec-0001104659-26-140266": 1798025135.639714,
+  "sec-0001213900-26-132092": 1798025135.639714,
+  "sec-0001493152-26-057976": 1798025135.639714,
+  "sec-0001493152-26-057974": 1798025135.639714,
+  "sec-0001193125-26-507315": 1798025135.639714,
+  "sec-0001104659-26-140254": 1798025135.639714,
+  "sec-0000950103-26-019698": 1798025135.639714,
+  "sec-0001178913-26-005860": 1798025135.639714,
+  "sec-0001178913-26-005858": 1798025135.639714,
+  "sec-0001213900-26-132086": 1798025135.639714,
+  "sec-0000950103-26-019697": 1798025135.639714,
+  "sec-0001178913-26-005856": 1798025135.639714,
+  "sec-0001193125-26-507306": 1798025135.639714,
+  "sec-0001140361-26-049306": 1798025135.639714,
+  "sec-0001193125-26-507305": 1798025135.639714,
+  "sec-0001046179-26-000884": 1798025135.639714,
+  "sec-0001062993-26-006668": 1798025135.639714,
+  "sec-0000931427-26-000020": 1798025135.639714,
+  "sec-0001171843-26-008235": 1798025135.639714,
+  "sec-0001176256-26-000106": 1798025135.639714
  },
  "caps": {
   "SXTP": {
@@ -2681,12 +2718,12 @@
    "t": 1796382960.2047718
   },
   "NTES": {
-   "cap": 67.7925067263065,
+   "cap": 68.35114701452352,
    "name": "NetEase, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
-   "country": "CN",
+   "country": "HK",
    "industry": "Media",
-   "t": 1796988711.6251953
+   "t": 1798025169.4772785
   },
   "SAN": {
    "cap": 151.818283848,
@@ -3505,12 +3542,12 @@
    "t": 1797592011.0578296
   },
   "TGS": {
-   "cap": 2714.38315,
+   "cap": 2841.43123,
    "name": "Transportadora de Gas del Sur SA",
    "exchange": "BOLSA DE COMERCIO DE BUENOS AIRES",
    "country": "AR",
    "industry": "Energy",
-   "t": 1796419255.9587626
+   "t": 1798025187.4563754
   },
   "BMY": {
    "cap": 129.04314127373812,
@@ -7073,12 +7110,12 @@
    "t": 1796826150.2873418
   },
   "MICC": {
-   "cap": 11.291294252,
-   "name": "Magnum Ice Cream Company NV",
+   "cap": 11.438236456,
+   "name": "The Magnum Ice Cream Company N.V.",
    "exchange": "NYSE EURONEXT - EURONEXT AMSTERDAM",
    "country": "NL",
    "industry": "Food Products",
-   "t": 1796826151.5012934
+   "t": 1798025160.6091595
   },
   "CSANY": {
    "cap": 14.686689111,
@@ -7761,12 +7798,12 @@
    "t": 1796856818.2896912
   },
   "LKFT": {
-   "cap": 2.359115122,
-   "name": "Galapagos NV",
+   "cap": 2.103434538,
+   "name": "Lakefront Biotherapeutics NV",
    "exchange": "NYSE EURONEXT - EURONEXT AMSTERDAM",
    "country": "BE",
    "industry": "Biotechnology",
-   "t": 1796856819.5907645
+   "t": 1798025189.192445
   },
   "ASND": {
    "cap": 18.07213561830035,
@@ -7873,12 +7910,12 @@
    "t": 1796902119.788012
   },
   "TSM": {
-   "cap": 55235.933789062,
-   "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+   "cap": 56921.537402344,
+   "name": "Taiwan Semiconductor Manufacturing Company Limited",
    "exchange": "TAIWAN STOCK EXCHANGE",
    "country": "TW",
    "industry": "Semiconductors",
-   "t": 1796902121.0283241
+   "t": 1798025181.4901032
   },
   "MESO": {
    "cap": 2.360624479,
@@ -7905,12 +7942,12 @@
    "t": 1796902124.8016386
   },
   "IMOS": {
-   "cap": 49.034808935,
+   "cap": 45.653101125,
    "name": "ChipMOS Technologies Inc",
    "exchange": "TAIWAN STOCK EXCHANGE",
    "country": "TW",
    "industry": "Semiconductors",
-   "t": 1796902125.9358582
+   "t": 1798025166.0144222
   },
   "YI": {
    "cap": 0.01481,
@@ -7921,20 +7958,20 @@
    "t": 1796902127.6234279
   },
   "HSHP": {
-   "cap": 7.950888828579887,
+   "cap": 7.906294851110448,
    "name": "Himalaya Shipping Ltd",
    "exchange": "OSLO BORS ASA",
    "country": "BM",
    "industry": "Marine",
-   "t": 1796902131.3245413
+   "t": 1798025158.0359056
   },
   "HMC": {
-   "cap": 7203.16657605,
-   "name": "Honda Motor Co Ltd",
+   "cap": 7193.435197266001,
+   "name": "HONDA MOTOR CO., LTD.",
    "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
    "country": "JP",
    "industry": "Automobiles",
-   "t": 1796902132.4542897
+   "t": 1798025176.4623446
   },
   "NVGS": {
    "cap": 1.1547294591041668,
@@ -8081,12 +8118,12 @@
    "t": 1797856929.1158333
   },
   "IAG": {
-   "cap": 14.722866058,
+   "cap": 13.815401490000001,
    "name": "IAMGOLD Corp",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Metals & Mining",
-   "t": 1796907688.4130416
+   "t": 1798025184.9491599
   },
   "KSPI": {
    "cap": 16.874991431900746,
@@ -8257,12 +8294,12 @@
    "t": 1796914464.4492767
   },
   "AIIO": {
-   "cap": 0.07529562079357797,
+   "cap": 0.08549879099999999,
    "name": "Robo.ai Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "AE",
    "industry": "Automobiles",
-   "t": 1796914465.6489818
+   "t": 1798025163.5650797
   },
   "AZ": {
    "cap": 0.2547979076146789,
@@ -16511,21 +16548,113 @@
    "country": "US",
    "industry": "Biotechnology",
    "t": 1797980437.6224413
+  },
+  "AMSS": {
+   "cap": 0.0014886379999999998,
+   "name": "Amass Brands Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Beverages",
+   "t": 1798025146.3410175
+  },
+  "CLNN": {
+   "cap": 0.072576882,
+   "name": "Clene Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1798025147.5708544
+  },
+  "SNAL": {
+   "cap": 0.016227763,
+   "name": "Snail Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Media",
+   "t": 1798025148.7911654
+  },
+  "LUNR": {
+   "cap": 2.603234677,
+   "name": "Intuitive Machines Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Aerospace & Defense",
+   "t": 1798025150.0195494
+  },
+  "KEEL": {
+   "cap": 0.874305624,
+   "name": "Keel Infrastructure Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1798025151.240101
+  },
+  "AMZE": {
+   "cap": 0.00017999999999999998,
+   "name": "Amaze Holdings Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Beverages",
+   "t": 1798025152.4648328
+  },
+  "IE": {
+   "cap": 0.861984079,
+   "name": "Ivanhoe Electric Inc.",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1798025153.6883721
+  },
+  "AUGO": {
+   "cap": 5.633368388,
+   "name": "Aura Minerals Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1798025159.391971
+  },
+  "JF": {
+   "cap": 0.018970015,
+   "name": "J and Friends Holdings Limited",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Financial Services",
+   "t": 1798025162.3272686
+  },
+  "MWG": {
+   "cap": 0.006484093,
+   "name": "Multi Ways Holdings Ltd",
+   "exchange": "NYSE MKT LLC",
+   "country": "SG",
+   "industry": "Trading Companies & Distributors",
+   "t": 1798025164.78793
+  },
+  "GSUN": {
+   "cap": 0.0011493089999999998,
+   "name": "Golden Sun Technology Group Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Diversified Consumer Services",
+   "t": 1798025174.3101292
+  },
+  "WTF": {
+   "cap": 0.019989999999999997,
+   "name": "Waton Financial Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Financial Services",
+   "t": 1798025178.1533606
+  },
+  "WDS": {
+   "cap": 61.08235,
+   "name": "Woodside Energy Group Ltd",
+   "exchange": "ASX - ALL MARKETS",
+   "country": "AU",
+   "industry": "Energy",
+   "t": 1798025179.3658245
   }
  },
  "pending": [
-  {
-   "ticker": "ING",
-   "cat": "6-K \ud83d\udcb0 Buyback / split",
-   "price": 28.73,
-   "t": 1797938134.0548851
-  },
-  {
-   "ticker": "ENLT",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 81.05,
-   "t": 1797938141.070103
-  },
   {
    "ticker": "VLRS",
    "cat": "6-K \ud83e\udd1d Deal / takeover",
@@ -16561,6 +16690,18 @@
    "cat": "SEC 5.02",
    "price": 182.85,
    "t": 1797978566.2275634
+  },
+  {
+   "ticker": "IMOS",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 37.885,
+   "t": 1798025168.2610836
+  },
+  {
+   "ticker": "TSM",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 347.09,
+   "t": 1798025183.715275
   }
  ],
  "stats": {
@@ -16580,13 +16721,13 @@
    "up": 34
   },
   "6-K \ud83d\udcb0 Buyback / split": {
-   "n": 24,
-   "sum": -2.3483801571713947,
-   "up": 10
+   "n": 25,
+   "sum": -1.513016425880056,
+   "up": 11
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 59,
-   "sum": 18.877849691688038,
+   "n": 60,
+   "sum": 18.59407424443325,
    "up": 28
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
@@ -16621,18 +16762,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "COO",
-   "cat": "SEC 2.02",
-   "t": 1796334186.6174183,
-   "headline": "8-K: \ud83d\udcca Earnings results"
-  },
-  {
-   "ticker": "DIS",
-   "cat": "SEC 5.02",
-   "t": 1796334191.1582453,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
   {
    "ticker": "DIS",
    "cat": "SEC 5.02",
@@ -18420,9 +18549,21 @@
    "cat": "SEC 5.02",
    "t": 1797978566.227561,
    "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "IMOS",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798025168.2610815,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "TSM",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798025183.715273,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798022759.5260646,
- "mx_turn": 524
+ "mx_last": 1798025189.1937346,
+ "mx_turn": 525
 }
