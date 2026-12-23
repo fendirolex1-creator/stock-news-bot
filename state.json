@@ -1062,7 +1062,19 @@
   "sec-0001062993-26-006668": 1798025135.639714,
   "sec-0000931427-26-000020": 1798025135.639714,
   "sec-0001171843-26-008235": 1798025135.639714,
-  "sec-0001176256-26-000106": 1798025135.639714
+  "sec-0001176256-26-000106": 1798025135.639714,
+  "news-8938384": 1798027310.4968586,
+  "news-8938383": 1798027310.4968586,
+  "news-8938484": 1798027310.4968586,
+  "sec-0001104659-26-140285": 1798027313.3830426,
+  "sec-0000739421-26-000109": 1798027313.3830426,
+  "sec-0001193125-26-507357": 1798027313.3830426,
+  "sec-0001062993-26-006672": 1798027313.3830426,
+  "sec-0001193125-26-507362": 1798027313.3830426,
+  "sec-0001104659-26-140283": 1798027313.3830426,
+  "sec-0001171843-26-008244": 1798027313.3830426,
+  "sec-0001205613-26-000093": 1798027313.3830426,
+  "mx-45a70ee9-8448-4bc0-ae52-4fe8d21a833a": 1798027325.5388145
  },
  "caps": {
   "SXTP": {
@@ -1382,12 +1394,12 @@
    "t": 1797594112.810865
   },
   "NVO": {
-   "cap": 1268.6820114299999,
+   "cap": 1195.0966577089998,
    "name": "Novo Nordisk A/S",
    "exchange": "OMX NORDIC EXCHANGE COPENHAGEN A/S",
    "country": "DK",
    "industry": "Pharmaceuticals",
-   "t": 1797335906.3668933
+   "t": 1798027321.06085
   },
   "SHG": {
    "cap": 41841.786373901,
@@ -16652,15 +16664,25 @@
    "country": "AU",
    "industry": "Energy",
    "t": 1798025179.3658245
+  },
+  "CHH": {
+   "cap": 5.1126971160000005,
+   "name": "Choice Hotels International, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1798027314.705996
+  },
+  "EMA": {
+   "cap": 22.536728637,
+   "name": "Emera Inc",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Utilities",
+   "t": 1798027317.3189218
   }
  },
  "pending": [
-  {
-   "ticker": "VLRS",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 8.32,
-   "t": 1797940485.8686967
-  },
   {
    "ticker": "PAYX",
    "cat": "SEC 2.02",
@@ -16702,6 +16724,18 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 347.09,
    "t": 1798025183.715275
+  },
+  {
+   "ticker": "EMA",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 51.35,
+   "t": 1798027319.866449
+  },
+  {
+   "ticker": "NVO",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 38.77,
+   "t": 1798027323.3741262
   }
  ],
  "stats": {
@@ -16726,8 +16760,8 @@
    "up": 11
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 60,
-   "sum": 18.59407424443325,
+   "n": 61,
+   "sum": 16.911381936740938,
    "up": 28
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
@@ -16762,18 +16796,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "DIS",
-   "cat": "SEC 5.02",
-   "t": 1796334192.653766,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
-  {
-   "ticker": "CP",
-   "cat": "SEC 1.01",
-   "t": 1796334199.8155138,
-   "headline": "8-K: \ud83e\udd1d Major agreement signed"
-  },
   {
    "ticker": "IOT",
    "cat": "SEC 2.02",
@@ -18561,9 +18583,21 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1798025183.715273,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "EMA",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798027319.8664474,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "NVO",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1798027323.374124,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798025189.1937346,
- "mx_turn": 525
+ "mx_last": 1798027324.1634068,
+ "mx_turn": 526
 }
