@@ -1144,7 +1144,19 @@
   "sec-0001193125-26-507718": 1798039287.1922672,
   "sec-0001493152-26-058025": 1798039287.1922672,
   "sec-0001829126-26-013757": 1798039287.1922672,
-  "sec-0000950103-26-019702": 1798039287.1922672
+  "sec-0000950103-26-019702": 1798039287.1922672,
+  "news-8939223": 1798042045.8834884,
+  "news-8939324": 1798042045.8834884,
+  "news-8939325": 1798042045.8834884,
+  "sec-0000930413-26-003701": 1798042048.5826561,
+  "sec-0000930413-26-003700": 1798042048.5826561,
+  "sec-0001171843-26-008254": 1798042048.5826561,
+  "sec-0000950103-26-019706": 1798042048.5826561,
+  "sec-0001062993-26-006675": 1798042048.5826561,
+  "sec-0001493152-26-058030": 1798042048.5826561,
+  "sec-0001171843-26-008253": 1798042048.5826561,
+  "mx-57b0daa3-f244-409f-82b5-f2639da61f8d": 1798042060.6541612,
+  "mx-34a0f9a8-847b-48f6-b65f-5105cc669804": 1798042060.6548884
  },
  "caps": {
   "SXTP": {
@@ -1320,12 +1332,12 @@
    "t": 1798033555.8048663
   },
   "OPTH": {
-   "cap": 0.019181655,
+   "cap": 0.026568023,
    "name": "Optimi Health Corp",
    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
    "country": "CA",
-   "industry": "N/A",
-   "t": 1796649154.443452
+   "industry": "Pharmaceuticals",
+   "t": 1798042060.0325902
   },
   "ELBM": {
    "cap": 0.051907038,
@@ -1424,12 +1436,12 @@
    "t": 1796303860.9433134
   },
   "CUVL": {
-   "cap": 0.431160049,
+   "cap": 0.27868893100000003,
    "name": "Clinuvel Pharmaceuticals Ltd",
    "exchange": "ASX - ALL MARKETS",
    "country": "AU",
    "industry": "Biotechnology",
-   "t": 1797420638.3036442
+   "t": 1798042058.8722935
   },
   "BHP": {
    "cap": 282.895723016,
@@ -16858,6 +16870,14 @@
    "country": "CN",
    "industry": "Retail",
    "t": 1798036383.1613712
+  },
+  "SA": {
+   "cap": 3.386141669,
+   "name": "Seabridge Gold Inc.",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1798042057.721442
   }
  },
  "pending": [
@@ -16932,6 +16952,18 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 11.34,
    "t": 1798039299.1977074
+  },
+  {
+   "ticker": "BIP",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 49.98,
+   "t": 1798042054.4568572
+  },
+  {
+   "ticker": "SAN",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 11.32,
+   "t": 1798042056.549723
   }
  ],
  "stats": {
@@ -16992,18 +17024,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "DOCU",
-   "cat": "SEC 2.02",
-   "t": 1796334229.4523218,
-   "headline": "8-K: \ud83d\udcca Earnings results"
-  },
-  {
-   "ticker": "AMCR",
-   "cat": "SEC 1.01",
-   "t": 1796334232.4935305,
-   "headline": "8-K: \ud83e\udd1d Major agreement signed"
-  },
   {
    "ticker": "VEEV",
    "cat": "SEC 2.02",
@@ -18791,9 +18811,21 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1798039299.197706,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "BIP",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798042054.456855,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "SAN",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798042056.5497205,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798039299.199044,
- "mx_turn": 530
+ "mx_last": 1798042060.0341806,
+ "mx_turn": 531
 }
