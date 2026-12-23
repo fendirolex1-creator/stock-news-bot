@@ -1273,7 +1273,63 @@
   "sec-0001213900-26-132446": 1798060967.7688196,
   "sec-0001213900-26-132448": 1798060967.7688196,
   "sec-0001213900-26-132447": 1798060967.7688196,
-  "sec-0001185185-26-006223": 1798060967.7688196
+  "sec-0001185185-26-006223": 1798060967.7688196,
+  "news-8940359": 1798063076.9446168,
+  "sec-0001104659-26-140649": 1798063079.7238739,
+  "sec-0001493152-26-058190": 1798063079.7238739,
+  "sec-0001193125-26-508733": 1798063079.7238739,
+  "sec-0001213900-26-132554": 1798063079.7238739,
+  "sec-0001193125-26-508729": 1798063079.7238739,
+  "sec-0001140361-26-049464": 1798063079.7238739,
+  "sec-0001174922-26-000083": 1798063079.7238739,
+  "sec-0001493152-26-058176": 1798063079.7238739,
+  "sec-0001437749-26-040679": 1798063079.7238739,
+  "sec-0001726978-26-000095": 1798063079.7238739,
+  "sec-0002082557-26-000085": 1798063079.7238739,
+  "sec-0002082559-26-000110": 1798063079.7238739,
+  "sec-0001930087-26-000142": 1798063079.7238739,
+  "sec-0001140361-26-049457": 1798063079.7238739,
+  "sec-0001213900-26-132538": 1798063079.7238739,
+  "sec-0001493152-26-058174": 1798063079.7238739,
+  "sec-0001628280-26-081155": 1798063079.7238739,
+  "sec-0001628280-26-081156": 1798063079.7238739,
+  "sec-0001213900-26-132535": 1798063079.7238739,
+  "sec-0002023658-26-000008": 1798063079.7238739,
+  "sec-0001754195-26-000103": 1798063079.7238739,
+  "sec-0001213900-26-132529": 1798063079.7238739,
+  "sec-0001477932-26-007708": 1798063079.7238739,
+  "sec-0001865200-26-000129": 1798063079.7238739,
+  "sec-0001493152-26-058170": 1798063079.7238739,
+  "sec-0001493152-26-058169": 1798063079.7238739,
+  "sec-0001493152-26-058168": 1798063079.7238739,
+  "sec-0001493152-26-058166": 1798063079.7238739,
+  "sec-0001493152-26-058167": 1798063079.7238739,
+  "sec-0001493152-26-058165": 1798063079.7238739,
+  "sec-0001437749-26-040677": 1798063079.7238739,
+  "sec-0001829126-26-013781": 1798063079.7238739,
+  "sec-0001104659-26-140630": 1798063079.7238739,
+  "sec-0001171843-26-008261": 1798063079.7238739,
+  "sec-0001193125-26-508648": 1798063079.7238739,
+  "sec-0001193125-26-508646": 1798063079.7238739,
+  "sec-0001213900-26-132512": 1798063079.7238739,
+  "sec-0001539497-26-003416": 1798063079.7238739,
+  "sec-0001193125-26-508627": 1798063079.7238739,
+  "sec-0001437749-26-040676": 1798063079.7238739,
+  "sec-0001062993-26-006683": 1798063079.7238739,
+  "sec-0001213900-26-132548": 1798063079.7238739,
+  "sec-0001213900-26-132546": 1798063079.7238739,
+  "sec-0001104659-26-140644": 1798063079.7238739,
+  "sec-0001104659-26-140640": 1798063079.7238739,
+  "sec-0001104659-26-140639": 1798063079.7238739,
+  "sec-0001193125-26-508665": 1798063079.7238739,
+  "sec-0001213900-26-132526": 1798063079.7238739,
+  "sec-0001493152-26-058164": 1798063079.7238739,
+  "sec-0001104659-26-140629": 1798063079.7238739,
+  "sec-0001213900-26-132523": 1798063079.7238739,
+  "sec-0000950103-26-019753": 1798063079.7238739,
+  "sec-0001104659-26-140625": 1798063079.7238739,
+  "sec-0001213900-26-132509": 1798063079.7238739,
+  "sec-0001104659-26-140624": 1798063079.7238739
  },
  "caps": {
   "SXTP": {
@@ -1337,8 +1393,12 @@
    "t": 1797547560.1943283
   },
   "NCPL": {
-   "cap": 0.008971914266129031,
-   "t": 1796303790.5946946
+   "cap": 0.003242013,
+   "name": "Netcapital Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1798063086.0329416
   },
   "WW": {
    "cap": 0.14898,
@@ -4845,12 +4905,12 @@
    "t": 1798061043.4888945
   },
   "STKE": {
-   "cap": 0.041856088,
+   "cap": 0.036722796,
    "name": "Sol Strategies Inc",
    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
    "country": "CA",
    "industry": "Financial Services",
-   "t": 1797347230.3303216
+   "t": 1798063104.8707538
   },
   "IMTE": {
    "cap": 0.000896072874251497,
@@ -7525,12 +7585,12 @@
    "t": 1796853221.9921284
   },
   "CLW": {
-   "cap": 0.27344068234007657,
+   "cap": 0.290389467,
    "name": "Clearwater Paper Corp",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Paper & Forest",
-   "t": 1796853223.2975743
+   "t": 1798063090.9618573
   },
   "NFG": {
    "cap": 7.077969674107726,
@@ -7837,20 +7897,20 @@
    "t": 1796853297.5119865
   },
   "BEPC": {
-   "cap": 5.134431755419671,
+   "cap": 5.484472417,
    "name": "Brhc Holdings Ltd",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Utilities",
-   "t": 1796853299.8148816
+   "t": 1798063118.4368324
   },
   "MI": {
-   "cap": 0.032059688364586544,
+   "cap": 0.024459404,
    "name": "Nft Ltd",
    "exchange": "NYSE MKT LLC",
    "country": "HK",
    "industry": "Media",
-   "t": 1796853300.9695494
+   "t": 1798063117.2073588
   },
   "TDTH": {
    "cap": 0.009774898,
@@ -7978,7 +8038,7 @@
    "exchange": "OTC MARKETS",
    "country": "US",
    "industry": "N/A",
-   "t": 1796856811.8028152
+   "t": 1798063082.3720446
   },
   "STSR": {
    "cap": 0.030449999999999998,
@@ -9725,12 +9785,12 @@
    "t": 1797618202.7738883
   },
   "NTZ": {
-   "cap": 0.011009999999999999,
+   "cap": 0.007710226,
    "name": "Natuzzi SpA",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "IT",
    "industry": "Consumer products",
-   "t": 1797010701.958991
+   "t": 1798063111.6049662
   },
   "ABVEF": {
    "cap": null,
@@ -10410,7 +10470,7 @@
    "exchange": "TEL AVIV STOCK EXCHANGE",
    "country": "IL",
    "industry": "Electrical Equipment",
-   "t": 1797028044.8257077
+   "t": 1798063106.094428
   },
   "GORO": {
    "cap": 0.4404105677384616,
@@ -17299,6 +17359,182 @@
    "country": "GB",
    "industry": "Technology",
    "t": 1798061044.6339424
+  },
+  "RILY": {
+   "cap": 0.102107371,
+   "name": "BRC Group Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1798063081.1499233
+  },
+  "JEF": {
+   "cap": 9.701246059999999,
+   "name": "Jefferies Financial Group Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1798063083.5966825
+  },
+  "WYNN": {
+   "cap": 8.38565,
+   "name": "Wynn Resorts, Limited",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1798063084.817017
+  },
+  "GTN": {
+   "cap": 0.7871654650000001,
+   "name": "Gray Media Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Media",
+   "t": 1798063087.2780626
+  },
+  "GSHD": {
+   "cap": 1.430931814,
+   "name": "Goosehead Insurance, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Insurance",
+   "t": 1798063088.4965854
+  },
+  "AVTR": {
+   "cap": 9.51372472,
+   "name": "Avantor, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Life Sciences Tools & Services",
+   "t": 1798063089.731449
+  },
+  "BCAX": {
+   "cap": 0.639308664,
+   "name": "Bicara Therapeutics Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1798063092.203601
+  },
+  "TRLV": {
+   "cap": 1.63891856,
+   "name": "Trulieve Cannabis Corp ( Delaware )",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1798063093.4260542
+  },
+  "UPXI": {
+   "cap": 0.02807,
+   "name": "Upexi, Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Consumer products",
+   "t": 1798063094.657903
+  },
+  "ANGX": {
+   "cap": 1.053274324,
+   "name": "Angel Studios, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Media",
+   "t": 1798063095.872842
+  },
+  "XAIR": {
+   "cap": 0.0033,
+   "name": "Beyond Air Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1798063097.085529
+  },
+  "ELTP": {
+   "cap": 0.290405021,
+   "name": "Elite Pharmaceuticals, Inc.",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1798063098.3112988
+  },
+  "SLND": {
+   "cap": 0.024504557,
+   "name": "Southland Holdings Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Construction",
+   "t": 1798063099.5529711
+  },
+  "RWT": {
+   "cap": 0.292741694,
+   "name": "Redwood Trust, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Real Estate",
+   "t": 1798063100.7765965
+  },
+  "LFST": {
+   "cap": 5.747759788000001,
+   "name": "LifeStance Health Group, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1798063101.996307
+  },
+  "FTH": {
+   "cap": 0.198998368,
+   "name": "Faeth Therapeutics, Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1798063103.2238498
+  },
+  "QH": {
+   "cap": 0.009616663000000001,
+   "name": "Quhuo Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Commercial Services & Supplies",
+   "t": 1798063107.3232238
+  },
+  "BIOX": {
+   "cap": 0.010146726,
+   "name": "Bioceres Crop Solutions Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "AR",
+   "industry": "Chemicals",
+   "t": 1798063108.5416677
+  },
+  "ECO": {
+   "cap": 3.224364022,
+   "name": "Okeanis Eco Tankers Corp",
+   "exchange": "OSLO BORS ASA",
+   "country": "GR",
+   "industry": "Energy",
+   "t": 1798063109.7689247
+  },
+  "GOW": {
+   "cap": 0.010862724,
+   "name": "GOWell Energy Technology",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "SG",
+   "industry": "Trading Companies & Distributors",
+   "t": 1798063112.8332145
+  },
+  "GMEX": {
+   "cap": 0.00036093700000000003,
+   "name": "GMEX Robotics Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "AU",
+   "industry": "Retail",
+   "t": 1798063114.0691319
+  },
+  "GMM": {
+   "cap": 0.057317877,
+   "name": "Global Mofy AI Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Media",
+   "t": 1798063115.2921674
   }
  },
  "pending": [
@@ -19283,6 +19519,6 @@
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798061045.7703485,
- "mx_turn": 539
+ "mx_last": 1798063118.437942,
+ "mx_turn": 540
 }
