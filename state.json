@@ -1329,7 +1329,64 @@
   "sec-0000950103-26-019753": 1798063079.7238739,
   "sec-0001104659-26-140625": 1798063079.7238739,
   "sec-0001213900-26-132509": 1798063079.7238739,
-  "sec-0001104659-26-140624": 1798063079.7238739
+  "sec-0001104659-26-140624": 1798063079.7238739,
+  "news-8940361": 1798064952.1838768,
+  "news-8940360": 1798064952.1838768,
+  "news-8940362": 1798064952.1838768,
+  "sec-0001140361-26-049478": 1798064955.5882573,
+  "sec-0001493152-26-058236": 1798064955.5882573,
+  "sec-0001493152-26-058235": 1798064955.5882573,
+  "sec-0001193125-26-508838": 1798064955.5882573,
+  "sec-0001193125-26-508834": 1798064955.5882573,
+  "sec-0001193125-26-508832": 1798064955.5882573,
+  "sec-0001193125-26-508828": 1798064955.5882573,
+  "sec-0001213900-26-132617": 1798064955.5882573,
+  "sec-0001213900-26-132618": 1798064955.5882573,
+  "sec-0001140361-26-049475": 1798064955.5882573,
+  "sec-0001437749-26-040702": 1798064955.5882573,
+  "sec-0001213900-26-132611": 1798064955.5882573,
+  "sec-0001437749-26-040700": 1798064955.5882573,
+  "sec-0001213900-26-132608": 1798064955.5882573,
+  "sec-0001193125-26-508813": 1798064955.5882573,
+  "sec-0001493152-26-058223": 1798064955.5882573,
+  "sec-0001726978-26-000103": 1798064955.5882573,
+  "sec-0001193125-26-508804": 1798064955.5882573,
+  "sec-0001213900-26-132594": 1798064955.5882573,
+  "sec-0001104659-26-140670": 1798064955.5882573,
+  "sec-0001104659-26-140668": 1798064955.5882573,
+  "sec-0001104659-26-140667": 1798064955.5882573,
+  "sec-0001493152-26-058209": 1798064955.5882573,
+  "sec-0001683168-26-009776": 1798064955.5882573,
+  "sec-0001654954-26-010822": 1798064955.5882573,
+  "sec-0001213900-26-132586": 1798064955.5882573,
+  "sec-0001437749-26-040687": 1798064955.5882573,
+  "sec-0001625278-26-000072": 1798064955.5882573,
+  "sec-0001213900-26-132575": 1798064955.5882573,
+  "sec-0001213900-26-132573": 1798064955.5882573,
+  "sec-0001326771-26-000211": 1798064955.5882573,
+  "sec-0001477932-26-007711": 1798064955.5882573,
+  "sec-0001552781-26-000587": 1798064955.5882573,
+  "sec-0001493152-26-058202": 1798064955.5882573,
+  "sec-0001493152-26-058201": 1798064955.5882573,
+  "sec-0001140361-26-049466": 1798064955.5882573,
+  "sec-0001193125-26-508758": 1798064955.5882573,
+  "sec-0001683168-26-009774": 1798064955.5882573,
+  "sec-0001193125-26-508751": 1798064955.5882573,
+  "sec-0001193125-26-508757": 1798064955.5882573,
+  "sec-0001628280-26-081173": 1798064955.5882573,
+  "sec-0000950157-26-001383": 1798064955.5882573,
+  "sec-0001213900-26-132621": 1798064955.5882573,
+  "sec-0001292814-26-005614": 1798064955.5882573,
+  "sec-0001140361-26-049472": 1798064955.5882573,
+  "sec-0001104659-26-140675": 1798064955.5882573,
+  "sec-0001104659-26-140674": 1798064955.5882573,
+  "sec-0001628280-26-081183": 1798064955.5882573,
+  "sec-0001213900-26-132595": 1798064955.5882573,
+  "sec-0001193125-26-508773": 1798064955.5882573,
+  "sec-0001213900-26-132571": 1798064955.5882573,
+  "sec-0001213900-26-132569": 1798064955.5882573,
+  "sec-0001213900-26-132570": 1798064955.5882573,
+  "sec-0001171843-26-008262": 1798064955.5882573
  },
  "caps": {
   "SXTP": {
@@ -2121,16 +2178,20 @@
    "t": 1796334177.9235678
   },
   "CTOR": {
-   "cap": 0.048601276143888886,
+   "cap": 0.059098871000000004,
    "name": "Citius Oncology Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Biotechnology",
-   "t": 1796853202.059554
+   "t": 1798064962.6936936
   },
   "CTXR": {
-   "cap": 0.015845622368861407,
-   "t": 1796334180.8563316
+   "cap": 0.014997339,
+   "name": "Citius Pharmaceuticals Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1798064963.8525472
   },
   "FTFT": {
    "cap": 0.025330211804195805,
@@ -4465,12 +4526,12 @@
    "t": 1796644909.3668792
   },
   "SUIG": {
-   "cap": 0.049107757,
+   "cap": 0.03963028,
    "name": "Sui Group Holdings Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Financial Services",
-   "t": 1796644910.5106323
+   "t": 1798064965.0198905
   },
   "OVV": {
    "cap": 16.719016084659284,
@@ -4545,12 +4606,12 @@
    "t": 1797255526.1605127
   },
   "ACB": {
-   "cap": 0.351078854,
-   "name": "Aurora Cannabis Inc",
+   "cap": 0.35699589200000004,
+   "name": "Aurora Cannabis Inc.",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Pharmaceuticals",
-   "t": 1797420656.5631862
+   "t": 1798064988.9633813
   },
   "KEP": {
    "cap": 17493.520370483,
@@ -5081,12 +5142,12 @@
    "t": 1796673835.6506705
   },
   "OGI": {
-   "cap": 0.11712468,
-   "name": "Organigram Global Inc",
+   "cap": 0.107246695,
+   "name": "Organigram Global Inc.",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Pharmaceuticals",
-   "t": 1797347218.9063673
+   "t": 1798064990.1152062
   },
   "GDC": {
    "cap": 0.003008655,
@@ -8289,12 +8350,12 @@
    "t": 1797856927.971454
   },
   "SID": {
-   "cap": 4.351658616,
+   "cap": 4.035174336,
    "name": "Companhia Siderurgica Nacional SA",
    "exchange": "B3 S.A.",
    "country": "BR",
    "industry": "Metals & Mining",
-   "t": 1796902139.834955
+   "t": 1798064987.7912123
   },
   "TXR": {
    "cap": null,
@@ -10161,12 +10222,12 @@
    "t": 1797027984.008928
   },
   "KAPA": {
-   "cap": 0.001675883,
+   "cap": 0.0008969620000000001,
    "name": "Kairos Pharma Ltd",
    "exchange": "NYSE MKT LLC",
    "country": "US",
    "industry": "Biotechnology",
-   "t": 1797027985.2261417
+   "t": 1798064959.2121644
   },
   "SEAT": {
    "cap": 0.0156975,
@@ -10241,12 +10302,12 @@
    "t": 1797027995.6868281
   },
   "RXST": {
-   "cap": 0.305244746,
+   "cap": 0.318242802,
    "name": "RxSight, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Health Care",
-   "t": 1797027996.8428023
+   "t": 1798064983.0190375
   },
   "FIZZ": {
    "cap": 3.708102211,
@@ -10385,12 +10446,12 @@
    "t": 1797028026.644346
   },
   "CLDI": {
-   "cap": 0.00211435,
+   "cap": 0.0035181680000000003,
    "name": "Calidi Biotherapeutics Inc",
    "exchange": "NYSE MKT LLC",
    "country": "US",
    "industry": "Biotechnology",
-   "t": 1797028027.814028
+   "t": 1798064979.2249656
   },
   "CLFD": {
    "cap": 0.355951303,
@@ -17535,15 +17596,153 @@
    "country": "CN",
    "industry": "Media",
    "t": 1798063115.2921674
+  },
+  "IONS": {
+   "cap": 4.496717422,
+   "name": "Ionis Pharmaceuticals, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1798064958.0447245
+  },
+  "CMRC": {
+   "cap": 0.276730855,
+   "name": "Commerce.com, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1798064960.3639166
+  },
+  "ALCO": {
+   "cap": 0.260197022,
+   "name": "Alico, Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Food Products",
+   "t": 1798064961.530258
+  },
+  "DJCO": {
+   "cap": 0.655105949,
+   "name": "Daily Journal Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1798064966.1658106
+  },
+  "ISPC": {
+   "cap": 0.001723017,
+   "name": "iSpecimen Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1798064967.3330579
+  },
+  "ZVIA": {
+   "cap": 0.06477,
+   "name": "Zevia PBC",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Beverages",
+   "t": 1798064968.5067968
+  },
+  "SLVM": {
+   "cap": 1.39154384,
+   "name": "Sylvamo Corp",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Paper & Forest",
+   "t": 1798064969.6667423
+  },
+  "CGC": {
+   "cap": 0.26671,
+   "name": "Canopy Growth Corporation",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Pharmaceuticals",
+   "t": 1798064970.8327706
+  },
+  "AR": {
+   "cap": 10.061774396999999,
+   "name": "Antero Resources Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1798064971.978652
+  },
+  "AM": {
+   "cap": 9.909819038,
+   "name": "Antero Midstream Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1798064974.5833545
+  },
+  "MINR": {
+   "cap": 0.000296307,
+   "name": "Minerva Gold Inc",
+   "exchange": "OTC MARKETS",
+   "country": "KZ",
+   "industry": "N/A",
+   "t": 1798064975.7281594
+  },
+  "NRDS": {
+   "cap": 0.5128798849999999,
+   "name": "Nerdwallet, Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1798064976.894155
+  },
+  "NMP": {
+   "cap": 0.16753,
+   "name": "NMP Acquisition Corp.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1798064978.0591433
+  },
+  "CHD": {
+   "cap": 26.043774811,
+   "name": "Church & Dwight Co., Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Consumer products",
+   "t": 1798064980.3803074
+  },
+  "WHD": {
+   "cap": 4.6376599999999994,
+   "name": "Cactus, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1798064984.1704564
+  },
+  "CABO": {
+   "cap": 0.017893386,
+   "name": "Cable One Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Media",
+   "t": 1798064985.3402987
+  },
+  "PMAX": {
+   "cap": 0.005129267,
+   "name": "Powell Max Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Financial Services",
+   "t": 1798064986.6445916
+  },
+  "AAUC": {
+   "cap": 4.309135011,
+   "name": "Allied Gold Corporation",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Metals & Mining",
+   "t": 1798064991.9034672
   }
  },
  "pending": [
-  {
-   "ticker": "MTZ",
-   "cat": "SEC 5.02",
-   "price": 182.85,
-   "t": 1797978566.2275634
-  },
   {
    "ticker": "IMOS",
    "cat": "6-K \ud83e\udd1d Deal / takeover",
@@ -17657,6 +17856,18 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 35.9,
    "t": 1798061038.9252393
+  },
+  {
+   "ticker": "AR",
+   "cat": "SEC 5.02",
+   "price": 34.06,
+   "t": 1798064973.4327273
+  },
+  {
+   "ticker": "CHD",
+   "cat": "SEC 5.02",
+   "price": 110.19,
+   "t": 1798064981.866372
   }
  ],
  "stats": {
@@ -17671,9 +17882,9 @@
    "up": 25
   },
   "SEC 5.02": {
-   "n": 127,
-   "sum": -68.3732632027207,
-   "up": 34
+   "n": 128,
+   "sum": -66.03801573211638,
+   "up": 35
   },
   "6-K \ud83d\udcb0 Buyback / split": {
    "n": 25,
@@ -17717,18 +17928,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "APD",
-   "cat": "SEC 5.02",
-   "t": 1796391725.769515,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
-  {
-   "ticker": "AMT",
-   "cat": "SEC 5.02",
-   "t": 1796391731.1333385,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
   {
    "ticker": "GGAL",
    "cat": "6-K \u2696\ufe0f Legal / government",
@@ -19516,9 +19715,21 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1798061038.9252372,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "AR",
+   "cat": "SEC 5.02",
+   "t": 1798064973.432725,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "CHD",
+   "cat": "SEC 5.02",
+   "t": 1798064981.8663697,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798063118.437942,
- "mx_turn": 540
+ "mx_last": 1798064991.904643,
+ "mx_turn": 541
 }
