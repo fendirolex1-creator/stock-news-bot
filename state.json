@@ -16778,12 +16778,6 @@
  },
  "pending": [
   {
-   "ticker": "E",
-   "cat": "6-K \ud83d\udcb0 Buyback / split",
-   "price": 52.33,
-   "t": 1798308700.2833023
-  },
-  {
    "ticker": "MT",
    "cat": "6-K \ud83d\udcb0 Buyback / split",
    "price": 61.62,
@@ -16837,7 +16831,7 @@
    "up": 39
   },
   "6-K \ud83d\udcb0 Buyback / split": {
-   "n": 29,
+   "n": 30,
    "sum": 1.0402422419941804,
    "up": 14
   },
@@ -18680,6 +18674,6 @@
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798393507.95625,
- "mx_turn": 682
+ "mx_last": 1798395179.5065897,
+ "mx_turn": 683
 }
