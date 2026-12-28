@@ -1,7 +1,5 @@
 {
  "sent": {
-  "news-8934575": 1798218949.7149882,
-  "news-8934576": 1798218949.7149882,
   "news-8948051": 1798222937.3889787,
   "news-8948353": 1798227889.5236442,
   "news-8948553": 1798232028.9876525,
@@ -601,7 +599,16 @@
   "sec-0001213900-26-132914": 1798477133.661907,
   "sec-0001637880-26-000060": 1798477133.661907,
   "sec-0001331451-26-000245": 1798477133.661907,
-  "sec-0001677703-26-000166": 1798477133.661907
+  "sec-0001677703-26-000166": 1798477133.661907,
+  "news-8961247": 1798479544.9898808,
+  "news-8961248": 1798479544.9898808,
+  "news-8961147": 1798479544.9898808,
+  "news-8961146": 1798479544.9898808,
+  "sec-0001331757-26-000229": 1798479549.0443888,
+  "sec-0000863110-26-000128": 1798479549.0443888,
+  "sec-0001104659-26-140886": 1798479549.0443888,
+  "sec-0001104659-26-140881": 1798479549.0443888,
+  "mx-c08ba920-8a0d-49c2-b4f5-63fded079b30": 1798479559.0358555
  },
  "caps": {
   "SXTP": {
@@ -2713,12 +2720,12 @@
    "t": 1796413310.631519
   },
   "BBVA": {
-   "cap": 113.997672043,
-   "name": "Banco Bilbao Vizcaya Argentaria SA",
+   "cap": 119.002066217,
+   "name": "Banco Bilbao Vizcaya Argentaria, S.A.",
    "exchange": "BOLSA DE MADRID",
    "country": "ES",
    "industry": "Banking",
-   "t": 1797868738.8266022
+   "t": 1798479556.394202
   },
   "FSTR": {
    "cap": 0.4157619197657158,
@@ -3569,12 +3576,12 @@
    "t": 1796425449.793305
   },
   "BRAG": {
-   "cap": 0.022077488,
+   "cap": 0.02269939,
    "name": "Bragg Gaming Group Inc",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Hotels, Restaurants & Leisure",
-   "t": 1797634163.453129
+   "t": 1798479555.158126
   },
   "GLDG": {
    "cap": 0.19178306,
@@ -17263,6 +17270,14 @@
    "country": "US",
    "industry": "Professional Services",
    "t": 1798477135.2135088
+  },
+  "ARTNA": {
+   "cap": 0.332135489,
+   "name": "Artesian Resources Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Utilities",
+   "t": 1798479550.6864264
   }
  },
  "pending": [
@@ -17301,6 +17316,12 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 52.22,
    "t": 1798462688.4409037
+  },
+  {
+   "ticker": "BBVA",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 23.23,
+   "t": 1798479558.8089013
   }
  ],
  "stats": {
@@ -17361,12 +17382,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "NVO",
-   "cat": "6-K \ud83d\udcb0 Buyback / split",
-   "t": 1796649153.2277663,
-   "headline": "6-K: \ud83d\udcb0 Buyback / split"
-  },
   {
    "ticker": "CLH",
    "cat": "SEC 5.02",
@@ -19160,9 +19175,15 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1798462688.4409013,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "BBVA",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1798479558.8088994,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798477135.8648627,
- "mx_turn": 714
+ "mx_last": 1798479558.8100255,
+ "mx_turn": 715
 }
