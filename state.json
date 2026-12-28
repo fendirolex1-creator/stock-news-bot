@@ -1,12 +1,5 @@
 {
  "sent": {
-  "news-8948754": 1798235665.2641933,
-  "news-8948755": 1798235665.2641933,
-  "news-8948759": 1798235665.2641933,
-  "news-8948753": 1798235665.2641933,
-  "news-8948757": 1798235665.2641933,
-  "news-8948758": 1798235665.2641933,
-  "news-8948756": 1798235665.2641933,
   "news-8948854": 1798237578.510245,
   "news-8948853": 1798237578.510245,
   "news-8935719": 1798239421.9133606,
@@ -715,7 +708,36 @@
   "sec-0001104659-26-140994": 1798493683.9565544,
   "sec-0001193125-26-510684": 1798493683.9565544,
   "sec-0001213900-26-133085": 1798493683.9565544,
-  "sec-0001104659-26-140992": 1798493683.9565544
+  "sec-0001104659-26-140992": 1798493683.9565544,
+  "news-8962164": 1798496010.489786,
+  "sec-0001493152-26-058503": 1798496013.0304563,
+  "sec-0001140361-26-049661": 1798496013.0304563,
+  "sec-0001493152-26-058495": 1798496013.0304563,
+  "sec-0001493152-26-058494": 1798496013.0304563,
+  "sec-0001505155-26-000093": 1798496013.0304563,
+  "sec-0001104659-26-141035": 1798496013.0304563,
+  "sec-0001213900-26-133159": 1798496013.0304563,
+  "sec-0001999371-26-028632": 1798496013.0304563,
+  "sec-0001140361-26-049659": 1798496013.0304563,
+  "sec-0001829126-26-013859": 1798496013.0304563,
+  "sec-0001829126-26-013858": 1798496013.0304563,
+  "sec-0001493152-26-058483": 1798496013.0304563,
+  "sec-0001683168-26-009795": 1798496013.0304563,
+  "sec-0001104659-26-141034": 1798496013.0304563,
+  "sec-0001628280-26-081325": 1798496013.0304563,
+  "sec-0001193125-26-510861": 1798496013.0304563,
+  "sec-0000950157-26-001385": 1798496013.0304563,
+  "sec-0001628280-26-081321": 1798496013.0304563,
+  "sec-0001493152-26-058468": 1798496013.0304563,
+  "sec-0001104659-26-141023": 1798496013.0304563,
+  "sec-0001493152-26-058451": 1798496013.0304563,
+  "sec-0001493152-26-058449": 1798496013.0304563,
+  "sec-0001213900-26-133155": 1798496013.0304563,
+  "sec-0001171843-26-008279": 1798496013.0304563,
+  "sec-0001477932-26-007772": 1798496013.0304563,
+  "sec-0001493152-26-058485": 1798496013.0304563,
+  "sec-0001193125-26-510862": 1798496013.0304563,
+  "sec-0001104659-26-141026": 1798496013.0304563
  },
  "caps": {
   "SXTP": {
@@ -2627,12 +2649,12 @@
    "t": 1796391734.9557652
   },
   "IQMX": {
-   "cap": 2.255442197,
+   "cap": 3.550672675,
    "name": "Iqm Quantum Computers Oyj",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "FI",
    "industry": "Technology",
-   "t": 1797023928.6172597
+   "t": 1798496031.570984
   },
   "MNSO": {
    "cap": 22.860401426,
@@ -4819,12 +4841,12 @@
    "t": 1796680140.8531249
   },
   "RETO": {
-   "cap": 0.019864015,
+   "cap": 0.000575333,
    "name": "ReTo Eco-Solutions Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Construction",
-   "t": 1796680142.0734065
+   "t": 1798496028.0230162
   },
   "RCON": {
    "cap": 0.002095168,
@@ -7363,12 +7385,12 @@
    "t": 1796853309.1504197
   },
   "UPLD": {
-   "cap": 0.01176962,
+   "cap": 0.0017883789999999999,
    "name": "Upland Software Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Technology",
-   "t": 1796856800.2280283
+   "t": 1798496017.9598145
   },
   "NVVE": {
    "cap": 0.0005341622222222222,
@@ -7507,12 +7529,12 @@
    "t": 1796856824.5000408
   },
   "CHOW": {
-   "cap": 0.003273193510344828,
+   "cap": 0.002856382,
    "name": "ChowChow Cloud International Holdings Ltd",
    "exchange": "NYSE MKT LLC",
    "country": "HK",
    "industry": "Technology",
-   "t": 1797632283.654283
+   "t": 1798496030.389859
   },
   "WCT": {
    "cap": 0.00366,
@@ -9331,12 +9353,12 @@
    "t": 1797023895.9284232
   },
   "OFAL": {
-   "cap": 0.042697431999999994,
+   "cap": 0.03118587,
    "name": "OFA Group",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "HK",
    "industry": "Professional Services",
-   "t": 1797023897.1509023
+   "t": 1798496014.4191887
   },
   "QXL": {
    "cap": 0.057527392999999996,
@@ -15363,12 +15385,12 @@
    "t": 1797889696.5441248
   },
   "OPTT": {
-   "cap": 0.0006825,
+   "cap": 0.001078327,
    "name": "Ocean Power Technologies Inc",
    "exchange": "NYSE MKT LLC",
    "country": "US",
    "industry": "Electrical Equipment",
-   "t": 1797889697.848036
+   "t": 1798496016.7751024
   },
   "ALKS": {
    "cap": 11.692470472659904,
@@ -17617,6 +17639,70 @@
    "country": "US",
    "industry": "Technology",
    "t": 1798493738.450575
+  },
+  "SMTI": {
+   "cap": 0.317174754,
+   "name": "Sanara MedTech Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1798496015.59596
+  },
+  "III": {
+   "cap": 0.29518365,
+   "name": "Information Services Group Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1798496019.1328015
+  },
+  "MKC": {
+   "cap": 12.941924767,
+   "name": "McCormick & Company, Incorporated",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Food Products",
+   "t": 1798496020.3239796
+  },
+  "DERM": {
+   "cap": 0.105300304,
+   "name": "Journey Medical Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1798496023.102491
+  },
+  "WULF": {
+   "cap": 5.6371,
+   "name": "TeraWulf Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1798496024.2872055
+  },
+  "GURE": {
+   "cap": 0.0055312700000000005,
+   "name": "Gulf Resources Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Chemicals",
+   "t": 1798496025.4562523
+  },
+  "AZTR": {
+   "cap": 0.003813832,
+   "name": "Azitra Inc",
+   "exchange": "NYSE MKT LLC",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1798496026.6431682
+  },
+  "DXF": {
+   "cap": 0.00076045,
+   "name": "Eason Technology Ltd",
+   "exchange": "NYSE MKT LLC",
+   "country": "CN",
+   "industry": "Financial Services",
+   "t": 1798496029.2036207
   }
  },
  "pending": [
@@ -17673,6 +17759,12 @@
    "cat": "SEC 5.02",
    "price": 43.41,
    "t": 1798493711.8741755
+  },
+  {
+   "ticker": "MKC",
+   "cat": "SEC 5.02",
+   "price": 48.18,
+   "t": 1798496021.9214885
   }
  ],
  "stats": {
@@ -17733,12 +17825,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "SEIC",
-   "cat": "SEC 5.02",
-   "t": 1796668555.1609595,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
   {
    "ticker": "TOL",
    "cat": "SEC 2.02",
@@ -19532,9 +19618,15 @@
    "cat": "SEC 5.02",
    "t": 1798493711.8741734,
    "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "MKC",
+   "cat": "SEC 5.02",
+   "t": 1798496021.9214864,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798493738.4516315,
- "mx_turn": 721
+ "mx_last": 1798496032.0254653,
+ "mx_turn": 722
 }
