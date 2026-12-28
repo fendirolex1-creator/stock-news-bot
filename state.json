@@ -418,7 +418,66 @@
   "news-8960015": 1798454193.1514766,
   "news-8960013": 1798454193.1514766,
   "news-8946341": 1798454193.1514766,
-  "news-8932918": 1798454193.1514766
+  "news-8932918": 1798454193.1514766,
+  "news-8960216": 1798457039.0374439,
+  "news-8960116": 1798457039.0374439,
+  "news-8960119": 1798457039.0374439,
+  "news-8960120": 1798457039.0374439,
+  "news-8960117": 1798457039.0374439,
+  "news-8960118": 1798457039.0374439,
+  "sec-0001999371-26-028548": 1798457041.6406114,
+  "sec-0001999371-26-028547": 1798457041.6406114,
+  "sec-0001999371-26-028546": 1798457041.6406114,
+  "sec-0001999371-26-028545": 1798457041.6406114,
+  "sec-0001999371-26-028544": 1798457041.6406114,
+  "sec-0001104659-26-140723": 1798457041.6406114,
+  "sec-0001477932-26-007727": 1798457041.6406114,
+  "sec-0001185185-26-006235": 1798457041.6406114,
+  "sec-0001104659-26-140715": 1798457041.6406114,
+  "sec-0001493152-26-058272": 1798457041.6406114,
+  "sec-0001493152-26-058269": 1798457041.6406114,
+  "sec-0001640334-26-001933": 1798457041.6406114,
+  "sec-0001564708-26-000289": 1798457041.6406114,
+  "sec-0001193125-26-508891": 1798457041.6406114,
+  "sec-0001493152-26-058245": 1798457041.6406114,
+  "sec-0001104659-26-140751": 1798457041.6406114,
+  "sec-0001575872-26-000856": 1798457041.6406114,
+  "sec-0001171843-26-008268": 1798457041.6406114,
+  "sec-0001493152-26-058287": 1798457041.6406114,
+  "sec-0001575872-26-000854": 1798457041.6406114,
+  "sec-0001193125-26-509128": 1798457041.6406114,
+  "sec-0001193125-26-509126": 1798457041.6406114,
+  "sec-0001292814-26-005634": 1798457041.6406114,
+  "sec-0001628280-26-081201": 1798457041.6406114,
+  "sec-0001104659-26-140742": 1798457041.6406114,
+  "sec-0001193125-26-509120": 1798457041.6406114,
+  "sec-0001193125-26-509116": 1798457041.6406114,
+  "sec-0001193125-26-509114": 1798457041.6406114,
+  "sec-0001171843-26-008265": 1798457041.6406114,
+  "sec-0001104659-26-140729": 1798457041.6406114,
+  "sec-0001628280-26-081200": 1798457041.6406114,
+  "sec-0001193125-26-509107": 1798457041.6406114,
+  "sec-0001104659-26-140721": 1798457041.6406114,
+  "sec-0001193125-26-509105": 1798457041.6406114,
+  "sec-0001213900-26-132698": 1798457041.6406114,
+  "sec-0001193125-26-509101": 1798457041.6406114,
+  "sec-0001178913-26-005877": 1798457041.6406114,
+  "sec-0001437749-26-040740": 1798457041.6406114,
+  "sec-0001493152-26-058274": 1798457041.6406114,
+  "sec-0001178913-26-005875": 1798457041.6406114,
+  "sec-0001193125-26-509024": 1798457041.6406114,
+  "sec-0001213900-26-132696": 1798457041.6406114,
+  "sec-0001213900-26-132695": 1798457041.6406114,
+  "sec-0001292814-26-005632": 1798457041.6406114,
+  "sec-0001213900-26-132668": 1798457041.6406114,
+  "sec-0001193125-26-508936": 1798457041.6406114,
+  "sec-0001292814-26-005630": 1798457041.6406114,
+  "sec-0001292814-26-005628": 1798457041.6406114,
+  "sec-0001345099-26-000115": 1798457041.6406114,
+  "sec-0001213900-26-132647": 1798457041.6406114,
+  "mx-f2bedf41-1198-402f-b07e-73eefce7f733": 1798457095.280054,
+  "mx-65b8f5c3-36c7-4830-aeed-7ffd01288568": 1798457095.2802591,
+  "mx-5dff1832-276a-4a7c-a73d-2993902390d5": 1798457095.851246
  },
  "caps": {
   "SXTP": {
@@ -698,8 +757,12 @@
    "t": 1796303859.7913485
   },
   "SMFG": {
-   "cap": 23911.42611084,
-   "t": 1796303860.9433134
+   "cap": 22319.857336426,
+   "name": "Sumitomo Mitsui Financial Group, Inc.",
+   "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
+   "country": "JP",
+   "industry": "Banking",
+   "t": 1798457055.9294364
   },
   "CUVL": {
    "cap": 0.27868893100000003,
@@ -722,12 +785,12 @@
    "t": 1796303869.5089436
   },
   "IX": {
-   "cap": 5576.917193604,
-   "name": "ORIX Corp",
+   "cap": 5595.68065332,
+   "name": "ORIX CORPORATION",
    "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
    "country": "JP",
    "industry": "Financial Services",
-   "t": 1797249493.5075052
+   "t": 1798457066.8538399
   },
   "GDS": {
    "cap": 20.288193296000003,
@@ -750,12 +813,12 @@
    "t": 1798027321.06085
   },
   "SHG": {
-   "cap": 41841.786373901,
-   "name": "Shinhan Financial Group Co Ltd",
+   "cap": 38817.622741699,
+   "name": "Shinhan Financial Group Co., Ltd.",
    "exchange": "KOREA EXCHANGE (STOCK MARKET)",
    "country": "KR",
    "industry": "Banking",
-   "t": 1796993873.3282757
+   "t": 1798457087.8986797
   },
   "ORISF": {
    "cap": null,
@@ -3470,20 +3533,20 @@
    "t": 1797889718.6042118
   },
   "LI": {
-   "cap": 93.56626814699999,
-   "name": "Li Auto Inc",
+   "cap": 100.476562703,
+   "name": "Li Auto Inc.",
    "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
    "country": "CN",
    "industry": "Automobiles",
-   "t": 1797371043.3394752
+   "t": 1798457062.1805613
   },
   "KEN": {
-   "cap": 3.369329234,
+   "cap": 3.721581721,
    "name": "Kenon Holdings Ltd",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "SG",
    "industry": "Utilities",
-   "t": 1796641597.1727052
+   "t": 1798457084.223105
   },
   "BEKE": {
    "cap": 168.323677966,
@@ -3654,12 +3717,12 @@
    "t": 1797340872.3933148
   },
   "ZH": {
-   "cap": 2.1251102449999997,
+   "cap": 2.331492302,
    "name": "Zhihu Inc",
    "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
    "country": "CN",
    "industry": "Media",
-   "t": 1797851784.2531593
+   "t": 1798457075.522307
   },
   "CABR": {
    "cap": 0.0074800000000000005,
@@ -4878,12 +4941,12 @@
    "t": 1797946518.166656
   },
   "SKHY": {
-   "cap": 894158.401855469,
-   "name": "SK Hynix Inc",
+   "cap": 830692.900146484,
+   "name": "SK hynix Inc.",
    "exchange": "KOREA EXCHANGE (STOCK MARKET)",
    "country": "KR",
    "industry": "Semiconductors",
-   "t": 1797335925.202581
+   "t": 1798457092.1338525
   },
   "AURE": {
    "cap": 0.03102956678847443,
@@ -4950,12 +5013,12 @@
    "t": 1796730430.3974357
   },
   "ATHE": {
-   "cap": 0.043538661,
-   "name": "Alterity Therapeutics Ltd",
+   "cap": 0.037809891,
+   "name": "Alterity Therapeutics Limited",
    "exchange": "ASX - ALL MARKETS",
    "country": "AU",
    "industry": "Biotechnology",
-   "t": 1797851783.1204767
+   "t": 1798457085.4627886
   },
   "IMRN": {
    "cap": 0.013882467999999999,
@@ -6454,12 +6517,12 @@
    "t": 1798326636.9190862
   },
   "TRBG": {
-   "cap": 0.2729341,
+   "cap": 0.254040653,
    "name": "Turbogen Ltd",
    "exchange": "TEL AVIV STOCK EXCHANGE",
    "country": "IL",
    "industry": "Electrical Equipment",
-   "t": 1796826147.880662
+   "t": 1798457081.7976823
   },
   "ELOG": {
    "cap": 0.03259328,
@@ -7286,12 +7349,12 @@
    "t": 1798025181.4901032
   },
   "MESO": {
-   "cap": 2.360624479,
-   "name": "Mesoblast Ltd",
+   "cap": 2.2500717719999996,
+   "name": "Mesoblast Limited",
    "exchange": "ASX - ALL MARKETS",
    "country": "AU",
    "industry": "Biotechnology",
-   "t": 1796902122.542381
+   "t": 1798457095.0692263
   },
   "COE": {
    "cap": 0.057868436,
@@ -7702,12 +7765,12 @@
    "t": 1797863400.6486242
   },
   "CEPU": {
-   "cap": 2618.46706,
-   "name": "Central Puerto SA",
+   "cap": 3085.61832,
+   "name": "Central Puerto S.A.",
    "exchange": "BOLSA DE COMERCIO DE BUENOS AIRES",
    "country": "AR",
    "industry": "Utilities",
-   "t": 1796914474.0070794
+   "t": 1798457058.0875683
   },
   "GAUZ": {
    "cap": 0.0030864640344827584,
@@ -7726,12 +7789,12 @@
    "t": 1796914476.9303021
   },
   "CHWM": {
-   "cap": 0.050362883,
+   "cap": 0.048264431999999996,
    "name": "Chilwa Minerals Ltd",
    "exchange": "ASX - ALL MARKETS",
    "country": "AU",
    "industry": "Metals & Mining",
-   "t": 1796914480.3232887
+   "t": 1798457090.9168983
   },
   "PCAR": {
    "cap": 58.37364372572009,
@@ -8662,12 +8725,12 @@
    "t": 1796993867.9479167
   },
   "NMR": {
-   "cap": 3986.7732056880004,
-   "name": "Nomura Holdings Inc",
+   "cap": 4103.311866698999,
+   "name": "Nomura Holdings, Inc.",
    "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
    "country": "JP",
    "industry": "Financial Services",
-   "t": 1796993871.3505871
+   "t": 1798457070.519697
   },
   "BWMX": {
    "cap": 0.5859582062445472,
@@ -8678,12 +8741,12 @@
    "t": 1796993875.415188
   },
   "BAK": {
-   "cap": 1.945926037,
-   "name": "Braskem SA",
+   "cap": 2.070413941,
+   "name": "Braskem S.A.",
    "exchange": "B3 S.A.",
    "country": "BR",
    "industry": "Chemicals",
-   "t": 1797602223.5529125
+   "t": 1798457093.855154
   },
   "TAK": {
    "cap": 11531.508413086001,
@@ -9718,12 +9781,12 @@
    "t": 1797249488.7363698
   },
   "AEG": {
-   "cap": 11.783590349,
-   "name": "Aegon Ltd",
+   "cap": 12.237267668000001,
+   "name": "Aegon Ltd.",
    "exchange": "NYSE EURONEXT - EURONEXT AMSTERDAM",
    "country": "NL",
    "industry": "Insurance",
-   "t": 1797249495.207491
+   "t": 1798457072.1424918
   },
   "ZBAO": {
    "cap": 0.00228,
@@ -11438,12 +11501,12 @@
    "t": 1797420623.8135185
   },
   "AG": {
-   "cap": 8.357231809,
-   "name": "First Majestic Silver Corp",
+   "cap": 8.066331053,
+   "name": "First Majestic Silver Corp.",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Metals & Mining",
-   "t": 1797420634.4578457
+   "t": 1798457080.5894465
   },
   "IQ": {
    "cap": 0.5115596,
@@ -12198,12 +12261,12 @@
    "t": 1797458947.1186957
   },
   "MKDW": {
-   "cap": 0.001401098354236907,
+   "cap": 0.001331298,
    "name": "MKDWELL Tech Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "TW",
    "industry": "Auto Components",
-   "t": 1797458951.5002594
+   "t": 1798457053.6329591
   },
   "TMCR": {
    "cap": 0.08970966063281251,
@@ -13398,12 +13461,12 @@
    "t": 1797594111.595939
   },
   "AMBR": {
-   "cap": 0.052685871,
+   "cap": 0.054890806,
    "name": "Amber International Holding Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "SG",
    "industry": "Media",
-   "t": 1797594115.617925
+   "t": 1798457079.3529887
   },
   "GVH": {
    "cap": 0.0032221805510371185,
@@ -16780,9 +16843,120 @@
    "country": "CA",
    "industry": "N/A",
    "t": 1798323221.9625359
+  },
+  "YUM": {
+   "cap": 44.437050000000006,
+   "name": "Yum! Brands, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Hotels, Restaurants & Leisure",
+   "t": 1798457042.9972556
+  },
+  "LBSR": {
+   "cap": 0.0017963229999999998,
+   "name": "Liberty Star Uranium & Metals Corp",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Metals & Mining",
+   "t": 1798457046.0003262
+  },
+  "ADTN": {
+   "cap": 0.591659721,
+   "name": "ADTRAN Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Communications",
+   "t": 1798457047.219078
+  },
+  "NIMU": {
+   "cap": 0.18876041799999999,
+   "name": "Non-Invasive Monitoring Systems Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1798457048.4462574
+  },
+  "DQ": {
+   "cap": 0.671924759,
+   "name": "Daqo New Energy Corp",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CN",
+   "industry": "Semiconductors",
+   "t": 1798457049.8217149
+  },
+  "SHEL": {
+   "cap": 214.875622501,
+   "name": "Shell plc",
+   "exchange": "LONDON STOCK EXCHANGE",
+   "country": "GB",
+   "industry": "Energy",
+   "t": 1798457051.8971682
+  },
+  "MUFG": {
+   "cap": 34453.895588867,
+   "name": "Mitsubishi UFJ Financial Group, Inc.",
+   "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
+   "country": "JP",
+   "industry": "Banking",
+   "t": 1798457059.7741418
+  },
+  "TIGR": {
+   "cap": 0.746120436,
+   "name": "UP Fintech Holding Limited",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "SG",
+   "industry": "Financial Services",
+   "t": 1798457083.0047798
+  },
+  "VIOT": {
+   "cap": 0.08445,
+   "name": "Viomi Technology Co Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Consumer products",
+   "t": 1798457086.6846912
+  },
+  "GFR": {
+   "cap": 1.836760491,
+   "name": "Greenfire Resources Ltd",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CA",
+   "industry": "Energy",
+   "t": 1798457089.6930232
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "ticker": "YUM",
+   "cat": "SEC 1.01",
+   "price": 167.88,
+   "t": 1798457044.7723837
+  },
+  {
+   "ticker": "SMFG",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 22.14,
+   "t": 1798457065.6347885
+  },
+  {
+   "ticker": "IX",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 33.34,
+   "t": 1798457069.2765949
+  },
+  {
+   "ticker": "AEG",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 8.66,
+   "t": 1798457074.3087656
+  },
+  {
+   "ticker": "WDS",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 21.55,
+   "t": 1798457078.1352592
+  }
+ ],
  "stats": {
   "SEC 1.01": {
    "n": 48,
@@ -16841,36 +17015,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "CRL",
-   "cat": "SEC 1.01",
-   "t": 1796425442.3143094,
-   "headline": "8-K: \ud83e\udd1d Major agreement signed"
-  },
-  {
-   "ticker": "ATO",
-   "cat": "SEC 5.02",
-   "t": 1796425448.613075,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
-  {
-   "ticker": "LOMA",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "t": 1796641605.7102065,
-   "headline": "6-K: \ud83e\udd1d Deal / takeover"
-  },
-  {
-   "ticker": "OVV",
-   "cat": "SEC 1.01",
-   "t": 1796644913.1521616,
-   "headline": "8-K: \ud83e\udd1d Major agreement signed"
-  },
-  {
-   "ticker": "ACN",
-   "cat": "SEC 5.02",
-   "t": 1796644915.7879193,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
   {
    "ticker": "RDY",
    "cat": "6-K \ud83d\udc8a FDA approval",
@@ -18640,9 +18784,39 @@
    "cat": "SEC 5.02",
    "t": 1798326635.4565077,
    "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "YUM",
+   "cat": "SEC 1.01",
+   "t": 1798457044.7723815,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "SMFG",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798457065.6347864,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "IX",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798457069.2765934,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "AEG",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1798457074.308764,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "WDS",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798457078.1352575,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798454196.0735135,
- "mx_turn": 706
+ "mx_last": 1798457095.070253,
+ "mx_turn": 707
 }
