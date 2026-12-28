@@ -1,6 +1,5 @@
 {
  "sent": {
-  "mx-33cfba6e-c1ac-4089-a696-c3de9b71f914": 1798201154.9698348,
   "news-8947045": 1798204473.817438,
   "news-8947047": 1798204473.817438,
   "news-8947046": 1798204473.817438,
@@ -500,7 +499,24 @@
   "sec-0001104659-26-140756": 1798459593.3572063,
   "sec-0001493152-26-058291": 1798459593.3572063,
   "mx-ecbd34bd-cac6-42ae-bd7c-c399b0e8a1a3": 1798459609.6375368,
-  "mx-2800e537-af94-4052-96b3-e216d381ff97": 1798459609.9264991
+  "mx-2800e537-af94-4052-96b3-e216d381ff97": 1798459609.9264991,
+  "news-8960521": 1798462673.3797755,
+  "news-8960421": 1798462673.3797755,
+  "news-8960422": 1798462673.3797755,
+  "news-8946843": 1798462673.3797755,
+  "news-8960522": 1798462673.3797755,
+  "sec-0001193125-26-509234": 1798462675.7574108,
+  "sec-0001140361-26-049556": 1798462675.7574108,
+  "sec-0001213900-26-132785": 1798462675.7574108,
+  "sec-0001213900-26-132781": 1798462675.7574108,
+  "sec-0001104659-26-140789": 1798462675.7574108,
+  "sec-0001104659-26-140786": 1798462675.7574108,
+  "sec-0001628280-26-081208": 1798462675.7574108,
+  "sec-0001493152-26-058319": 1798462675.7574108,
+  "sec-0001104659-26-140793": 1798462675.7574108,
+  "sec-0001178913-26-005882": 1798462675.7574108,
+  "sec-0000909037-26-000044": 1798462675.7574108,
+  "sec-0001193125-26-509208": 1798462675.7574108
  },
  "caps": {
   "SXTP": {
@@ -984,12 +1000,12 @@
    "t": 1796303914.943574
   },
   "AFRI": {
-   "cap": 0.3265317964199831,
+   "cap": 0.294175204,
    "name": "Forafric Global PLC",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "GI",
    "industry": "Food Products",
-   "t": 1797285513.3620164
+   "t": 1798462681.4243286
   },
   "STNG": {
    "cap": 4.091926672015198,
@@ -7444,12 +7460,12 @@
    "t": 1796902135.3106956
   },
   "NYAX": {
-   "cap": 6.5525023330000005,
-   "name": "Nayax Ltd",
+   "cap": 6.643986139,
+   "name": "Nayax Ltd.",
    "exchange": "TEL AVIV STOCK EXCHANGE",
    "country": "IL",
    "industry": "Electrical Equipment",
-   "t": 1796902136.448403
+   "t": 1798462683.707936
   },
   "VFS": {
    "cap": 7.6502799999999995,
@@ -7772,12 +7788,12 @@
    "t": 1796914469.7847059
   },
   "CHT": {
-   "cap": 1326.52331543,
+   "cap": 1318.7658691410002,
    "name": "Chunghwa Telecom Co Ltd",
    "exchange": "TAIWAN STOCK EXCHANGE",
    "country": "TW",
    "industry": "Telecommunication",
-   "t": 1797854223.3255281
+   "t": 1798462686.4865153
   },
   "VRXA": {
    "cap": 0.16119999999999998,
@@ -12556,12 +12572,12 @@
    "t": 1797509678.9079998
   },
   "AUXX": {
-   "cap": 0.48010964899999997,
+   "cap": 0.540378751,
    "name": "Gold X2 Mining Inc",
    "exchange": "TSX VENTURE EXCHANGE - NEX",
    "country": "CA",
    "industry": "Metals & Mining",
-   "t": 1797509681.1862905
+   "t": 1798462682.5667264
   },
   "HUDI": {
    "cap": 0.006407833770114942,
@@ -16986,6 +17002,38 @@
    "country": "SG",
    "industry": "Retail",
    "t": 1798459609.5166073
+  },
+  "DAIC": {
+   "cap": 0.001933867,
+   "name": "CID HoldCo Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1798462677.149748
+  },
+  "IRWD": {
+   "cap": 1.0495918819999999,
+   "name": "Ironwood Pharmaceuticals, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1798462678.3049045
+  },
+  "XIFR": {
+   "cap": 0.5053,
+   "name": "XPLR Infrastructure LP",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Utilities",
+   "t": 1798462679.4374225
+  },
+  "SQM": {
+   "cap": 13747.37662,
+   "name": "Sociedad Quimica y Minera de Chile SA",
+   "exchange": "SANTIAGO STOCK EXCHANGE",
+   "country": "CL",
+   "industry": "Chemicals",
+   "t": 1798462684.8523893
   }
  },
  "pending": [
@@ -17018,6 +17066,12 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 21.55,
    "t": 1798457078.1352592
+  },
+  {
+   "ticker": "CHT",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 52.22,
+   "t": 1798462688.4409037
   }
  ],
  "stats": {
@@ -17078,12 +17132,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "RDY",
-   "cat": "6-K \ud83d\udc8a FDA approval",
-   "t": 1796644928.171353,
-   "headline": "6-K: \ud83d\udc8a FDA approval"
-  },
   {
    "ticker": "NVO",
    "cat": "6-K \ud83d\udcb0 Buyback / split",
@@ -18877,9 +18925,15 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1798457078.1352575,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "CHT",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798462688.4409013,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798459609.517671,
- "mx_turn": 708
+ "mx_last": 1798462688.4423249,
+ "mx_turn": 709
 }
