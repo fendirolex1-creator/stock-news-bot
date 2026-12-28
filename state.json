@@ -1,6 +1,5 @@
 {
  "sent": {
-  "news-8946843": 1798199070.6655731,
   "mx-33cfba6e-c1ac-4089-a696-c3de9b71f914": 1798201154.9698348,
   "news-8947045": 1798204473.817438,
   "news-8947047": 1798204473.817438,
@@ -477,7 +476,31 @@
   "sec-0001213900-26-132647": 1798457041.6406114,
   "mx-f2bedf41-1198-402f-b07e-73eefce7f733": 1798457095.280054,
   "mx-65b8f5c3-36c7-4830-aeed-7ffd01288568": 1798457095.2802591,
-  "mx-5dff1832-276a-4a7c-a73d-2993902390d5": 1798457095.851246
+  "mx-5dff1832-276a-4a7c-a73d-2993902390d5": 1798457095.851246,
+  "news-8960217": 1798459591.007283,
+  "news-8960218": 1798459591.007283,
+  "news-8960318": 1798459591.007283,
+  "sec-0001493152-26-058301": 1798459593.3572063,
+  "sec-0001185185-26-006241": 1798459593.3572063,
+  "sec-0001493152-26-058298": 1798459593.3572063,
+  "sec-0001654954-26-010831": 1798459593.3572063,
+  "sec-0001493152-26-058292": 1798459593.3572063,
+  "sec-0001213900-26-132769": 1798459593.3572063,
+  "sec-0001213900-26-132767": 1798459593.3572063,
+  "sec-0001213900-26-132766": 1798459593.3572063,
+  "sec-0001104659-26-140781": 1798459593.3572063,
+  "sec-0001213900-26-132764": 1798459593.3572063,
+  "sec-0001213900-26-132765": 1798459593.3572063,
+  "sec-0001213900-26-132763": 1798459593.3572063,
+  "sec-0001213900-26-132762": 1798459593.3572063,
+  "sec-0001193125-26-509181": 1798459593.3572063,
+  "sec-0001104659-26-140764": 1798459593.3572063,
+  "sec-0001493152-26-058293": 1798459593.3572063,
+  "sec-0001213900-26-132737": 1798459593.3572063,
+  "sec-0001104659-26-140756": 1798459593.3572063,
+  "sec-0001493152-26-058291": 1798459593.3572063,
+  "mx-ecbd34bd-cac6-42ae-bd7c-c399b0e8a1a3": 1798459609.6375368,
+  "mx-2800e537-af94-4052-96b3-e216d381ff97": 1798459609.9264991
  },
  "caps": {
   "SXTP": {
@@ -705,12 +728,12 @@
    "t": 1796730415.0971448
   },
   "VIST": {
-   "cap": 148.31028,
-   "name": "Vista Energy SAB de CV",
+   "cap": 111.65928,
+   "name": "Vista Energy, S.A.B. de C.V.",
    "exchange": "BOLSA MEXICANA DE VALORES (MEXICAN STOCK EXCHANGE)",
    "country": "MX",
    "industry": "Energy",
-   "t": 1797854216.7356203
+   "t": 1798459602.9537852
   },
   "STM": {
    "cap": 33.886166139000004,
@@ -1869,12 +1892,12 @@
    "t": 1797285503.9580805
   },
   "TKC": {
-   "cap": 173.666104966,
-   "name": "Turkcell Iletisim Hizmetleri AS",
+   "cap": 177.704848107,
+   "name": "Turkcell Iletisim Hizmetleri A.S.",
    "exchange": "BORSA ISTANBUL",
    "country": "TR",
    "industry": "Telecommunication",
-   "t": 1797621210.3198729
+   "t": 1798459604.5219715
   },
   "AYA": {
    "cap": 4.6531842779999995,
@@ -4597,12 +4620,12 @@
    "t": 1797285520.660148
   },
   "HKD": {
-   "cap": 0.193941784,
+   "cap": 0.173010772,
    "name": "AMTD Digital Inc",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "FR",
    "industry": "Technology",
-   "t": 1797285521.8452933
+   "t": 1798459601.8220649
   },
   "AMTD": {
    "cap": 1.476494894829,
@@ -5333,12 +5356,12 @@
    "t": 1797518246.4666593
   },
   "TLSA": {
-   "cap": 0.12327940660038837,
+   "cap": 0.092510883,
    "name": "Tiziana Life Sciences Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "GB",
    "industry": "Biotechnology",
-   "t": 1796738459.4558914
+   "t": 1798459596.888242
   },
   "CDTG": {
    "cap": 0.0029971610697087374,
@@ -8533,12 +8556,12 @@
    "t": 1796943573.5900607
   },
   "SPPL": {
-   "cap": 0.02348684048192771,
+   "cap": 0.020844572,
    "name": "Simpple Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "SG",
    "industry": "Trading Companies & Distributors",
-   "t": 1796943577.8788927
+   "t": 1798459606.063426
   },
   "YUMC": {
    "cap": 15.67773,
@@ -8853,12 +8876,12 @@
    "t": 1797863382.7612948
   },
   "NCTY": {
-   "cap": 0.040626512,
+   "cap": 0.040473781,
    "name": "The9 Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Technology",
-   "t": 1797000071.690821
+   "t": 1798459608.3731732
   },
   "AFYA": {
    "cap": 0.9709685549130832,
@@ -10845,12 +10868,12 @@
    "t": 1797340874.7451634
   },
   "CMND": {
-   "cap": 0.0013192507216494844,
+   "cap": 0.001476546,
    "name": "Clearmind Medicine Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CA",
    "industry": "Pharmaceuticals",
-   "t": 1797340880.1626325
+   "t": 1798459600.6945336
   },
   "KT": {
    "cap": 11042.153851318,
@@ -11661,12 +11684,12 @@
    "t": 1797423094.7909772
   },
   "ONEG": {
-   "cap": 0.01575999906190476,
+   "cap": 0.0137632,
    "name": "OneConstruction Group Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "HK",
    "industry": "Construction",
-   "t": 1797423095.968637
+   "t": 1798459599.542667
   },
   "JBL": {
    "cap": 24.38357524367379,
@@ -16923,6 +16946,46 @@
    "country": "CA",
    "industry": "Energy",
    "t": 1798457089.6930232
+  },
+  "IVFH": {
+   "cap": 0.003900092,
+   "name": "Innovative Food Holdings Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Retail",
+   "t": 1798459594.5269077
+  },
+  "SIDU": {
+   "cap": 0.10517032899999999,
+   "name": "Sidus Space Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Aerospace & Defense",
+   "t": 1798459595.68157
+  },
+  "MOB": {
+   "cap": 0.015119492,
+   "name": "Mobilicom Limited",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "AU",
+   "industry": "Communications",
+   "t": 1798459598.0395627
+  },
+  "MCRP": {
+   "cap": 0.013676271,
+   "name": "Micropolis Holding Company",
+   "exchange": "NYSE MKT LLC",
+   "country": "AE",
+   "industry": "Machinery",
+   "t": 1798459607.2240252
+  },
+  "HTLM": {
+   "cap": 0.0971875,
+   "name": "HomesToLife Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "SG",
+   "industry": "Retail",
+   "t": 1798459609.5166073
   }
  },
  "pending": [
@@ -18817,6 +18880,6 @@
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798457095.070253,
- "mx_turn": 707
+ "mx_last": 1798459609.517671,
+ "mx_turn": 708
 }
