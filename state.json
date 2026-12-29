@@ -768,7 +768,15 @@
   "news-8964104": 1798539429.0576234,
   "news-8964107": 1798539429.0576234,
   "news-8964105": 1798539429.0576234,
-  "news-8964109": 1798539429.0576234
+  "news-8964109": 1798539429.0576234,
+  "news-8964307": 1798542163.1183498,
+  "news-8964305": 1798542163.1183498,
+  "news-8964308": 1798542163.1183498,
+  "news-8937666": 1798542163.1183498,
+  "sec-0001213900-26-133246": 1798542165.6617427,
+  "sec-0001372514-26-000095": 1798542165.6617427,
+  "sec-0001870940-26-000068": 1798542165.6617427,
+  "sec-0001193125-26-510936": 1798542165.6617427
  },
  "caps": {
   "SXTP": {
@@ -17758,6 +17766,30 @@
    "country": "US",
    "industry": "Technology",
    "t": 1798498245.9143758
+  },
+  "SVAQ": {
+   "cap": 0.210817637,
+   "name": "Silicon Valley Acquisition Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1798542171.1554391
+  },
+  "KPRX": {
+   "cap": 0.003384656,
+   "name": "Kiora Pharmaceuticals, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1798542172.3715878
+  },
+  "AIRS": {
+   "cap": 0.066526011,
+   "name": "AirSculpt Technologies Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1798542173.5761023
   }
  },
  "pending": [
@@ -19682,6 +19714,6 @@
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798539442.1430619,
- "mx_turn": 733
+ "mx_last": 1798542173.7550778,
+ "mx_turn": 734
 }
