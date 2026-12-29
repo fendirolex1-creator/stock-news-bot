@@ -1,6 +1,5 @@
 {
  "sent": {
-  "mx-de298d01-d26c-4389-95d1-6ee5bdc13f2a": 1798284514.7563536,
   "news-8951057": 1798286273.822921,
   "sec-0001959455-26-000148": 1798286277.4421093,
   "sec-0001171843-26-008243": 1798286277.4421093,
@@ -776,7 +775,32 @@
   "sec-0001213900-26-133246": 1798542165.6617427,
   "sec-0001372514-26-000095": 1798542165.6617427,
   "sec-0001870940-26-000068": 1798542165.6617427,
-  "sec-0001193125-26-510936": 1798542165.6617427
+  "sec-0001193125-26-510936": 1798542165.6617427,
+  "sec-0001654954-26-010848": 1798544639.862907,
+  "sec-0001104659-26-141132": 1798544639.862907,
+  "sec-0001104659-26-141098": 1798544639.862907,
+  "sec-0001731122-26-001567": 1798544639.862907,
+  "sec-0001564708-26-000290": 1798544639.862907,
+  "sec-0001831481-26-000137": 1798544639.862907,
+  "sec-0001640334-26-001936": 1798544639.862907,
+  "sec-0001493152-26-058524": 1798544639.862907,
+  "sec-0001654954-26-010849": 1798544639.862907,
+  "sec-0001193125-26-511249": 1798544639.862907,
+  "sec-0001654954-26-010845": 1798544639.862907,
+  "sec-0001185185-26-006269": 1798544639.862907,
+  "sec-0001140361-26-049677": 1798544639.862907,
+  "sec-0001193125-26-511234": 1798544639.862907,
+  "sec-0001193125-26-511229": 1798544639.862907,
+  "sec-0001193125-26-511228": 1798544639.862907,
+  "sec-0001193125-26-511227": 1798544639.862907,
+  "sec-0001171843-26-008285": 1798544639.862907,
+  "sec-0001171843-26-008284": 1798544639.862907,
+  "sec-0001193125-26-511225": 1798544639.862907,
+  "sec-0001104659-26-141105": 1798544639.862907,
+  "sec-0001104659-26-141102": 1798544639.862907,
+  "sec-0001437749-26-040791": 1798544639.862907,
+  "sec-0001477932-26-007777": 1798544639.862907,
+  "sec-0001217160-26-000116": 1798544639.862907
  },
  "caps": {
   "SXTP": {
@@ -5288,20 +5312,20 @@
    "t": 1796730422.5749533
   },
   "EQNR": {
-   "cap": 929.523191129,
+   "cap": 918.286714494,
    "name": "Equinor ASA",
    "exchange": "OSLO BORS ASA",
    "country": "NO",
    "industry": "Energy",
-   "t": 1797335919.1396174
+   "t": 1798544658.2534692
   },
   "ING": {
-   "cap": 73.52582446299999,
+   "cap": 76.48079449800001,
    "name": "ING Groep N.V.",
    "exchange": "NYSE EURONEXT - EURONEXT AMSTERDAM",
    "country": "NL",
    "industry": "Banking",
-   "t": 1797938131.7281697
+   "t": 1798544659.8191097
   },
   "RTO": {
    "cap": 9.390649109,
@@ -6568,12 +6592,12 @@
    "t": 1797863401.817364
   },
   "IHG": {
-   "cap": 26.392564188,
+   "cap": 24.887453159,
    "name": "InterContinental Hotels Group PLC",
    "exchange": "LONDON STOCK EXCHANGE",
    "country": "GB",
    "industry": "Hotels, Restaurants & Leisure",
-   "t": 1796819474.3633585
+   "t": 1798544642.338469
   },
   "ANTA": {
    "cap": 0.028191206554054053,
@@ -6616,12 +6640,12 @@
    "t": 1798291307.6769292
   },
   "HAFN": {
-   "cap": 46.934518202999996,
-   "name": "Hafnia Ltd",
+   "cap": 45.323375062,
+   "name": "Hafnia Limited",
    "exchange": "OSLO BORS ASA",
    "country": "SG",
    "industry": "Energy",
-   "t": 1797442143.4423606
+   "t": 1798544648.7179573
   },
   "TIGO": {
    "cap": 13.671331521835675,
@@ -6792,12 +6816,12 @@
    "t": 1798468816.7000723
   },
   "PHI": {
-   "cap": 194.66626330600002,
-   "name": "PLDT Inc",
+   "cap": 203.524550537,
+   "name": "PLDT Inc.",
    "exchange": "PHILIPPINE STOCK EXCHANGE, INC.",
    "country": "PH",
    "industry": "Telecommunication",
-   "t": 1796826142.624506
+   "t": 1798544650.61539
   },
   "SAGT": {
    "cap": 0.02475,
@@ -9024,12 +9048,12 @@
    "t": 1797854229.2601664
   },
   "PKX": {
-   "cap": 21217.723968506,
-   "name": "Posco Holdings Inc",
+   "cap": 20552.359802246,
+   "name": "POSCO Holdings Inc.",
    "exchange": "KOREA EXCHANGE (STOCK MARKET)",
    "country": "KR",
    "industry": "Metals & Mining",
-   "t": 1796993867.9479167
+   "t": 1798544643.9094386
   },
   "NMR": {
    "cap": 4103.311866698999,
@@ -11096,12 +11120,12 @@
    "t": 1797335930.749119
   },
   "PBMLF": {
-   "cap": 0.08761018500000001,
+   "cap": 0.07563585399999999,
    "name": "Pacific Booker Minerals Inc",
    "exchange": "TSX VENTURE EXCHANGE - NEX",
    "country": "CA",
    "industry": "Metals & Mining",
-   "t": 1797335931.9277213
+   "t": 1798544665.6415532
   },
   "NUE": {
    "cap": 55.0798274040631,
@@ -15128,12 +15152,12 @@
    "t": 1797863393.8092573
   },
   "DXST": {
-   "cap": 0.0018332792723394168,
+   "cap": 0.000862912,
    "name": "Decent Holding Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Commercial Services & Supplies",
-   "t": 1797863395.0408537
+   "t": 1798544647.568842
   },
   "CCBG": {
    "cap": 0.7686647894461572,
@@ -17790,39 +17814,25 @@
    "country": "US",
    "industry": "Health Care",
    "t": 1798542173.5761023
+  },
+  "CTSO": {
+   "cap": 0.013977923,
+   "name": "Cytosorbents Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1798544641.0690885
+  },
+  "BETRF": {
+   "cap": 0.151411767,
+   "name": "BetterLife Pharma Inc",
+   "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Pharmaceuticals",
+   "t": 1798544664.4919553
   }
  },
  "pending": [
-  {
-   "ticker": "YUM",
-   "cat": "SEC 1.01",
-   "price": 167.88,
-   "t": 1798457044.7723837
-  },
-  {
-   "ticker": "SMFG",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 22.14,
-   "t": 1798457065.6347885
-  },
-  {
-   "ticker": "IX",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 33.34,
-   "t": 1798457069.2765949
-  },
-  {
-   "ticker": "AEG",
-   "cat": "6-K \ud83d\udcb0 Buyback / split",
-   "price": 8.66,
-   "t": 1798457074.3087656
-  },
-  {
-   "ticker": "WDS",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 21.55,
-   "t": 1798457078.1352592
-  },
   {
    "ticker": "CHT",
    "cat": "6-K \ud83e\udd1d Deal / takeover",
@@ -17852,12 +17862,36 @@
    "cat": "SEC 5.02",
    "price": 48.18,
    "t": 1798496021.9214885
+  },
+  {
+   "ticker": "PKX",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 51.93,
+   "t": 1798544646.0166955
+  },
+  {
+   "ticker": "IMOS",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 36.36,
+   "t": 1798544653.2832172
+  },
+  {
+   "ticker": "IMOS",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 36.36,
+   "t": 1798544657.1016443
+  },
+  {
+   "ticker": "ING",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 29.38,
+   "t": 1798544662.2108612
   }
  ],
  "stats": {
   "SEC 1.01": {
-   "n": 48,
-   "sum": 37.29408892369924,
+   "n": 49,
+   "sum": 36.00745561419245,
    "up": 20
   },
   "SEC 2.02": {
@@ -17871,14 +17905,14 @@
    "up": 39
   },
   "6-K \ud83d\udcb0 Buyback / split": {
-   "n": 31,
-   "sum": 1.0402422419941804,
-   "up": 14
+   "n": 32,
+   "sum": 1.617609447536914,
+   "up": 15
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 80,
-   "sum": 16.761252086106097,
-   "up": 35
+   "n": 83,
+   "sum": 15.931463768403214,
+   "up": 36
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
    "n": 8,
@@ -17912,30 +17946,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "TOL",
-   "cat": "SEC 2.02",
-   "t": 1796680062.2893896,
-   "headline": "8-K: \ud83d\udcca Earnings results"
-  },
-  {
-   "ticker": "MTZ",
-   "cat": "SEC 1.01",
-   "t": 1796680067.6533737,
-   "headline": "8-K: \ud83e\udd1d Major agreement signed"
-  },
-  {
-   "ticker": "OGE",
-   "cat": "SEC 5.02",
-   "t": 1796680071.8115351,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
-  {
-   "ticker": "CBOE",
-   "cat": "SEC 5.02",
-   "t": 1796680077.1736157,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
   {
    "ticker": "JPM",
    "cat": "SEC 5.02",
@@ -19711,9 +19721,33 @@
    "cat": "SEC 5.02",
    "t": 1798496021.9214864,
    "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "PKX",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798544646.0166938,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "IMOS",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798544653.2832148,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "IMOS",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798544657.1016421,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "ING",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1798544662.2108595,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798542173.7550778,
- "mx_turn": 734
+ "mx_last": 1798544665.6431758,
+ "mx_turn": 735
 }
