@@ -1,8 +1,5 @@
 {
  "sent": {
-  "news-8952969": 1798321425.863165,
-  "news-8940254": 1798321425.863165,
-  "sec-0001178913-26-005866": 1798321428.6471188,
   "sec-0001628280-26-081143": 1798323208.428469,
   "sec-0001084765-26-000087": 1798323208.428469,
   "sec-0001628280-26-081141": 1798323208.428469,
@@ -951,7 +948,30 @@
   "sec-0001104659-26-141357": 1798579622.595485,
   "sec-0001213900-26-133555": 1798579622.595485,
   "sec-0001185185-26-006277": 1798579622.595485,
-  "sec-0001104659-26-141355": 1798579622.595485
+  "sec-0001104659-26-141355": 1798579622.595485,
+  "news-8966353": 1798581715.8608327,
+  "news-8966459": 1798581715.8608327,
+  "sec-0001193125-26-513640": 1798581718.741004,
+  "sec-0001213900-26-133613": 1798581718.741004,
+  "sec-0001493152-26-058611": 1798581718.741004,
+  "sec-0000764065-26-000132": 1798581718.741004,
+  "sec-0001628280-26-081423": 1798581718.741004,
+  "sec-0000320335-26-000244": 1798581718.741004,
+  "sec-0001628280-26-081419": 1798581718.741004,
+  "sec-0002030772-26-000046": 1798581718.741004,
+  "sec-0001477932-26-007797": 1798581718.741004,
+  "sec-0001193125-26-513505": 1798581718.741004,
+  "sec-0001213900-26-133594": 1798581718.741004,
+  "sec-0001079973-26-001664": 1798581718.741004,
+  "sec-0001193125-26-513641": 1798581718.741004,
+  "sec-0001104659-26-141396": 1798581718.741004,
+  "sec-0001104659-26-141395": 1798581718.741004,
+  "sec-0001292814-26-005662": 1798581718.741004,
+  "sec-0001104659-26-141393": 1798581718.741004,
+  "sec-0001213900-26-133596": 1798581718.741004,
+  "sec-0001213900-26-133595": 1798581718.741004,
+  "sec-0001213900-26-133593": 1798581718.741004,
+  "sec-0001654954-26-010880": 1798581718.741004
  },
  "caps": {
   "SXTP": {
@@ -1663,12 +1683,12 @@
    "t": 1796305393.2770612
   },
   "UL": {
-   "cap": 104.926543382,
+   "cap": 110.11657118299999,
    "name": "Unilever PLC",
    "exchange": "LONDON STOCK EXCHANGE",
    "country": "GB",
    "industry": "Consumer products",
-   "t": 1797875879.1876352
+   "t": 1798581740.3719473
   },
   "HOV": {
    "cap": 0.5084942871793919,
@@ -1787,12 +1807,12 @@
    "t": 1796334185.056121
   },
   "JAGX": {
-   "cap": 0.002861377,
+   "cap": 0.0031069429999999996,
    "name": "Jaguar Health Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Pharmaceuticals",
-   "t": 1797863370.8440943
+   "t": 1798581720.1513734
   },
   "DIS": {
    "cap": 221.94138473414344,
@@ -3379,12 +3399,12 @@
    "t": 1797371027.9360657
   },
   "EPRX": {
-   "cap": 0.622904006,
+   "cap": 0.26974569600000003,
    "name": "Eupraxia Pharmaceuticals Inc",
    "exchange": "TORONTO STOCK EXCHANGE",
    "country": "CA",
    "industry": "Biotechnology",
-   "t": 1796419243.5850017
+   "t": 1798581730.868062
   },
   "BLRX": {
    "cap": 0.029920746,
@@ -11731,20 +11751,20 @@
    "t": 1797371014.9072661
   },
   "PAM": {
-   "cap": 6512.69576,
+   "cap": 6699.86625,
    "name": "Pampa Energia SA",
    "exchange": "BOLSA DE COMERCIO DE BUENOS AIRES",
    "country": "AR",
    "industry": "Utilities",
-   "t": 1797371016.2731373
+   "t": 1798581732.087683
   },
   "MRT": {
-   "cap": 0.15023101,
+   "cap": 0.135553272,
    "name": "Marti Technologies Inc",
    "exchange": "NYSE MKT LLC",
    "country": "US",
    "industry": "Road & Rail",
-   "t": 1797371019.83451
+   "t": 1798581736.7040668
   },
   "RNTZ": {
    "cap": 0.0134656303404,
@@ -12819,12 +12839,12 @@
    "t": 1797460756.5168283
   },
   "GL": {
-   "cap": 10.70942515866127,
+   "cap": 10.778829764,
    "name": "Globe Life Inc.",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Insurance",
-   "t": 1797460757.7489934
+   "t": 1798581723.885819
   },
   "APAC": {
    "cap": 0.08332181648843928,
@@ -14659,20 +14679,20 @@
    "t": 1797630893.0081086
   },
   "CLF": {
-   "cap": 6.242199628541045,
+   "cap": 7.788484499,
    "name": "Cleveland-Cliffs Inc",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Metals & Mining",
-   "t": 1797630894.241447
+   "t": 1798581721.377053
   },
   "TRNS": {
-   "cap": 0.9954088469805157,
+   "cap": 0.984405134,
    "name": "Transcat, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Trading Companies & Distributors",
-   "t": 1797630895.4726973
+   "t": 1798581722.6563833
   },
   "VAI": {
    "cap": 0.031010000000000003,
@@ -18305,21 +18325,49 @@
    "country": "CN",
    "industry": "Machinery",
    "t": 1798579669.0551403
+  },
+  "LNZA": {
+   "cap": 0.021989851,
+   "name": "Lanzatech Global Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Commercial Services & Supplies",
+   "t": 1798581726.8543723
+  },
+  "KIDZ": {
+   "cap": 0.000384863,
+   "name": "KIDZ AI Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Diversified Consumer Services",
+   "t": 1798581728.0781024
+  },
+  "GEO": {
+   "cap": 4.357607941,
+   "name": "The GEO Group, Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Commercial Services & Supplies",
+   "t": 1798581729.357964
+  },
+  "YDDL": {
+   "cap": 0.044829999999999995,
+   "name": "One and one Green Technologies.INC",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "PH",
+   "industry": "Metals & Mining",
+   "t": 1798581737.92744
+  },
+  "JWEL": {
+   "cap": 0.002922641,
+   "name": "Jowell Global Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Retail",
+   "t": 1798581739.1486654
   }
  },
  "pending": [
-  {
-   "ticker": "BB",
-   "cat": "SEC 5.02",
-   "price": 13.04,
-   "t": 1798493709.0991354
-  },
-  {
-   "ticker": "DVN",
-   "cat": "SEC 5.02",
-   "price": 43.41,
-   "t": 1798493711.8741755
-  },
   {
    "ticker": "MKC",
    "cat": "SEC 5.02",
@@ -18385,6 +18433,18 @@
    "cat": "SEC 4.01",
    "price": 32.71,
    "t": 1798579636.0633702
+  },
+  {
+   "ticker": "GL",
+   "cat": "SEC 5.02",
+   "price": 142.97,
+   "t": 1798581725.562277
+  },
+  {
+   "ticker": "PAM",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 71.79,
+   "t": 1798581734.9708064
   }
  ],
  "stats": {
@@ -18399,9 +18459,9 @@
    "up": 25
   },
   "SEC 5.02": {
-   "n": 135,
-   "sum": -65.82688978796058,
-   "up": 39
+   "n": 137,
+   "sum": -64.88150599552917,
+   "up": 40
   },
   "6-K \ud83d\udcb0 Buyback / split": {
    "n": 33,
@@ -18445,18 +18505,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "CHRW",
-   "cat": "SEC 1.01",
-   "t": 1796680110.1314178,
-   "headline": "8-K: \ud83e\udd1d Major agreement signed"
-  },
-  {
-   "ticker": "PM",
-   "cat": "SEC 1.01",
-   "t": 1796680113.0438573,
-   "headline": "8-K: \ud83e\udd1d Major agreement signed"
-  },
   {
    "ticker": "CF",
    "cat": "SEC 5.02",
@@ -20244,9 +20292,21 @@
    "cat": "SEC 4.01",
    "t": 1798579636.063369,
    "headline": "8-K: \u26a0\ufe0f Auditor changed"
+  },
+  {
+   "ticker": "GL",
+   "cat": "SEC 5.02",
+   "t": 1798581725.5622752,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "PAM",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798581734.9708042,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798579672.6978726,
- "mx_turn": 748
+ "mx_last": 1798581740.8962486,
+ "mx_turn": 749
 }
