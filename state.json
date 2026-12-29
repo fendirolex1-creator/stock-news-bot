@@ -1,14 +1,5 @@
 {
  "sent": {
-  "news-8951459": 1798293454.878836,
-  "news-8951460": 1798293454.878836,
-  "sec-0001292814-26-005606": 1798293457.6454105,
-  "sec-0001213900-26-132122": 1798293457.6454105,
-  "sec-0001213900-26-132119": 1798293457.6454105,
-  "sec-0000950103-26-019699": 1798293457.6454105,
-  "sec-0001213900-26-132115": 1798293457.6454105,
-  "sec-0001292814-26-005602": 1798293457.6454105,
-  "sec-0001493152-26-057989": 1798293457.6454105,
   "news-8938691": 1798295049.5710616,
   "sec-0001171843-26-008248": 1798295052.2823486,
   "sec-0000933267-26-000115": 1798295052.2823486,
@@ -825,7 +816,31 @@
   "sec-0001213900-26-133336": 1798550946.817424,
   "sec-0001104659-26-141160": 1798550946.817424,
   "sec-0001193125-26-511287": 1798550946.817424,
-  "sec-0001654954-26-010860": 1798550946.817424
+  "sec-0001654954-26-010860": 1798550946.817424,
+  "news-8964918": 1798553883.1079438,
+  "sec-0001129928-26-000096": 1798553885.7685204,
+  "sec-0001213900-26-133356": 1798553885.7685204,
+  "sec-0001193125-26-511491": 1798553885.7685204,
+  "sec-0001040130-26-000089": 1798553885.7685204,
+  "sec-0001174947-26-001068": 1798553885.7685204,
+  "sec-0001104659-26-141180": 1798553885.7685204,
+  "sec-0001753926-26-002511": 1798553885.7685204,
+  "sec-0001193125-26-511430": 1798553885.7685204,
+  "sec-0001939433-26-000206": 1798553885.7685204,
+  "sec-0001331754-26-000260": 1798553885.7685204,
+  "sec-0001794546-26-000028": 1798553885.7685204,
+  "sec-0001213900-26-133357": 1798553885.7685204,
+  "sec-0001104659-26-141187": 1798553885.7685204,
+  "sec-0001493152-26-058552": 1798553885.7685204,
+  "sec-0001062993-26-006692": 1798553885.7685204,
+  "sec-0000933267-26-000121": 1798553885.7685204,
+  "sec-0001654954-26-010862": 1798553885.7685204,
+  "sec-0001213900-26-133353": 1798553885.7685204,
+  "sec-0001213900-26-133351": 1798553885.7685204,
+  "sec-0001628280-26-081367": 1798553885.7685204,
+  "sec-0001104659-26-141168": 1798553885.7685204,
+  "sec-0001731122-26-001569": 1798553885.7685204,
+  "mx-ff6cdefb-4e55-4a9d-9476-55d27dde688d": 1798553909.5408912
  },
  "caps": {
   "SXTP": {
@@ -945,12 +960,12 @@
    "t": 1796303809.1876547
   },
   "NUR": {
-   "cap": 0.01291,
+   "cap": 0.00418,
    "name": "NuRAN Wireless Inc",
    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
    "country": "CA",
-   "industry": "N/A",
-   "t": 1797863399.4933624
+   "industry": "Telecommunication",
+   "t": 1798553899.973107
   },
   "CM": {
    "cap": 140.218622033,
@@ -1025,12 +1040,12 @@
    "t": 1797425931.7050622
   },
   "VOD": {
-   "cap": 27.592200000000002,
+   "cap": 29.10237,
    "name": "Vodafone Group PLC",
    "exchange": "LONDON STOCK EXCHANGE",
    "country": "GB",
    "industry": "Telecommunication",
-   "t": 1797599351.7895455
+   "t": 1798553901.640519
   },
   "SGHC": {
    "cap": 5.350257832204566,
@@ -4373,12 +4388,12 @@
    "t": 1796653980.763617
   },
   "LGHL": {
-   "cap": 3.5254e-05,
+   "cap": 2.8954e-05,
    "name": "Lion Group Holding Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "SG",
    "industry": "Financial Services",
-   "t": 1797285526.098304
+   "t": 1798553897.5514731
   },
   "TORO": {
    "cap": 0.11922969000000001,
@@ -7893,12 +7908,12 @@
    "t": 1797860623.3520863
   },
   "HMY": {
-   "cap": 162.81701696800002,
-   "name": "Harmony Gold Mining Company Ltd",
+   "cap": 167.355015794,
+   "name": "Harmony Gold Mining Company Limited",
    "exchange": "JOHANNESBURG STOCK EXCHANGE",
    "country": "ZA",
    "industry": "Metals & Mining",
-   "t": 1796907685.3105202
+   "t": 1798553904.5625374
   },
   "ACIU": {
    "cap": 0.1811569521945946,
@@ -8173,12 +8188,12 @@
    "t": 1796919958.2957177
   },
   "BOSC": {
-   "cap": 0.027703394,
+   "cap": 0.027348221,
    "name": "BOS Better Online Solutions Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "IL",
    "industry": "Communications",
-   "t": 1797525035.3676589
+   "t": 1798553903.3329523
   },
   "LEE": {
    "cap": 0.1545377584516349,
@@ -10717,12 +10732,12 @@
    "t": 1797285472.544668
   },
   "FLEX": {
-   "cap": 26.198465341835057,
+   "cap": 31.564699097000002,
    "name": "Flex Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Electrical Equipment",
-   "t": 1797285476.5067716
+   "t": 1798553891.9401531
   },
   "AXM": {
    "cap": null,
@@ -10730,7 +10745,7 @@
    "exchange": "",
    "country": "",
    "industry": "",
-   "t": 1797285479.3853521
+   "t": 1798553894.9758036
   },
   "GPRO": {
    "cap": 0.10686622694517725,
@@ -15709,12 +15724,12 @@
    "t": 1797938125.3902192
   },
   "IFBD": {
-   "cap": 0.012037204094339622,
+   "cap": 0.010727031,
    "name": "Infobird Co Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "HK",
    "industry": "Technology",
-   "t": 1797938126.633122
+   "t": 1798553909.2190073
   },
   "OTLY": {
    "cap": 0.37146239600000003,
@@ -17907,6 +17922,62 @@
    "country": "CN",
    "industry": "Health Care",
    "t": 1798550960.3394113
+  },
+  "FLZH": {
+   "cap": 0.000232931,
+   "name": "Flash Sports & Media Holdings, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Machinery",
+   "t": 1798553887.0804687
+  },
+  "VELO": {
+   "cap": 0.08775,
+   "name": "Velo3D Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Machinery",
+   "t": 1798553888.286708
+  },
+  "PETS": {
+   "cap": 0.022155694,
+   "name": "PetMed Express, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Retail",
+   "t": 1798553889.5033395
+  },
+  "NODK": {
+   "cap": 0.29428279500000004,
+   "name": "NI Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Insurance",
+   "t": 1798553890.7137573
+  },
+  "CARL": {
+   "cap": 0.7278525379999999,
+   "name": "Carlsmed, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Health Care",
+   "t": 1798553896.184483
+  },
+  "IH": {
+   "cap": 0.062364457,
+   "name": "iHuman Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CN",
+   "industry": "Media",
+   "t": 1798553898.7630455
+  },
+  "SEED": {
+   "cap": 0.006478220000000001,
+   "name": "Origin Agritech Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Food Products",
+   "t": 1798553908.008203
   }
  },
  "pending": [
@@ -17963,6 +18034,18 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 34.67,
    "t": 1798547174.0345812
+  },
+  {
+   "ticker": "FLEX",
+   "cat": "SEC 1.01",
+   "price": 85.35,
+   "t": 1798553893.7499185
+  },
+  {
+   "ticker": "HMY",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 14.39,
+   "t": 1798553906.7953863
   }
  ],
  "stats": {
@@ -18023,18 +18106,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "WEC",
-   "cat": "SEC 5.02",
-   "t": 1796680090.5765073,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
-  {
-   "ticker": "CI",
-   "cat": "SEC 5.02",
-   "t": 1796680093.4969516,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
   {
    "ticker": "RVMD",
    "cat": "SEC 5.02",
@@ -19822,9 +19893,21 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1798547174.03458,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "FLEX",
+   "cat": "SEC 1.01",
+   "t": 1798553893.749916,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "HMY",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798553906.7953842,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798550961.9373255,
- "mx_turn": 737
+ "mx_last": 1798553909.2201042,
+ "mx_turn": 738
 }
