@@ -960,7 +960,18 @@
   "sec-0001493152-26-058726": 1798642278.6880481,
   "sec-0001731122-26-001579": 1798642278.6880481,
   "sec-0001062993-26-006707": 1798642278.6880481,
-  "sec-0001178913-26-005937": 1798642278.6880481
+  "sec-0001178913-26-005937": 1798642278.6880481,
+  "news-8969426": 1798644859.6154075,
+  "news-8969530": 1798644859.6154075,
+  "news-8969427": 1798644859.6154075,
+  "news-8969529": 1798644859.6154075,
+  "news-8969425": 1798644859.6154075,
+  "sec-0001437749-26-040871": 1798644862.3144,
+  "sec-0001437749-26-040870": 1798644862.3144,
+  "sec-0001493152-26-058734": 1798644862.3144,
+  "sec-0001174947-26-001071": 1798644862.3144,
+  "sec-0001279569-26-001174": 1798644862.3144,
+  "sec-0001213900-26-133884": 1798644862.3144
  },
  "caps": {
   "SXTP": {
@@ -2008,12 +2019,12 @@
    "t": 1796334255.6235855
   },
   "AREB": {
-   "cap": 0.0006207140082644629,
+   "cap": 0.000289667,
    "name": "American Rebel Holdings Inc",
-   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "exchange": "OTC MARKETS",
    "country": "US",
    "industry": "Commercial Services & Supplies",
-   "t": 1797420625.013179
+   "t": 1798644866.8508341
   },
   "HHS": {
    "cap": 0.03298501420248869,
@@ -4612,12 +4623,12 @@
    "t": 1796653998.8450506
   },
   "HITI": {
-   "cap": 0.283473526,
+   "cap": 0.27099355,
    "name": "High Tide Inc",
    "exchange": "TSX VENTURE EXCHANGE - NEX",
    "country": "CA",
    "industry": "Pharmaceuticals",
-   "t": 1796654000.3116446
+   "t": 1798644874.7604752
   },
   "CHSCL": {
    "cap": 0.31477679999999997,
@@ -18514,6 +18525,22 @@
    "country": "IL",
    "industry": "Pharmaceuticals",
    "t": 1798642289.8287487
+  },
+  "GEOS": {
+   "cap": 0.030270223000000002,
+   "name": "Geospace Technologies Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1798644864.5760646
+  },
+  "NUVR": {
+   "cap": 0.08254064800000001,
+   "name": "Nuvera Communications, Inc.",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Telecommunication",
+   "t": 1798644865.7196941
   }
  },
  "pending": [
@@ -18564,6 +18591,12 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 22.06,
    "t": 1798630639.5452244
+  },
+  {
+   "ticker": "E",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "price": 53.06,
+   "t": 1798644873.625299
   }
  ],
  "stats": {
@@ -18624,12 +18657,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "ALB",
-   "cat": "SEC 2.05",
-   "t": 1796683543.0405595,
-   "headline": "8-K: \u2702\ufe0f Restructuring / layoffs"
-  },
   {
    "ticker": "ALLE",
    "cat": "SEC 5.02",
@@ -20423,9 +20450,15 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1798630639.5452228,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "E",
+   "cat": "6-K \ud83d\udcb0 Buyback / split",
+   "t": 1798644873.6252966,
+   "headline": "6-K: \ud83d\udcb0 Buyback / split"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798642289.8295522,
- "mx_turn": 771
+ "mx_last": 1798644874.7620595,
+ "mx_turn": 772
 }
