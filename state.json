@@ -1,7 +1,5 @@
 {
  "sent": {
-  "news-8957580": 1798409806.302412,
-  "news-8943925": 1798409806.302412,
   "news-8957782": 1798411782.6687768,
   "news-8957681": 1798411782.6687768,
   "news-8957680": 1798411782.6687768,
@@ -1096,7 +1094,45 @@
   "sec-0001292814-26-005674": 1798667526.9335122,
   "sec-0001178913-26-005944": 1798667526.9335122,
   "sec-0001185185-26-006304": 1798667526.9335122,
-  "sec-0001104659-26-141699": 1798667526.9335122
+  "sec-0001104659-26-141699": 1798667526.9335122,
+  "news-8930854": 1798669574.319142,
+  "news-8930855": 1798669574.319142,
+  "sec-0001104659-26-141739": 1798669577.1146626,
+  "sec-0001213900-26-134145": 1798669577.1146626,
+  "sec-0001193125-26-515462": 1798669577.1146626,
+  "sec-0001193125-26-515459": 1798669577.1146626,
+  "sec-0001493152-26-058909": 1798669577.1146626,
+  "sec-0001871638-26-000098": 1798669577.1146626,
+  "sec-0001193125-26-515442": 1798669577.1146626,
+  "sec-0001193125-26-515434": 1798669577.1146626,
+  "sec-0001437749-26-040916": 1798669577.1146626,
+  "sec-0001493152-26-058904": 1798669577.1146626,
+  "sec-0001193125-26-515418": 1798669577.1146626,
+  "sec-0001104659-26-141724": 1798669577.1146626,
+  "sec-0001213900-26-134122": 1798669577.1146626,
+  "sec-0001683168-26-009827": 1798669577.1146626,
+  "sec-0001683168-26-009826": 1798669577.1146626,
+  "sec-0001193125-26-515406": 1798669577.1146626,
+  "sec-0001213900-26-134109": 1798669577.1146626,
+  "sec-0001062993-26-006714": 1798669577.1146626,
+  "sec-0001213900-26-134144": 1798669577.1146626,
+  "sec-0001731122-26-001592": 1798669577.1146626,
+  "sec-0001213900-26-134143": 1798669577.1146626,
+  "sec-0001292814-26-005680": 1798669577.1146626,
+  "sec-0001279569-26-001176": 1798669577.1146626,
+  "sec-0001493152-26-058911": 1798669577.1146626,
+  "sec-0001213900-26-134137": 1798669577.1146626,
+  "sec-0001493152-26-058910": 1798669577.1146626,
+  "sec-0001213900-26-134131": 1798669577.1146626,
+  "sec-0001213900-26-134124": 1798669577.1146626,
+  "sec-0001731122-26-001590": 1798669577.1146626,
+  "sec-0001171843-26-008318": 1798669577.1146626,
+  "sec-0001213900-26-134121": 1798669577.1146626,
+  "sec-0001292814-26-005678": 1798669577.1146626,
+  "sec-0000931427-26-000021": 1798669577.1146626,
+  "sec-0001292814-26-005676": 1798669577.1146626,
+  "sec-0001213900-26-134114": 1798669577.1146626,
+  "sec-0001493152-26-058894": 1798669577.1146626
  },
  "caps": {
   "SXTP": {
@@ -1784,12 +1820,12 @@
    "t": 1796303964.4175127
   },
   "WLDS": {
-   "cap": 0.00322,
+   "cap": 0.00333,
    "name": "Wearable Devices Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "IL",
    "industry": "Technology",
-   "t": 1796914468.5834918
+   "t": 1798669598.4254375
   },
   "IMNN": {
    "cap": 0.001913749,
@@ -3617,7 +3653,7 @@
    "exchange": "BOLSA DE COMERCIO DE BUENOS AIRES",
    "country": "AR",
    "industry": "Energy",
-   "t": 1798025187.4563754
+   "t": 1798669604.427757
   },
   "BMY": {
    "cap": 129.04314127373812,
@@ -3652,12 +3688,12 @@
    "t": 1796422414.690589
   },
   "AIRE": {
-   "cap": 0.0016875232183908044,
+   "cap": 0.002096832,
    "name": "reAlpha Tech Corp",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Technology",
-   "t": 1797458896.379284
+   "t": 1798669586.0016496
   },
   "HUBB": {
    "cap": 24.035712878403263,
@@ -4140,12 +4176,12 @@
    "t": 1797460755.3058968
   },
   "BZAI": {
-   "cap": 0.020272877000000005,
+   "cap": 0.030496324000000002,
    "name": "Blaize Holdings Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Semiconductors",
-   "t": 1796641590.1514702
+   "t": 1798669581.0960162
   },
   "PLAB": {
    "cap": 1.5533955067027996,
@@ -6716,12 +6752,12 @@
    "t": 1798498244.672351
   },
   "VEEA": {
-   "cap": 0.01499,
+   "cap": 0.01059,
    "name": "Veea Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Technology",
-   "t": 1796772028.1035912
+   "t": 1798669578.6475704
   },
   "GNVR": {
    "cap": 0.004412906404074703,
@@ -7732,12 +7768,12 @@
    "t": 1796853304.4718933
   },
   "YTRA": {
-   "cap": 0.05055,
+   "cap": 0.06287,
    "name": "Yatra Online Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "IN",
    "industry": "Hotels, Restaurants & Leisure",
-   "t": 1796853305.6241288
+   "t": 1798669595.9747868
   },
   "PDD": {
    "cap": 123.16649411899999,
@@ -10428,12 +10464,12 @@
    "t": 1798457072.1424918
   },
   "ZBAO": {
-   "cap": 0.00228,
+   "cap": 0.00128,
    "name": "Zhibao Technology Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Insurance",
-   "t": 1797249499.0045226
+   "t": 1798669593.5163586
   },
   "PERI": {
    "cap": 0.36796359150309454,
@@ -12220,12 +12256,12 @@
    "t": 1797420655.3698986
   },
   "OGG": {
-   "cap": 0.88441196,
-   "name": "Osisko Development Corp",
+   "cap": 0.843350015,
+   "name": "Osisko Gold Group Inc",
    "exchange": "TSX VENTURE EXCHANGE - NEX",
    "country": "CA",
    "industry": "Metals & Mining",
-   "t": 1797420657.7850337
+   "t": 1798669600.8689904
   },
   "WBUY": {
    "cap": 0.00285,
@@ -13164,12 +13200,12 @@
    "t": 1797509674.219562
   },
   "AUST": {
-   "cap": 0.005792139197386842,
+   "cap": 0.006669861,
    "name": "Austin Gold Corp",
    "exchange": "NYSE MKT LLC",
    "country": "CA",
    "industry": "Metals & Mining",
-   "t": 1797509678.9079998
+   "t": 1798669591.0716121
   },
   "AUXX": {
    "cap": 0.540378751,
@@ -13204,20 +13240,20 @@
    "t": 1797512587.1572678
   },
   "CITR": {
-   "cap": 0.04966677734408601,
+   "cap": 0.049167614,
    "name": "CitroTech Inc",
    "exchange": "NYSE MKT LLC",
    "country": "US",
    "industry": "Commercial Services & Supplies",
-   "t": 1797512588.330866
+   "t": 1798669588.4421964
   },
   "FCEL": {
-   "cap": 0.6412326467224434,
+   "cap": 0.49610405100000005,
    "name": "Fuelcell Energy Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Electrical Equipment",
-   "t": 1797512589.513376
+   "t": 1798669584.7702732
   },
   "CLYM": {
    "cap": 0.7271786440227828,
@@ -16508,12 +16544,12 @@
    "t": 1797976669.384896
   },
   "HUBG": {
-   "cap": 1.234077767272095,
+   "cap": 1.1417360109999999,
    "name": "Hub Group, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Logistics & Transportation",
-   "t": 1797976670.5841827
+   "t": 1798669582.3190238
   },
   "AGM": {
    "cap": 1.7506594771092183,
@@ -18914,21 +18950,73 @@
    "country": "HK",
    "industry": "Textiles, Apparel & Luxury Goods",
    "t": 1798667565.3599374
+  },
+  "SRFM": {
+   "cap": 0.051026743000000006,
+   "name": "Surf Air Mobility Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Airlines",
+   "t": 1798669579.8697011
+  },
+  "SKFG": {
+   "cap": 0.008839913,
+   "name": "Stark Focus Group Inc",
+   "exchange": "OTC MARKETS",
+   "country": "CA",
+   "industry": "N/A",
+   "t": 1798669583.547398
+  },
+  "VNOV": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1798669587.2193642
+  },
+  "IRHO": {
+   "cap": 0.298477606,
+   "name": "Iron Horse Acquisition II Corp.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1798669589.6759064
+  },
+  "AGRZ": {
+   "cap": 0.0024148520000000003,
+   "name": "Agroz Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "MY",
+   "industry": "Construction",
+   "t": 1798669592.2954426
+  },
+  "CRDL": {
+   "cap": 0.146841657,
+   "name": "Cardiol Therapeutics Inc",
+   "exchange": "TORONTO STOCK EXCHANGE",
+   "country": "CA",
+   "industry": "Pharmaceuticals",
+   "t": 1798669594.7482042
+  },
+  "WYHG": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1798669597.2003736
+  },
+  "CPOP": {
+   "cap": 0.0035525419999999997,
+   "name": "Pop Culture Group Co Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Media",
+   "t": 1798669599.6500497
   }
  },
  "pending": [
-  {
-   "ticker": "GL",
-   "cat": "SEC 5.02",
-   "price": 142.97,
-   "t": 1798581725.562277
-  },
-  {
-   "ticker": "PAM",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "price": 71.79,
-   "t": 1798581734.9708064
-  },
   {
    "ticker": "FRFHF",
    "cat": "6-K \ud83e\udd1d Deal / takeover",
@@ -18982,6 +19070,12 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 12.17,
    "t": 1798667562.0218165
+  },
+  {
+   "ticker": "PBR",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 16.49,
+   "t": 1798669603.2038805
   }
  ],
  "stats": {
@@ -18996,8 +19090,8 @@
    "up": 25
   },
   "SEC 5.02": {
-   "n": 138,
-   "sum": -66.0230585069447,
+   "n": 139,
+   "sum": -67.31004179015096,
    "up": 40
   },
   "6-K \ud83d\udcb0 Buyback / split": {
@@ -19006,8 +19100,8 @@
    "up": 15
   },
   "6-K \ud83e\udd1d Deal / takeover": {
-   "n": 89,
-   "sum": 22.146539347757912,
+   "n": 90,
+   "sum": 21.436133998823518,
    "up": 40
   },
   "6-K \ud83c\udfdb\ufe0f Contract / partnership": {
@@ -19047,12 +19141,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "SAIL",
-   "cat": "SEC 2.02",
-   "t": 1796734147.6532593,
-   "headline": "8-K: \ud83d\udcca Earnings results"
-  },
   {
    "ticker": "SUNB",
    "cat": "SEC 2.02",
@@ -20846,9 +20934,15 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1798667562.0218148,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "PBR",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798669603.2038784,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798667566.5844178,
- "mx_turn": 781
+ "mx_last": 1798669605.6016085,
+ "mx_turn": 782
 }
