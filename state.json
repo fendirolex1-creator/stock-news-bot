@@ -1,6 +1,5 @@
 {
  "sent": {
-  "news-8957280": 1798404716.4790761,
   "news-8957380": 1798406280.0936267,
   "news-8957480": 1798408146.1142645,
   "news-8957481": 1798408146.1142645,
@@ -1015,7 +1014,54 @@
   "news-8943321": 1798662845.629791,
   "sec-0001193125-26-515103": 1798662848.3077178,
   "sec-0001213900-26-133989": 1798662848.3077178,
-  "sec-0001493152-26-058819": 1798662848.3077178
+  "sec-0001493152-26-058819": 1798662848.3077178,
+  "news-8970561": 1798665303.6122215,
+  "news-8970560": 1798665303.6122215,
+  "news-8970558": 1798665303.6122215,
+  "sec-0001628280-26-081498": 1798665306.3679044,
+  "sec-0001193125-26-515311": 1798665306.3679044,
+  "sec-0001437749-26-040896": 1798665306.3679044,
+  "sec-0001096906-26-002098": 1798665306.3679044,
+  "sec-0001580345-26-000040": 1798665306.3679044,
+  "sec-0001818502-26-000111": 1798665306.3679044,
+  "sec-0001792509-26-000035": 1798665306.3679044,
+  "sec-0001193125-26-515300": 1798665306.3679044,
+  "sec-0001104659-26-141673": 1798665306.3679044,
+  "sec-0001493152-26-058852": 1798665306.3679044,
+  "sec-0001493152-26-058848": 1798665306.3679044,
+  "sec-0001493152-26-058851": 1798665306.3679044,
+  "sec-0001193125-26-515298": 1798665306.3679044,
+  "sec-0001178913-26-005942": 1798665306.3679044,
+  "sec-0001628280-26-081495": 1798665306.3679044,
+  "sec-0000917251-26-000080": 1798665306.3679044,
+  "sec-0001193125-26-515297": 1798665306.3679044,
+  "sec-0001193125-26-515296": 1798665306.3679044,
+  "sec-0001193125-26-515287": 1798665306.3679044,
+  "sec-0001421517-26-000096": 1798665306.3679044,
+  "sec-0001213900-26-134036": 1798665306.3679044,
+  "sec-0001213900-26-134034": 1798665306.3679044,
+  "sec-0001213900-26-134033": 1798665306.3679044,
+  "sec-0001193125-26-515218": 1798665306.3679044,
+  "sec-0001336706-26-000102": 1798665306.3679044,
+  "sec-0001493152-26-058843": 1798665306.3679044,
+  "sec-0001193125-26-515216": 1798665306.3679044,
+  "sec-0001193125-26-515215": 1798665306.3679044,
+  "sec-0001437749-26-040898": 1798665306.3679044,
+  "sec-0001213900-26-134056": 1798665306.3679044,
+  "sec-0001185185-26-006303": 1798665306.3679044,
+  "sec-0001292814-26-005672": 1798665306.3679044,
+  "sec-0001493152-26-058855": 1798665306.3679044,
+  "sec-0001292814-26-005670": 1798665306.3679044,
+  "sec-0001104659-26-141667": 1798665306.3679044,
+  "sec-0001193125-26-515243": 1798665306.3679044,
+  "sec-0001213900-26-134038": 1798665306.3679044,
+  "sec-0001193125-26-515239": 1798665306.3679044,
+  "sec-0001213900-26-134037": 1798665306.3679044,
+  "sec-0001213900-26-134032": 1798665306.3679044,
+  "sec-0001493152-26-058845": 1798665306.3679044,
+  "sec-0001213900-26-134031": 1798665306.3679044,
+  "sec-0001213900-26-134030": 1798665306.3679044,
+  "sec-0001493152-26-058829": 1798665306.3679044
  },
  "caps": {
   "SXTP": {
@@ -1551,12 +1597,12 @@
    "t": 1798468823.3256574
   },
   "QTEX": {
-   "cap": 0.05290209181366153,
+   "cap": 0.049950791,
    "name": "Qtrex Quantum Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "IL",
    "industry": "Health Care",
-   "t": 1797949541.965695
+   "t": 1798665334.5631976
   },
   "WRD": {
    "cap": 1.38361,
@@ -2307,12 +2353,12 @@
    "t": 1798579665.433673
   },
   "BSBR": {
-   "cap": 97.59338356800001,
+   "cap": 102.35495088,
    "name": "Banco Santander Brasil SA",
    "exchange": "B3 S.A.",
    "country": "BR",
    "industry": "Banking",
-   "t": 1797887552.2960906
+   "t": 1798665335.7850487
   },
   "RPGL": {
    "cap": 0.11280650625111112,
@@ -3283,12 +3329,12 @@
    "t": 1796419208.6200566
   },
   "FTHM": {
-   "cap": 0.0023176353533568904,
+   "cap": 0.000155662,
    "name": "Fathom Holdings Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Real Estate",
-   "t": 1796419209.8375802
+   "t": 1798665312.7132304
   },
   "XYZ": {
    "cap": 45.79259,
@@ -3899,12 +3945,12 @@
    "t": 1796422469.408002
   },
   "DAVA": {
-   "cap": 0.0646402,
+   "cap": 0.092182548,
    "name": "Endava PLC",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "GB",
    "industry": "Technology",
-   "t": 1797942712.202954
+   "t": 1798665340.3653204
   },
   "DLO": {
    "cap": 3.497798113959935,
@@ -5843,12 +5889,12 @@
    "t": 1797634158.598876
   },
   "GPC": {
-   "cap": 17.186211639813493,
+   "cap": 16.363159806,
    "name": "Genuine Parts Co",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Distributors",
-   "t": 1796738446.3750913
+   "t": 1798665309.7200313
   },
   "ASO": {
    "cap": 3.8197387954175195,
@@ -7667,12 +7713,12 @@
    "t": 1797594114.0130198
   },
   "HUBC": {
-   "cap": 0.0005318085832451232,
+   "cap": 9.7464e-05,
    "name": "Hub Cyber Security Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "IL",
    "industry": "Technology",
-   "t": 1796853309.1504197
+   "t": 1798665341.5753937
   },
   "UPLD": {
    "cap": 0.0017883789999999999,
@@ -7795,12 +7841,12 @@
    "t": 1798630642.5866978
   },
   "ASND": {
-   "cap": 18.07213561830035,
+   "cap": 17.129533372999997,
    "name": "Ascendis Pharma A/S",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "DK",
    "industry": "Biotechnology",
-   "t": 1796856820.8547664
+   "t": 1798665342.799305
   },
   "WFG": {
    "cap": 7.12329,
@@ -9619,12 +9665,12 @@
    "t": 1797023892.313631
   },
   "SANM": {
-   "cap": 8.269466045,
+   "cap": 9.240139928000001,
    "name": "Sanmina Corporation",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Electrical Equipment",
-   "t": 1797023893.5079348
+   "t": 1798665317.6228855
   },
   "SBMT": {
    "cap": 0.17720365000000002,
@@ -12208,7 +12254,7 @@
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Hotels, Restaurants & Leisure",
-   "t": 1797423092.4424129
+   "t": 1798665339.1556838
   },
   "USAS": {
    "cap": 1.35534,
@@ -13259,12 +13305,12 @@
    "t": 1797515762.3599756
   },
   "ALAR": {
-   "cap": 0.023314843,
+   "cap": 0.021446666,
    "name": "Alarum Technologies Ltd",
    "exchange": "TEL AVIV STOCK EXCHANGE",
    "country": "IL",
    "industry": "Technology",
-   "t": 1797515763.5332394
+   "t": 1798665333.3397207
   },
   "ZOAR": {
    "cap": null,
@@ -15819,12 +15865,12 @@
    "t": 1798579670.283887
   },
   "INCR": {
-   "cap": 0.131805519,
+   "cap": 0.132713624,
    "name": "InterCure Ltd",
    "exchange": "TEL AVIV STOCK EXCHANGE",
    "country": "IL",
    "industry": "Pharmaceuticals",
-   "t": 1797891855.0463946
+   "t": 1798665337.5058398
   },
   "YDES": {
    "cap": 0.42081,
@@ -16619,12 +16665,12 @@
    "t": 1798025164.78793
   },
   "GSUN": {
-   "cap": 0.0011493089999999998,
+   "cap": 0.0012225189999999998,
    "name": "Golden Sun Technology Group Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Diversified Consumer Services",
-   "t": 1798025174.3101292
+   "t": 1798665347.727288
   },
   "WTF": {
    "cap": 0.019989999999999997,
@@ -18625,6 +18671,118 @@
    "country": "CA",
    "industry": "Pharmaceuticals",
    "t": 1798660692.8301463
+  },
+  "ZCAR": {
+   "cap": 0.00046248299999999997,
+   "name": "Zoomcar Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "IN",
+   "industry": "Road & Rail",
+   "t": 1798665313.938636
+  },
+  "TPVG": {
+   "cap": 0.133555893,
+   "name": "Triplepoint Venture Growth BDC Corp",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1798665315.1612456
+  },
+  "OPFI": {
+   "cap": 0.455844924,
+   "name": "OppFi Inc",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1798665316.3952103
+  },
+  "BRFH": {
+   "cap": 0.007932853,
+   "name": "Barfresh Food Group Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Food Products",
+   "t": 1798665318.846333
+  },
+  "ADC": {
+   "cap": 9.658700074,
+   "name": "Agree Realty Corporation",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Real Estate",
+   "t": 1798665320.0715263
+  },
+  "INO": {
+   "cap": 0.260356567,
+   "name": "Inovio Pharmaceuticals Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Biotechnology",
+   "t": 1798665321.2920606
+  },
+  "ERII": {
+   "cap": 0.373617094,
+   "name": "Energy Recovery, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Machinery",
+   "t": 1798665322.5133705
+  },
+  "SZZL": {
+   "cap": 0.26077999999999996,
+   "name": "Sizzle Acquisition Corp. II",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1798665323.7380176
+  },
+  "OYSE": {
+   "cap": 0.357456188,
+   "name": "Oyster Enterprises II Acquisition Corp",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1798665324.9426534
+  },
+  "FISV": {
+   "cap": 27.150394987,
+   "name": "Fiserv, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Financial Services",
+   "t": 1798665326.1646066
+  },
+  "VCRE": {
+   "cap": 3.0378000000000003,
+   "name": "Vicore Pharma Holding AB",
+   "exchange": "NASDAQ OMX NORDIC",
+   "country": "SE",
+   "industry": "Biotechnology",
+   "t": 1798665332.124873
+  },
+  "SORA": {
+   "cap": 0.052214398,
+   "name": "AsiaStrategy",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Distributors",
+   "t": 1798665345.2950277
+  },
+  "FDVS": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1798665346.5088477
+  },
+  "ENGS": {
+   "cap": 0.010661942,
+   "name": "Energys Group Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "GB",
+   "industry": "Construction",
+   "t": 1798665348.9388857
   }
  },
  "pending": [
@@ -18675,6 +18833,18 @@
    "cat": "6-K \ud83d\udcb0 Buyback / split",
    "price": 53.06,
    "t": 1798644873.625299
+  },
+  {
+   "ticker": "GPC",
+   "cat": "SEC 1.01",
+   "price": 118.06,
+   "t": 1798665311.4886794
+  },
+  {
+   "ticker": "FISV",
+   "cat": "SEC 5.02",
+   "price": 48.39,
+   "t": 1798665327.9943862
   }
  ],
  "stats": {
@@ -18735,18 +18905,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "ALLE",
-   "cat": "SEC 5.02",
-   "t": 1796683553.290156,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
-  {
-   "ticker": "ASR",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "t": 1796683561.900619,
-   "headline": "6-K: \ud83e\udd1d Deal / takeover"
-  },
   {
    "ticker": "SYM",
    "cat": "SEC 5.02",
@@ -20534,9 +20692,21 @@
    "cat": "6-K \ud83d\udcb0 Buyback / split",
    "t": 1798644873.6252966,
    "headline": "6-K: \ud83d\udcb0 Buyback / split"
+  },
+  {
+   "ticker": "GPC",
+   "cat": "SEC 1.01",
+   "t": 1798665311.4886782,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "FISV",
+   "cat": "SEC 5.02",
+   "t": 1798665327.9943845,
+   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798662851.003984,
- "mx_turn": 779
+ "mx_last": 1798665348.9399226,
+ "mx_turn": 780
 }
