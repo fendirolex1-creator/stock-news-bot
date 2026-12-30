@@ -1,8 +1,5 @@
 {
  "sent": {
-  "news-8955472": 1798370039.853365,
-  "news-8928574": 1798370039.853365,
-  "news-8928575": 1798370039.853365,
   "news-8955572": 1798372022.4118521,
   "news-8942302": 1798372022.4118521,
   "mx-0bfd673e-0bc3-4ae8-9b51-6b6ba2e31536": 1798372025.405607,
@@ -884,7 +881,35 @@
   "news-8968700": 1798628431.7790935,
   "news-8968701": 1798628431.7790935,
   "news-8968702": 1798628431.7790935,
-  "news-8968703": 1798628431.7790935
+  "news-8968703": 1798628431.7790935,
+  "news-8968705": 1798630621.2807631,
+  "news-8968807": 1798630621.2807631,
+  "news-8968806": 1798630621.2807631,
+  "sec-0001829126-26-013928": 1798630623.659498,
+  "sec-0001564708-26-000291": 1798630623.659498,
+  "sec-0001504461-26-000023": 1798630623.659498,
+  "sec-0001104659-26-141414": 1798630623.659498,
+  "sec-0001628280-26-081438": 1798630623.659498,
+  "sec-0001213900-26-133804": 1798630623.659498,
+  "sec-0001493152-26-058652": 1798630623.659498,
+  "sec-0001648257-26-000091": 1798630623.659498,
+  "sec-0001843586-26-000032": 1798630623.659498,
+  "sec-0001493152-26-058649": 1798630623.659498,
+  "sec-0001104659-26-141453": 1798630623.659498,
+  "sec-0001493152-26-058647": 1798630623.659498,
+  "sec-0001171843-26-008304": 1798630623.659498,
+  "sec-0001193125-26-513910": 1798630623.659498,
+  "sec-0001193125-26-513909": 1798630623.659498,
+  "sec-0001193125-26-513908": 1798630623.659498,
+  "sec-0001193125-26-513907": 1798630623.659498,
+  "sec-0001193125-26-513906": 1798630623.659498,
+  "sec-0001171843-26-008301": 1798630623.659498,
+  "sec-0001477932-26-007804": 1798630623.659498,
+  "sec-0001193125-26-513773": 1798630623.659498,
+  "sec-0001493152-26-058632": 1798630623.659498,
+  "sec-0001493152-26-058630": 1798630623.659498,
+  "sec-0001213900-26-133641": 1798630623.659498,
+  "mx-6d193d0f-61e8-41af-9b09-98eb33b4b237": 1798630647.3089635
  },
  "caps": {
   "SXTP": {
@@ -2928,12 +2953,12 @@
    "t": 1796395780.3797495
   },
   "BIDU": {
-   "cap": 21.81359442299674,
+   "cap": 20.10869321957847,
    "name": "Baidu, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Media",
-   "t": 1797420639.9215913
+   "t": 1798630640.6880744
   },
   "KC": {
    "cap": 2.13937875946146,
@@ -3368,12 +3393,12 @@
    "t": 1796419251.0492558
   },
   "YMT": {
-   "cap": 0.00762,
+   "cap": 0.02871,
    "name": "Yimutian Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Media",
-   "t": 1797509680.04346
+   "t": 1798630627.5391285
   },
   "INVZ": {
    "cap": 0.038856451331592684,
@@ -4424,12 +4449,12 @@
    "t": 1796653979.541131
   },
   "OIO": {
-   "cap": 0.591637569081081,
+   "cap": 0.5881573600000001,
    "name": "Oio Group",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "SG",
    "industry": "Commercial Services & Supplies",
-   "t": 1796653980.763617
+   "t": 1798630628.6672466
   },
   "LGHL": {
    "cap": 2.8954e-05,
@@ -7648,12 +7673,12 @@
    "t": 1796856818.2896912
   },
   "LKFT": {
-   "cap": 2.103434538,
+   "cap": 2.1205677919999997,
    "name": "Lakefront Biotherapeutics NV",
    "exchange": "NYSE EURONEXT - EURONEXT AMSTERDAM",
    "country": "BE",
    "industry": "Biotechnology",
-   "t": 1798025189.192445
+   "t": 1798630642.5866978
   },
   "ASND": {
    "cap": 18.07213561830035,
@@ -7792,12 +7817,12 @@
    "t": 1796902124.8016386
   },
   "IMOS": {
-   "cap": 45.653101125,
+   "cap": 41.003246839,
    "name": "ChipMOS Technologies Inc",
    "exchange": "TAIWAN STOCK EXCHANGE",
    "country": "TW",
    "industry": "Semiconductors",
-   "t": 1798025166.0144222
+   "t": 1798630635.1145263
   },
   "YI": {
    "cap": 0.01481,
@@ -9032,12 +9057,12 @@
    "t": 1796988707.7344146
   },
   "MNDR": {
-   "cap": 0.0010154769683102755,
+   "cap": 0.029980271,
    "name": "Mobile-health Network Solutions",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "SG",
    "industry": "Health Care",
-   "t": 1796988710.4770892
+   "t": 1798630644.8631995
   },
   "SKM": {
    "cap": 15134.333290100001,
@@ -9048,12 +9073,12 @@
    "t": 1796988714.7866974
   },
   "HCM": {
-   "cap": 20.534770089000002,
+   "cap": 18.842439444,
    "name": "HUTCHMED (China) Ltd",
    "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
    "country": "HK",
    "industry": "Pharmaceuticals",
-   "t": 1796988716.5638714
+   "t": 1798630629.8101194
   },
   "IBN": {
    "cap": 11744.156388672,
@@ -15776,12 +15801,12 @@
    "t": 1798553909.2190073
   },
   "OTLY": {
-   "cap": 0.37146239600000003,
+   "cap": 0.36412248799999997,
    "name": "Oatly Group AB",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "SE",
    "industry": "Food Products",
-   "t": 1797938127.7718656
+   "t": 1798630631.6947577
   },
   "BNR": {
    "cap": 0.12148589200000001,
@@ -18326,6 +18351,62 @@
    "country": "CL",
    "industry": "Banking",
    "t": 1798585430.7501836
+  },
+  "NTHI": {
+   "cap": 0.092610388,
+   "name": "NeOnc Technologies Holdings Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1798630624.8640645
+  },
+  "NGL": {
+   "cap": 1.920891893,
+   "name": "NGL Energy Partners LP",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "US",
+   "industry": "Energy",
+   "t": 1798630626.0046182
+  },
+  "WDH": {
+   "cap": 0.28631,
+   "name": "Waterdrop Inc.",
+   "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+   "country": "CN",
+   "industry": "Insurance",
+   "t": 1798630632.845494
+  },
+  "RYDE": {
+   "cap": 0.024893202,
+   "name": "Ryde Group Ltd",
+   "exchange": "NYSE MKT LLC",
+   "country": "SG",
+   "industry": "Road & Rail",
+   "t": 1798630633.9771729
+  },
+  "NVX": {
+   "cap": 0.076840407,
+   "name": "NOVONIX Limited",
+   "exchange": "ASX - ALL MARKETS",
+   "country": "AU",
+   "industry": "Electrical Equipment",
+   "t": 1798630643.725954
+  },
+  "AEHL": {
+   "cap": 0.167330746,
+   "name": "Antelope Enterprise Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Media",
+   "t": 1798630646.0093412
+  },
+  "HXHX": {
+   "cap": 0.001509934,
+   "name": "Haoxin Holdings Limited",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "CN",
+   "industry": "Road & Rail",
+   "t": 1798630647.1496205
   }
  },
  "pending": [
@@ -18406,6 +18487,18 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "price": 2069.47,
    "t": 1798585427.2782054
+  },
+  {
+   "ticker": "SKHY",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 117.32,
+   "t": 1798630637.707513
+  },
+  {
+   "ticker": "SMFG",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 22.06,
+   "t": 1798630639.5452244
   }
  ],
  "stats": {
@@ -18466,18 +18559,6 @@
   }
  },
  "alerts": [
-  {
-   "ticker": "COHR",
-   "cat": "SEC 5.02",
-   "t": 1796680122.563157,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
-  {
-   "ticker": "LOW",
-   "cat": "SEC 5.02",
-   "t": 1796683536.530901,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
   {
    "ticker": "ALB",
    "cat": "SEC 2.05",
@@ -20265,9 +20346,21 @@
    "cat": "6-K \ud83e\udd1d Deal / takeover",
    "t": 1798585427.2782032,
    "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "SKHY",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798630637.7075112,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "SMFG",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798630639.5452228,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798628443.3237495,
- "mx_turn": 766
+ "mx_last": 1798630647.151056,
+ "mx_turn": 767
 }
