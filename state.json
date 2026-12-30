@@ -1,14 +1,5 @@
 {
  "sent": {
-  "news-8957380": 1798406280.0936267,
-  "news-8957480": 1798408146.1142645,
-  "news-8957481": 1798408146.1142645,
-  "news-8930854": 1798408146.1142645,
-  "news-8930855": 1798408146.1142645,
-  "news-8930856": 1798408146.1142645,
-  "news-8930857": 1798408146.1142645,
-  "news-8930858": 1798408146.1142645,
-  "news-8930859": 1798408146.1142645,
   "news-8957580": 1798409806.302412,
   "news-8943925": 1798409806.302412,
   "news-8957782": 1798411782.6687768,
@@ -1061,7 +1052,51 @@
   "sec-0001493152-26-058845": 1798665306.3679044,
   "sec-0001213900-26-134031": 1798665306.3679044,
   "sec-0001213900-26-134030": 1798665306.3679044,
-  "sec-0001493152-26-058829": 1798665306.3679044
+  "sec-0001493152-26-058829": 1798665306.3679044,
+  "news-8970660": 1798667524.1319923,
+  "sec-0001493152-26-058886": 1798667526.9335122,
+  "sec-0001493152-26-058883": 1798667526.9335122,
+  "sec-0001193125-26-515386": 1798667526.9335122,
+  "sec-0000950142-26-003393": 1798667526.9335122,
+  "sec-0000922224-26-000056": 1798667526.9335122,
+  "sec-0001493152-26-058875": 1798667526.9335122,
+  "sec-0001493152-26-058873": 1798667526.9335122,
+  "sec-0001437749-26-040907": 1798667526.9335122,
+  "sec-0001214659-26-016031": 1798667526.9335122,
+  "sec-0001104659-26-141708": 1798667526.9335122,
+  "sec-0001104659-26-141707": 1798667526.9335122,
+  "sec-0001493152-26-058869": 1798667526.9335122,
+  "sec-0001213900-26-134091": 1798667526.9335122,
+  "sec-0000908311-26-000125": 1798667526.9335122,
+  "sec-0001493152-26-058867": 1798667526.9335122,
+  "sec-0001104659-26-141703": 1798667526.9335122,
+  "sec-0001731122-26-001584": 1798667526.9335122,
+  "sec-0001213900-26-134081": 1798667526.9335122,
+  "sec-0001006837-26-000149": 1798667526.9335122,
+  "sec-0001193125-26-515336": 1798667526.9335122,
+  "sec-0001539497-26-003438": 1798667526.9335122,
+  "sec-0001193125-26-515334": 1798667526.9335122,
+  "sec-0001438472-26-000050": 1798667526.9335122,
+  "sec-0001193125-26-515324": 1798667526.9335122,
+  "sec-0001193125-26-515323": 1798667526.9335122,
+  "sec-0001649749-26-000075": 1798667526.9335122,
+  "sec-0001213900-26-134058": 1798667526.9335122,
+  "sec-0001213900-26-134057": 1798667526.9335122,
+  "sec-0001628280-26-081500": 1798667526.9335122,
+  "sec-0001104659-26-141697": 1798667526.9335122,
+  "sec-0001193125-26-515322": 1798667526.9335122,
+  "sec-0001694028-26-000077": 1798667526.9335122,
+  "sec-0001493152-26-058879": 1798667526.9335122,
+  "sec-0000950103-26-020019": 1798667526.9335122,
+  "sec-0001437749-26-040911": 1798667526.9335122,
+  "sec-0001213900-26-134093": 1798667526.9335122,
+  "sec-0001213900-26-134094": 1798667526.9335122,
+  "sec-0001493152-26-058870": 1798667526.9335122,
+  "sec-0001493152-26-058868": 1798667526.9335122,
+  "sec-0001292814-26-005674": 1798667526.9335122,
+  "sec-0001178913-26-005944": 1798667526.9335122,
+  "sec-0001185185-26-006304": 1798667526.9335122,
+  "sec-0001104659-26-141699": 1798667526.9335122
  },
  "caps": {
   "SXTP": {
@@ -2145,12 +2180,12 @@
    "t": 1796337350.8529212
   },
   "AESI": {
-   "cap": 0.791003035200957,
+   "cap": 0.775345819,
    "name": "Atlas Energy Solutions Inc.",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Energy",
-   "t": 1796337352.0374005
+   "t": 1798667536.5829499
   },
   "LION": {
    "cap": 4.214682951757895,
@@ -2761,12 +2796,12 @@
    "t": 1798025169.4772785
   },
   "SAN": {
-   "cap": 150.091442487,
+   "cap": 153.976832119,
    "name": "Banco Santander S.A.",
    "exchange": "BOLSA DE MADRID",
    "country": "ES",
    "industry": "Banking",
-   "t": 1798030313.7215142
+   "t": 1798667551.8129926
   },
   "BTE": {
    "cap": 3.625823988,
@@ -5265,12 +5300,12 @@
    "t": 1796680154.4557946
   },
   "AACG": {
-   "cap": 0.027805984,
+   "cap": 0.012289013000000001,
    "name": "ATA Creativity Global",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "CN",
    "industry": "Diversified Consumer Services",
-   "t": 1797285514.6212053
+   "t": 1798667566.5833008
   },
   "MTLS": {
    "cap": 0.34887958056466767,
@@ -7065,12 +7100,12 @@
    "t": 1796826132.0787125
   },
   "APO": {
-   "cap": 69.8422652598969,
+   "cap": 69.676947213,
    "name": "Apollo Global Management, Inc.",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Financial Services",
-   "t": 1796826134.9602702
+   "t": 1798667528.7352927
   },
   "OKYO": {
    "cap": 0.1007606892565445,
@@ -10257,12 +10292,12 @@
    "t": 1798585429.593518
   },
   "BGL": {
-   "cap": 0.0006398954198552224,
+   "cap": 0.000503539,
    "name": "Blue Gold Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "KY",
    "industry": "Metals & Mining",
-   "t": 1797949539.6560044
+   "t": 1798667556.8550053
   },
   "KXIN": {
    "cap": 0.166172291,
@@ -10313,12 +10348,12 @@
    "t": 1797249460.9141445
   },
   "BHF": {
-   "cap": 1.5433412964471949,
+   "cap": 1.610918214,
    "name": "Brighthouse Financial, Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Insurance",
-   "t": 1797249462.1280305
+   "t": 1798667546.4170613
   },
   "AFL": {
    "cap": 56.340688349239386,
@@ -10609,12 +10644,12 @@
    "t": 1797942716.9367847
   },
   "SAFX": {
-   "cap": 0.08023621199999999,
+   "cap": 0.074806692,
    "name": "XCF Global Inc",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Energy",
-   "t": 1797887526.2625816
+   "t": 1798667532.9068632
   },
   "USAR": {
    "cap": 3.60824,
@@ -12881,12 +12916,12 @@
    "t": 1797458952.8064349
   },
   "BTCT": {
-   "cap": 0.009014258788447112,
+   "cap": 0.010417885,
    "name": "BTC Digital Ltd",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "SG",
    "industry": "Technology",
-   "t": 1797458955.0328803
+   "t": 1798667558.0846162
   },
   "BIP": {
    "cap": 40.2161112,
@@ -13033,12 +13068,12 @@
    "t": 1797505667.6799452
   },
   "ICL": {
-   "cap": 19.747833289133688,
-   "name": "ICL Group Ltd",
+   "cap": 19.70267577571585,
+   "name": "ICL Group Ltd.",
    "exchange": "TEL AVIV STOCK EXCHANGE",
    "country": "IL",
    "industry": "Chemicals",
-   "t": 1797505672.156018
+   "t": 1798667563.2499893
   },
   "HDL": {
    "cap": 4.7451717680000005,
@@ -14753,12 +14788,12 @@
    "t": 1797630888.102537
   },
   "VATE": {
-   "cap": 0.07517,
+   "cap": 0.035883563,
    "name": "Innovate Corp",
    "exchange": "NEW YORK STOCK EXCHANGE, INC.",
    "country": "US",
    "industry": "Construction",
-   "t": 1797630889.3292458
+   "t": 1798667545.1941874
   },
   "CBFV": {
    "cap": 0.18543516277892969,
@@ -14937,12 +14972,12 @@
    "t": 1797632261.3089113
   },
   "DTST": {
-   "cap": 0.005243913509433963,
+   "cap": 0.005632352,
    "name": "Data Storage Corp",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Technology",
-   "t": 1797632262.5308738
+   "t": 1798667542.740624
   },
   "CSPI": {
    "cap": 0.07479838503216375,
@@ -15153,12 +15188,12 @@
    "t": 1797851779.002303
   },
   "NIPG": {
-   "cap": 0.0063102340000000005,
+   "cap": 0.005609097,
    "name": "NIP Group Inc.",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "SE",
    "industry": "Media",
-   "t": 1797851787.0852532
+   "t": 1798667559.3134434
   },
   "SAEN": {
    "cap": 0.017869167000000002,
@@ -15393,12 +15428,12 @@
    "t": 1797863373.1740167
   },
   "CMCT": {
-   "cap": 0.016645395,
+   "cap": 0.02353202,
    "name": "Creative Media & Community Trust Corporation",
    "exchange": "NASDAQ NMS - GLOBAL MARKET",
    "country": "US",
    "industry": "Real Estate",
-   "t": 1797863374.3453736
+   "t": 1798667540.27301
   },
   "LGPS": {
    "cap": 0.014024855000000003,
@@ -18783,21 +18818,105 @@
    "country": "GB",
    "industry": "Construction",
    "t": 1798665348.9388857
+  },
+  "RAKR": {
+   "cap": 0.00090646,
+   "name": "Rainmaker Worldwide Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1798667531.6250813
+  },
+  "ADMT": {
+   "cap": 0.009638265,
+   "name": "Adm Tronics Unlimited, Inc",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "Chemicals",
+   "t": 1798667534.1368575
+  },
+  "RIOT": {
+   "cap": 6.809588730000001,
+   "name": "Riot Platforms, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1798667535.3579383
+  },
+  "ENVB": {
+   "cap": 0.002014148,
+   "name": "Enveric Biosciences Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1798667537.8218596
+  },
+  "CAST": {
+   "cap": 0.034565996,
+   "name": "Freecast Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Media",
+   "t": 1798667539.0349991
+  },
+  "WNHK": {
+   "cap": 0.0,
+   "name": "Winning Catering Group, Inc.",
+   "exchange": "OTC MARKETS",
+   "country": "US",
+   "industry": "N/A",
+   "t": 1798667541.5007856
+  },
+  "CRWPF": {
+   "cap": null,
+   "name": "",
+   "exchange": "",
+   "country": "",
+   "industry": "",
+   "t": 1798667543.968794
+  },
+  "VRNS": {
+   "cap": 5.74994,
+   "name": "Varonis Systems, Inc.",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Technology",
+   "t": 1798667547.6493409
+  },
+  "MYFW": {
+   "cap": 0.272837578,
+   "name": "First Western Financial Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Banking",
+   "t": 1798667548.8890853
+  },
+  "APMD": {
+   "cap": 0.775581312,
+   "name": "Apnimed Inc",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "US",
+   "industry": "Pharmaceuticals",
+   "t": 1798667550.117626
+  },
+  "ZTEKF": {
+   "cap": 0.05944,
+   "name": "Zentek Ltd",
+   "exchange": "TSX VENTURE EXCHANGE - NEX",
+   "country": "CA",
+   "industry": "Chemicals",
+   "t": 1798667555.633604
+  },
+  "NCI": {
+   "cap": 0.002300808,
+   "name": "Neo-Concept International Group Holdings Ltd",
+   "exchange": "NASDAQ NMS - GLOBAL MARKET",
+   "country": "HK",
+   "industry": "Textiles, Apparel & Luxury Goods",
+   "t": 1798667565.3599374
   }
  },
  "pending": [
-  {
-   "ticker": "AXON",
-   "cat": "SEC 2.01",
-   "price": 429.63,
-   "t": 1798579631.8220394
-  },
-  {
-   "ticker": "SYM",
-   "cat": "SEC 4.01",
-   "price": 32.71,
-   "t": 1798579636.0633702
-  },
   {
    "ticker": "GL",
    "cat": "SEC 5.02",
@@ -18845,6 +18964,24 @@
    "cat": "SEC 5.02",
    "price": 48.39,
    "t": 1798665327.9943862
+  },
+  {
+   "ticker": "APO",
+   "cat": "SEC 1.01",
+   "price": 114.14,
+   "t": 1798667530.4018633
+  },
+  {
+   "ticker": "SAN",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 11.33,
+   "t": 1798667554.4151957
+  },
+  {
+   "ticker": "EC",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "price": 12.17,
+   "t": 1798667562.0218165
   }
  ],
  "stats": {
@@ -18899,30 +19036,17 @@
    "up": 0
   },
   "SEC 2.01": {
-   "n": 4,
-   "sum": -2.647389108984932,
-   "up": 1
+   "n": 5,
+   "sum": -1.849027728261976,
+   "up": 2
+  },
+  "SEC 4.01": {
+   "n": 1,
+   "sum": -1.773158055640467,
+   "up": 0
   }
  },
  "alerts": [
-  {
-   "ticker": "SYM",
-   "cat": "SEC 5.02",
-   "t": 1796730397.7993479,
-   "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
-  },
-  {
-   "ticker": "TM",
-   "cat": "6-K \ud83e\udd1d Deal / takeover",
-   "t": 1796730417.410078,
-   "headline": "6-K: \ud83e\udd1d Deal / takeover"
-  },
-  {
-   "ticker": "ING",
-   "cat": "6-K \ud83d\udcb0 Buyback / split",
-   "t": 1796730427.7037356,
-   "headline": "6-K: \ud83d\udcb0 Buyback / split"
-  },
   {
    "ticker": "SAIL",
    "cat": "SEC 2.02",
@@ -20704,9 +20828,27 @@
    "cat": "SEC 5.02",
    "t": 1798665327.9943845,
    "headline": "8-K: \ud83d\udc54 CEO/CFO/director change"
+  },
+  {
+   "ticker": "APO",
+   "cat": "SEC 1.01",
+   "t": 1798667530.4018614,
+   "headline": "8-K: \ud83e\udd1d Major agreement signed"
+  },
+  {
+   "ticker": "SAN",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798667554.4151933,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
+  },
+  {
+   "ticker": "EC",
+   "cat": "6-K \ud83e\udd1d Deal / takeover",
+   "t": 1798667562.0218148,
+   "headline": "6-K: \ud83e\udd1d Deal / takeover"
   }
  ],
  "tg_offset": 0,
- "mx_last": 1798665348.9399226,
- "mx_turn": 780
+ "mx_last": 1798667566.5844178,
+ "mx_turn": 781
 }
